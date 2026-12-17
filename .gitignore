@@ -1,0 +1,8 @@
+private/
+raw/
+*.docx
+*.pdf
+__pycache__/
+*.pyc
+.DS_Store
+.env

@@ -1,0 +1,88 @@
+[
+  {
+    "id": "SCOPUS-PILOT-01",
+    "database": "Scopus",
+    "date": "2026-11-08",
+    "time_utc": "11:45",
+    "query": "TITLE-ABS-KEY((agricultur* OR farming OR farmer* OR agriomic* OR \"agri-omic*\" OR \"smart farm*\" OR \"digital farm*\" OR \"precision agricultur*\" OR ((crop* OR soil OR microbiom* OR genomic* OR phenomic*) AND (agricultur* OR farm* OR breeding))) AND (\"data ownership\" OR \"data sovereignt*\" OR \"data governance\" OR \"data privacy\" OR \"data protection\" OR \"farmer control\" OR \"data stewardship\" OR \"data sharing\" OR \"benefit sharing\" OR \"benefit-sharing\" OR \"indigenous data\")) AND PUBYEAR > 1999 AND PUBYEAR < 2027",
+    "count": 3454,
+    "filters": "2000–2026; no language or document-type filter",
+    "status": "pilot candidate retrieval; unscreened",
+    "export": "CSV all information including references; truncation off; requested all 3454"
+  },
+  {
+    "search_id": "EBSCO-PILOT-01",
+    "date": "2026-11-08",
+    "databases": [
+      "GreenFILE (8gh)",
+      "Academic Search Premier (aph)"
+    ],
+    "query": "((TI (agricultur* OR farming OR farmer* OR agriomic* OR \"agri-omic*\" OR \"smart farm*\" OR \"digital farm*\" OR \"precision agricultur*\") OR AB (agricultur* OR farming OR farmer* OR agriomic* OR \"agri-omic*\" OR \"smart farm*\" OR \"digital farm*\" OR \"precision agricultur*\")) AND (TI (\"data ownership\" OR \"data sovereignt*\" OR \"data governance\" OR \"data privacy\" OR \"data protection\" OR \"farmer control\" OR \"data stewardship\" OR \"data sharing\" OR \"benefit sharing\" OR \"benefit-sharing\" OR \"indigenous data\") OR AB (\"data ownership\" OR \"data sovereignt*\" OR \"data governance\" OR \"data privacy\" OR \"data protection\" OR \"farmer control\" OR \"data stewardship\" OR \"data sharing\" OR \"benefit sharing\" OR \"benefit-sharing\" OR \"indigenous data\")))",
+    "yield_displayed": 628,
+    "settings": {
+      "mode": "boolean",
+      "expanders": "concept",
+      "autocorrect": "y",
+      "date": "All dates",
+      "full_text": false,
+      "peer_reviewed": false,
+      "AI_assisted": false
+    },
+    "status": "Initial supplementary pilot; export requested, not yet verified. Not final systematic search. Date eligibility 2000–2026 still to apply. Disable concept expansion and validate final strategy before final retrieval. No cross-source deduplication performed.",
+    "export_status": "Partial export: first 500 of 628 displayed candidates. Remaining 128 not exported. Unscreened; no cross-source deduplication."
+  },
+  {
+    "search_id": "PROQUEST-SCITECH-01",
+    "date": "2026-11-08",
+    "collection": "ProQuest Science & Technology through NUST institutional access",
+    "query": "((TI(agricultur* OR farming OR farmer* OR agriomic* OR \"agri-omic*\" OR \"smart farm*\" OR \"digital farm*\" OR \"precision agricultur*\" OR ((crop* OR soil OR microbiom* OR genomic* OR phenomic*) AND (agricultur* OR farm* OR breeding))) OR AB(agricultur* OR farming OR farmer* OR agriomic* OR \"agri-omic*\" OR \"smart farm*\" OR \"digital farm*\" OR \"precision agricultur*\" OR ((crop* OR soil OR microbiom* OR genomic* OR phenomic*) AND (agricultur* OR farm* OR breeding)))) AND (TI(\"data ownership\" OR \"data sovereignt*\" OR \"data governance\" OR \"data privacy\" OR \"data protection\" OR \"farmer control\" OR \"data stewardship\" OR \"data sharing\" OR \"benefit sharing\" OR \"benefit-sharing\" OR \"indigenous data\") OR AB(\"data ownership\" OR \"data sovereignt*\" OR \"data governance\" OR \"data privacy\" OR \"data protection\" OR \"farmer control\" OR \"data stewardship\" OR \"data sharing\" OR \"benefit sharing\" OR \"benefit-sharing\" OR \"indigenous data\"))) AND YR(2000-2026)",
+    "displayed_yield": 1893,
+    "filters": "YR(2000-2026); full-text and peer-review filters off; outside-subscription results toggle off",
+    "export_file": "proquest_scitech_calibration20.ris",
+    "export_records": 20,
+    "sha256": "adf61f2940738411421bd05ddb458979fca49e109a68b34afb39ef9bcdc7f583",
+    "status": "First 20 selected results exported in RIS with citation, abstract, indexing and PDF link where available. Separate calibration export; not added to working screening register. Complete export and Social Science search pending."
+  },
+  {
+    "search_id": "EBSCO-ALIGNED-02",
+    "date": "2026-11-08",
+    "databases": [
+      "GreenFILE (8gh)",
+      "Academic Search Premier (aph)"
+    ],
+    "query": "((TI (agricultur* OR farming OR farmer* OR agriomic* OR \"agri-omic*\" OR \"smart farm*\" OR \"digital farm*\" OR \"precision agricultur*\" OR ((crop* OR soil OR microbiom* OR genomic* OR phenomic*) AND (agricultur* OR farm* OR breeding))) OR AB (agricultur* OR farming OR farmer* OR agriomic* OR \"agri-omic*\" OR \"smart farm*\" OR \"digital farm*\" OR \"precision agricultur*\" OR ((crop* OR soil OR microbiom* OR genomic* OR phenomic*) AND (agricultur* OR farm* OR breeding)))) AND (TI (\"data ownership\" OR \"data sovereignt*\" OR \"data governance\" OR \"data privacy\" OR \"data protection\" OR \"farmer control\" OR \"data stewardship\" OR \"data sharing\" OR \"benefit sharing\" OR \"benefit-sharing\" OR \"indigenous data\") OR AB (\"data ownership\" OR \"data sovereignt*\" OR \"data governance\" OR \"data privacy\" OR \"data protection\" OR \"farmer control\" OR \"data stewardship\" OR \"data sharing\" OR \"benefit sharing\" OR \"benefit-sharing\" OR \"indigenous data\")))",
+    "displayed_yield": 653,
+    "settings": {
+      "searchMode": "boolean",
+      "equivalent_subjects": false,
+      "related_words": false,
+      "full_text_expansion": false,
+      "full_text_filter": false,
+      "peer_reviewed_filter": false,
+      "AI_assisted_search": false,
+      "dates": "All dates; apply the protocol 2000–2026 window during screening",
+      "autocorrect": "y"
+    },
+    "unique_exported_links": 611,
+    "retrieval_note": "Results page 13 offered 11 records with Next page disabled. Displayed estimate 653 differs from downloadable total; reconcile with platform deduplication before assigning a PRISMA identification count. One repeated 50-record export is retained and removed by exact plink from the working set.",
+    "status": "Candidate retrieval; no final eligibility or corpus completeness claim"
+  },
+  {
+    "search_id": "PUBMED-01",
+    "date": "2026-11-08",
+    "query": "(agricultur*[Title/Abstract] OR farming[Title/Abstract] OR farmer*[Title/Abstract] OR agriomic*[Title/Abstract] OR \"agri-omic*\"[Title/Abstract] OR \"smart farm*\"[Title/Abstract] OR \"digital farm*\"[Title/Abstract] OR \"precision agricultur*\"[Title/Abstract] OR ((crop*[Title/Abstract] OR soil[Title/Abstract] OR microbiom*[Title/Abstract] OR genomic*[Title/Abstract] OR phenomic*[Title/Abstract]) AND (agricultur*[Title/Abstract] OR farm*[Title/Abstract] OR breeding[Title/Abstract]))) AND (\"data ownership\"[Title/Abstract] OR \"data sovereignt*\"[Title/Abstract] OR \"data governance\"[Title/Abstract] OR \"data privacy\"[Title/Abstract] OR \"data protection\"[Title/Abstract] OR \"farmer control\"[Title/Abstract] OR \"data stewardship\"[Title/Abstract] OR \"data sharing\"[Title/Abstract] OR \"benefit sharing\"[Title/Abstract] OR \"benefit-sharing\"[Title/Abstract] OR \"indigenous data\"[Title/Abstract]) AND (\"2000/01/01\"[Date - Publication] : \"2026/11/08\"[Date - Publication])",
+    "count": 288,
+    "query_translation": "(\"agricultur*\"[Title/Abstract] OR \"farming\"[Title/Abstract] OR \"farmer*\"[Title/Abstract] OR \"smart farm*\"[Title/Abstract] OR \"digital farm*\"[Title/Abstract] OR \"precision agricultur*\"[Title/Abstract] OR ((\"crop*\"[Title/Abstract] OR \"soil\"[Title/Abstract] OR \"microbiom*\"[Title/Abstract] OR \"genomic*\"[Title/Abstract] OR \"phenomic*\"[Title/Abstract]) AND (\"agricultur*\"[Title/Abstract] OR \"farm*\"[Title/Abstract] OR \"breeding\"[Title/Abstract]))) AND (\"data ownership\"[Title/Abstract] OR \"data sovereignt*\"[Title/Abstract] OR \"data governance\"[Title/Abstract] OR \"data privacy\"[Title/Abstract] OR \"data protection\"[Title/Abstract] OR \"farmer control\"[Title/Abstract] OR \"data stewardship\"[Title/Abstract] OR \"data sharing\"[Title/Abstract] OR \"benefit-sharing\"[Title/Abstract] OR \"benefit-sharing\"[Title/Abstract] OR \"indigenous data\"[Title/Abstract]) AND 2000/01/01:2026/11/08[Date - Publication]",
+    "warnings": {
+      "phrasesignored": [],
+      "quotedphrasesnotfound": [
+        "\"agri-omic*\"[Title/Abstract]"
+      ],
+      "outputmessages": [
+        "Restrictions achieved. start and count adjusted to 0, 9999"
+      ]
+    },
+    "source": "NCBI E-utilities ESearch and EFetch",
+    "status": "Candidate retrieval; unscreened"
+  }
+]
