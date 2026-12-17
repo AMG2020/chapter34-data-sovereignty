@@ -1,43 +1,16 @@
 {
-  "baseline_date": "2026-11-30",
-  "amendment_date": "2026-12-16",
-  "expected_record_count": 3654,
-  "legacy_rayyan_counts": {
-    "Maybe": 79,
-    "Excluded": 919,
-    "Included": 77,
-    "Undecided": 2569
-  },
-  "legacy_assessment_methods": {
-    "Existing Rayyan decision preserved; not revalidated in this pass": 1075,
-    "Deterministic lexical/date triage only; NOT individually screened": 2382,
-    "AI-assisted individual title and abstract assessment": 187
-  },
-  "native_scopus_records": 3454,
-  "matched_by_stable_id_and_title": 3415,
-  "within_active_snapshot_duplicate_doi_groups": 1,
-  "retraction_signals": 9,
-  "final_searches_closed": false,
-  "fresh_rayyan_reconciled": false,
-  "human_screening_verified": false,
-  "native_vosviewer_verified": false,
-  "substantive_citations_verified": false,
-  "source_inputs": [
-    {
-      "name": "Rayyan raw ZIP",
-      "sha256": "6cc7709e34c665831a9bf2b960599919799d0fe362cc648d8a0d6d3946be8271"
-    },
-    {
-      "name": "Scopus native CSV",
-      "sha256": "9522a9f06634b5dca9199a75e3b476567280e7611fea9613ec6660605a607cbc"
-    }
-  ],
-  "baseline_record_count": 3644,
-  "pubmed_update": {
-    "retrieved": 297,
-    "new_candidates": 10,
-    "matched_to_baseline": 287,
-    "cutoff": "2026-12-16",
-    "query_warnings": null
-  }
+  "chapter_title": "From Data Ownership to Data Sovereignty in Digital Agriculture",
+  "review_type": "structured critical review",
+  "source_count": 28,
+  "academic_reports": 19,
+  "primary_source_units": 8,
+  "cited_units_read_and_appraised": 28,
+  "independent_second_human_review": false,
+  "AI_assisted": true,
+  "review_date": "2026-12-17",
+  "historical_search_archive_is_final_corpus": false,
+  "field_wide_bibliometrics_claimed": false,
+  "scope_approved_by_user": true,
+  "software_documentation_units": 1,
+  "bounded_exploratory_vosviewer": true
 }

@@ -1,0 +1,21 @@
+{
+  "snapshot_date": "2026-12-17",
+  "active_records": 3644,
+  "identifier_sets_equal": true,
+  "bibliographic_changes": 0,
+  "current_vote_counts": {
+    "Maybe": 352,
+    "Excluded": 1287,
+    "Included": 280,
+    "Undecided": 1725
+  },
+  "additional_decisions": 844,
+  "records_by_number_of_reviewer_votes": {
+    "1": 1919,
+    "0": 1725
+  },
+  "raw_export_sha256": "7fe0adf0bf34991e5bdb6070fd416b69889d9d1768363360a82faa191b94b735",
+  "independent_human_screening_established": false,
+  "full_text_eligibility_established": false,
+  "cloud_writeback": false
+}

@@ -1,0 +1,31 @@
+{
+  "native_nodes": 402,
+  "native_links": 5366,
+  "clusters": 11,
+  "cluster_sizes": {
+    "1": 70,
+    "2": 55,
+    "3": 55,
+    "4": 47,
+    "5": 34,
+    "6": 34,
+    "7": 32,
+    "8": 21,
+    "9": 21,
+    "10": 20,
+    "11": 13
+  },
+  "connected_component_sizes": [
+    402
+  ],
+  "edge_weight_sum_from_rounded_export": 3111.4964,
+  "native_display_total_link_strength": 3111.5,
+  "all_endpoints_valid": true,
+  "self_links": 0,
+  "duplicate_undirected_links": 0,
+  "minimum_exported_occurrences": 5.0,
+  "checksums": {
+    "pilot_author_keywords_map.txt": "7ac71240c00d8e8070b2b6620192e68d23eef71ca4419890d896d8612876f5b7",
+    "pilot_author_keywords_network.txt": "8598c3ccfa0013a42344f198a80dbd0e0d9c8d4efc5725a11617cd2eb2005142"
+  }
+}

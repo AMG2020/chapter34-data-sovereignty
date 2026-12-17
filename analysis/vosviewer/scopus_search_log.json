@@ -1,0 +1,14 @@
+[
+  {
+    "id": "SCOPUS-PILOT-01",
+    "database": "Scopus",
+    "date": "2026-11-08",
+    "time_utc": "11:45",
+    "query": "TITLE-ABS-KEY((agricultur* OR farming OR farmer* OR agriomic* OR \"agri-omic*\" OR \"smart farm*\" OR \"digital farm*\" OR \"precision agricultur*\" OR ((crop* OR soil OR microbiom* OR genomic* OR phenomic*) AND (agricultur* OR farm* OR breeding))) AND (\"data ownership\" OR \"data sovereignt*\" OR \"data governance\" OR \"data privacy\" OR \"data protection\" OR \"farmer control\" OR \"data stewardship\" OR \"data sharing\" OR \"benefit sharing\" OR \"benefit-sharing\" OR \"indigenous data\")) AND PUBYEAR > 1999 AND PUBYEAR < 2027",
+    "count": 3454,
+    "filters": "2000\u20132026; no language or document-type filter",
+    "status": "pilot candidate retrieval; unscreened",
+    "url": "https://www.scopus.com/pages/search/publications?searchId=12baac02-ae6d-43c9-a99d-678d3b1bbff2",
+    "export": "CSV all information including references; truncation off; requested all 3454"
+  }
+]

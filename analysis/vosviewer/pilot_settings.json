@@ -1,0 +1,92 @@
+{
+  "status": "Native VOSviewer map and network generated, saved and verified",
+  "scope": "Exploratory unscreened Scopus search pilot, not the eligible chapter corpus",
+  "vosviewer_installed_version": "1.6.20",
+  "source_file": "scopus_pilot01_2026-11-08.csv",
+  "source_sha256": "9522a9f06634b5dca9199a75e3b476567280e7611fea9613ec6660605a607cbc",
+  "documents": 3454,
+  "documents_with_author_keywords": 2814,
+  "documents_without_author_keywords": 640,
+  "normalisation": "strip whitespace and casefold for independent audit only; one occurrence per document; no semantic merges",
+  "distinct_author_keyword_labels": 8323,
+  "threshold_sensitivity": {
+    "3": 813,
+    "5": 402,
+    "10": 169
+  },
+  "proposed_primary_threshold": 5,
+  "analysis": "Author-keyword co-occurrence",
+  "planned_counting": "fractional, where supported in native import",
+  "thesaurus": "none for baseline; inspect variants before cleaned map",
+  "source_is_immutable": true,
+  "independent_topology_check": {
+    "threshold": 5,
+    "nodes": 402,
+    "distinct_undirected_edges": 5368,
+    "component_sizes": [
+      402
+    ],
+    "note": "Topology audit uses casefolded per-document keyword sets. Not a native VOSviewer result or community clustering."
+  },
+  "keyword_only_fallback": {
+    "file": "scopus_keywords_only_unscreened.csv",
+    "source_records": 3454,
+    "only_change": "References cells blanked; every other cell and all EIDs retained in order. CSV reserialized with Python csv.DictWriter, UTF-8 BOM.",
+    "sha256": "1168ec96548011b79bd1d22264c508df3b9b6d19440962255889a17a604e926f",
+    "use": "Keyword co-occurrence only; not citation, co-citation or coupling analysis",
+    "bytes": 13399792,
+    "used": false
+  },
+  "native_import_file": "scopus_unscreened.csv (unaltered source bytes)",
+  "native_vosviewer_verified": {
+    "analysis": "Co-occurrence",
+    "unit": "Author keywords",
+    "counting": "Fractional counting",
+    "thesaurus": null,
+    "minimum_occurrences": 5,
+    "keyword_labels": 8328,
+    "meeting_threshold": 402,
+    "selected_keywords": 402,
+    "manual_deselection": false,
+    "input_file": "scopus_unscreened.csv",
+    "items": 402,
+    "clusters": 11,
+    "links": 5366,
+    "total_link_strength": 3111.5,
+    "largest_component_only_prompt": false
+  },
+  "native_audit_difference": "VOSviewer reported 8328 labels versus 8323 in the independent casefolded audit. The five-label difference is unresolved. Both retain 402 at threshold 5; native counts are authoritative for the VOSviewer run.",
+  "interpretation_limit": "Exploratory unscreened retrieval; no cleaned thesaurus; not final chapter review findings. Cluster labels and effectiveness claims have not been inferred.",
+  "native_map_audit": {
+    "native_nodes": 402,
+    "native_links": 5366,
+    "clusters": 11,
+    "cluster_sizes": {
+      "1": 70,
+      "2": 55,
+      "3": 55,
+      "4": 47,
+      "5": 34,
+      "6": 34,
+      "7": 32,
+      "8": 21,
+      "9": 21,
+      "10": 20,
+      "11": 13
+    },
+    "connected_component_sizes": [
+      402
+    ],
+    "edge_weight_sum_from_rounded_export": 3111.4964,
+    "native_display_total_link_strength": 3111.5,
+    "all_endpoints_valid": true,
+    "self_links": 0,
+    "duplicate_undirected_links": 0,
+    "minimum_exported_occurrences": 5.0,
+    "checksums": {
+      "pilot_author_keywords_map.txt": "7ac71240c00d8e8070b2b6620192e68d23eef71ca4419890d896d8612876f5b7",
+      "pilot_author_keywords_network.txt": "8598c3ccfa0013a42344f198a80dbd0e0d9c8d4efc5725a11617cd2eb2005142"
+    }
+  },
+  "native_deduplication_note": "VOSviewer documentation states that duplicate input documents are automatically deduplicated. Exact native retained-document count was not displayed/captured. Input record count is not asserted as a native retained-publication count."
+}
