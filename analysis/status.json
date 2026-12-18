@@ -21,7 +21,9 @@
   "academic_subset_diagnostic_links": 9,
   "academic_subset_metadata_complete": false,
   "public_fulltexts_redistributed": false,
-  "cop17_source": "CBD Secretariat implementation update dated 18 December 2026; adoptedDecision 17/14text not independently retrieved",
-  "human_author_responsibility": "Named human authors retain final publication responsibility; later additions are not falsely certified as independently human checked",
-  "submission_status": "Completed manuscript and reproducibility package; final human author and book-editor submission checks remain external to this analytical release"
+  "cop17_source": "CBD Secretariat implementation update dated 18 December 2026; adopted Decision 17/14 text not independently retrieved",
+  "human_author_responsibility": "The authors confirm review and approval of all source verification, interpretive judgments, legal readings and final text, and take full responsibility for the chapter.",
+  "submission_status": "Completed manuscript and reproducibility package; final human author and book-editor submission checks remain external to this analytical release",
+  "author_review_confirmation": "Author-supplied confirmation, 18 December 2026; distinct from an independent second-reviewer screening process.",
+  "manuscript_status": "Author revisions completed; public Word artifact preserves the final author-edited Drive file byte for byte."
 }

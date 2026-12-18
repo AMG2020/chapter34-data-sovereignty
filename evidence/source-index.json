@@ -332,7 +332,7 @@
   "unlearning": {
     "source_id": "CR34",
     "citation_key": "unlearning",
-    "bibliographic_entry": "Liu, S.; Yao, Y.; Jia, J.; Casper, S.; Baracaldo, N.; Hase, P.; Yao, Y.; Liu, C. Y.; Xu, X.; Li, H.; Varshney, K. R.; Bansal, M.; Koyejo, S.; Liu, Y. (2024). Rethinking Machine Unlearning for Large Language Models. https://doi.org/10.48550/arXiv.2402.08787 arXiv preprint, version6, 6 December 2024.",
+    "bibliographic_entry": "Liu, S.; Yao, Y.; Jia, J.; Casper, S.; Baracaldo, N.; Hase, P.; Yao, Y.; Liu, C. Y.; Xu, X.; Li, H.; Varshney, K. R.; Bansal, M.; Koyejo, S.; Liu, Y. (2024). Rethinking Machine Unlearning for Large Language Models. https://doi.org/10.48550/arXiv.2402.08787 arXiv preprint, version 6, 6 December 2024.",
     "doi": "10.48550/arXiv.2402.08787",
     "public_locator": "https://doi.org/10.48550/arXiv.2402.08787",
     "public_full_text_or_instrument": "https://arxiv.org/abs/2402.08787v6",
