@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="532.8pt" height="266.4pt" viewBox="0 0 532.8 266.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-18T22:39:16.947194</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 266.4 
+L 532.8 266.4 
+L 532.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 63.36 82.44 
+L 128.16 82.44 
+Q 131.4 82.44 131.4 79.2 
+L 131.4 41.76 
+Q 131.4 38.52 128.16 38.52 
+L 63.36 38.52 
+Q 60.12 38.52 60.12 41.76 
+L 60.12 79.2 
+Q 60.12 82.44 63.36 82.44 
+z
+" clip-path="url(#p515716bfb8)" style="fill: #183247; stroke: #183247; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 132.323906 60.48 
+Q 134.642327 60.48 135.786811 60.48 
+" clip-path="url(#p515716bfb8)" style="fill: none; stroke: #183247; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 132.586811 58.88 
+L 135.786811 60.48 
+L 132.586811 62.08 
+z
+" clip-path="url(#p515716bfb8)" style="fill: #183247; stroke: #183247; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 60.12 147.96 
+L 131.4 147.96 
+L 131.4 100.44 
+L 60.12 100.44 
+z
+" clip-path="url(#p515716bfb8)" style="fill: #ffffff; stroke: #343a40; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 63.36 209.16 
+L 128.16 209.16 
+Q 131.4 209.16 131.4 205.92 
+L 131.4 164.88 
+Q 131.4 161.64 128.16 161.64 
+L 63.36 161.64 
+Q 60.12 161.64 60.12 164.88 
+L 60.12 205.92 
+Q 60.12 209.16 63.36 209.16 
+z
+" clip-path="url(#p515716bfb8)" style="fill: #ffffff; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #075a60; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 61.2 241.2 
+L 95.76 223.92 
+L 130.32 241.2 
+L 95.76 258.48 
+z
+" clip-path="url(#p515716bfb8)" style="fill: #ffffff; stroke: #183247; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 141.12 82.44 
+L 205.92 82.44 
+Q 209.16 82.44 209.16 79.2 
+L 209.16 41.76 
+Q 209.16 38.52 205.92 38.52 
+L 141.12 38.52 
+Q 137.88 38.52 137.88 41.76 
+L 137.88 79.2 
+Q 137.88 82.44 141.12 82.44 
+z
+" clip-path="url(#p515716bfb8)" style="fill: #183247; stroke: #183247; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 210.083906 60.48 
+Q 212.402327 60.48 213.546811 60.48 
+" clip-path="url(#p515716bfb8)" style="fill: none; stroke: #183247; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 210.346811 58.88 
+L 213.546811 60.48 
+L 210.346811 62.08 
+z
+" clip-path="url(#p515716bfb8)" style="fill: #183247; stroke: #183247; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 137.88 147.96 
+L 209.16 147.96 
+L 209.16 100.44 
+L 137.88 100.44 
+z
+" clip-path="url(#p515716bfb8)" style="fill: #ffffff; stroke: #343a40; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 141.12 209.16 
+L 205.92 209.16 
+Q 209.16 209.16 209.16 205.92 
+L 209.16 164.88 
+Q 209.16 161.64 205.92 161.64 
+L 141.12 161.64 
+Q 137.88 161.64 137.88 164.88 
+L 137.88 205.92 
+Q 137.88 209.16 141.12 209.16 
+z
+" clip-path="url(#p515716bfb8)" style="fill: #ffffff; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #075a60; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 138.96 241.2 
+L 173.52 223.92 
+L 208.08 241.2 
+L 173.52 258.48 
+z
+" clip-path="url(#p515716bfb8)" style="fill: #ffffff; stroke: #183247; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 218.88 82.44 
+L 283.68 82.44 
+Q 286.92 82.44 286.92 79.2 
+L 286.92 41.76 
+Q 286.92 38.52 283.68 38.52 
+L 218.88 38.52 
+Q 215.64 38.52 215.64 41.76 
+L 215.64 79.2 
+Q 215.64 82.44 218.88 82.44 
+z
+" clip-path="url(#p515716bfb8)" style="fill: #183247; stroke: #183247; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 287.843906 60.48 
+Q 290.162327 60.48 291.306811 60.48 
+" clip-path="url(#p515716bfb8)" style="fill: none; stroke: #183247; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 288.106811 58.88 
+L 291.306811 60.48 
+L 288.106811 62.08 
+z
+" clip-path="url(#p515716bfb8)" style="fill: #183247; stroke: #183247; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 215.64 147.96 
+L 286.92 147.96 
+L 286.92 100.44 
+L 215.64 100.44 
+z
+" clip-path="url(#p515716bfb8)" style="fill: #ffffff; stroke: #343a40; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 218.88 209.16 
+L 283.68 209.16 
+Q 286.92 209.16 286.92 205.92 
+L 286.92 164.88 
+Q 286.92 161.64 283.68 161.64 
+L 218.88 161.64 
+Q 215.64 161.64 215.64 164.88 
+L 215.64 205.92 
+Q 215.64 209.16 218.88 209.16 
+z
+" clip-path="url(#p515716bfb8)" style="fill: #ffffff; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #075a60; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 216.72 241.2 
+L 251.28 223.92 
+L 285.84 241.2 
+L 251.28 258.48 
+z
+" clip-path="url(#p515716bfb8)" style="fill: #ffffff; stroke: #183247; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 296.64 82.44 
+L 361.44 82.44 
+Q 364.68 82.44 364.68 79.2 
+L 364.68 41.76 
+Q 364.68 38.52 361.44 38.52 
+L 296.64 38.52 
+Q 293.4 38.52 293.4 41.76 
+L 293.4 79.2 
+Q 293.4 82.44 296.64 82.44 
+z
+" clip-path="url(#p515716bfb8)" style="fill: #183247; stroke: #183247; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 365.603906 60.48 
+Q 367.922327 60.48 369.066811 60.48 
+" clip-path="url(#p515716bfb8)" style="fill: none; stroke: #183247; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 365.866811 58.88 
+L 369.066811 60.48 
+L 365.866811 62.08 
+z
+" clip-path="url(#p515716bfb8)" style="fill: #183247; stroke: #183247; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 293.4 147.96 
+L 364.68 147.96 
+L 364.68 100.44 
+L 293.4 100.44 
+z
+" clip-path="url(#p515716bfb8)" style="fill: #ffffff; stroke: #343a40; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 296.64 209.16 
+L 361.44 209.16 
+Q 364.68 209.16 364.68 205.92 
+L 364.68 164.88 
+Q 364.68 161.64 361.44 161.64 
+L 296.64 161.64 
+Q 293.4 161.64 293.4 164.88 
+L 293.4 205.92 
+Q 293.4 209.16 296.64 209.16 
+z
+" clip-path="url(#p515716bfb8)" style="fill: #ffffff; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #075a60; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 294.48 241.2 
+L 329.04 223.92 
+L 363.6 241.2 
+L 329.04 258.48 
+z
+" clip-path="url(#p515716bfb8)" style="fill: #ffffff; stroke: #183247; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 374.4 82.44 
+L 439.2 82.44 
+Q 442.44 82.44 442.44 79.2 
+L 442.44 41.76 
+Q 442.44 38.52 439.2 38.52 
+L 374.4 38.52 
+Q 371.16 38.52 371.16 41.76 
+L 371.16 79.2 
+Q 371.16 82.44 374.4 82.44 
+z
+" clip-path="url(#p515716bfb8)" style="fill: #183247; stroke: #183247; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 443.363906 60.48 
+Q 445.682327 60.48 446.826811 60.48 
+" clip-path="url(#p515716bfb8)" style="fill: none; stroke: #183247; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 443.626811 58.88 
+L 446.826811 60.48 
+L 443.626811 62.08 
+z
+" clip-path="url(#p515716bfb8)" style="fill: #183247; stroke: #183247; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 371.16 147.96 
+L 442.44 147.96 
+L 442.44 100.44 
+L 371.16 100.44 
+z
+" clip-path="url(#p515716bfb8)" style="fill: #ffffff; stroke: #343a40; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 374.4 209.16 
+L 439.2 209.16 
+Q 442.44 209.16 442.44 205.92 
+L 442.44 164.88 
+Q 442.44 161.64 439.2 161.64 
+L 374.4 161.64 
+Q 371.16 161.64 371.16 164.88 
+L 371.16 205.92 
+Q 371.16 209.16 374.4 209.16 
+z
+" clip-path="url(#p515716bfb8)" style="fill: #ffffff; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #075a60; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 372.24 241.2 
+L 406.8 223.92 
+L 441.36 241.2 
+L 406.8 258.48 
+z
+" clip-path="url(#p515716bfb8)" style="fill: #ffffff; stroke: #183247; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 452.16 82.44 
+L 516.96 82.44 
+Q 520.2 82.44 520.2 79.2 
+L 520.2 41.76 
+Q 520.2 38.52 516.96 38.52 
+L 452.16 38.52 
+Q 448.92 38.52 448.92 41.76 
+L 448.92 79.2 
+Q 448.92 82.44 452.16 82.44 
+z
+" clip-path="url(#p515716bfb8)" style="fill: #183247; stroke: #183247; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 448.92 147.96 
+L 520.2 147.96 
+L 520.2 100.44 
+L 448.92 100.44 
+z
+" clip-path="url(#p515716bfb8)" style="fill: #ffffff; stroke: #343a40; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 452.16 209.16 
+L 516.96 209.16 
+Q 520.2 209.16 520.2 205.92 
+L 520.2 164.88 
+Q 520.2 161.64 516.96 161.64 
+L 452.16 161.64 
+Q 448.92 161.64 448.92 164.88 
+L 448.92 205.92 
+Q 448.92 209.16 452.16 209.16 
+z
+" clip-path="url(#p515716bfb8)" style="fill: #ffffff; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #075a60; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 450 241.2 
+L 484.56 223.92 
+L 519.12 241.2 
+L 484.56 258.48 
+z
+" clip-path="url(#p515716bfb8)" style="fill: #ffffff; stroke: #183247; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Times New Roman'; text-anchor: start; fill: #183247" x="5.76" y="63.507129" transform="rotate(-0 5.76 63.507129)">Object</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Times New Roman'; fill: #183247" transform="translate(5.76 120.929453)">Legal /</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Times New Roman'; fill: #183247" transform="translate(5.76 131.364805)">policy</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Times New Roman'; fill: #183247" transform="translate(5.76 182.135117)">Technical</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Times New Roman'; fill: #183247" transform="translate(5.76 192.564805)">control</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Times New Roman'; fill: #183247" transform="translate(5.76 238.295117)">Decision</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Times New Roman'; fill: #183247" transform="translate(5.76 248.724805)">gate</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #ffffff" transform="translate(74.929531 57.781563)">Biological</text>
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #ffffff" transform="translate(81.596719 67.97375)">sample</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #343a40" transform="translate(74.51625 122.511719)">Resource /</text>
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #343a40" transform="translate(69.795938 132.694531)">access duties</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #075a60" transform="translate(72.8475 182.710938)">Sample ID;</text>
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #075a60" transform="translate(68.406094 192.884375)">collection log</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'Times New Roman'; text-anchor: middle; fill: #183247" x="95.76" y="244.596094" transform="rotate(-0 95.76 244.596094)">Collect?</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #ffffff" transform="translate(151.722344 57.790938)">Sequence /</text>
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #ffffff" transform="translate(152.41375 68.974531)">annotation</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #343a40" transform="translate(153.105156 121.747656)">DSI rules;</text>
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #343a40" transform="translate(146.712969 132.6875)">national ABS</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #075a60" transform="translate(151.580156 182.947656)">Accession;</text>
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #075a60" transform="translate(152.274687 193.894531)">version ID</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10px; font-family: 'Times New Roman'; text-anchor: middle; fill: #183247" x="173.52" y="243.602344" transform="rotate(-0 173.52 243.602344)">Deposit?</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #ffffff" transform="translate(227.532344 57.781563)">Phenotype /</text>
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #ffffff" transform="translate(226.008906 68.974531)">environment</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #343a40" transform="translate(233.3675 121.501563)">Privacy /</text>
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #343a40" transform="translate(225.593281 131.684375)">linkage rules</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #075a60" transform="translate(225.869844 182.701563)">Linkage log;</text>
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #075a60" transform="translate(221.985469 192.89375)">precision filter</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10px; font-family: 'Times New Roman'; text-anchor: middle; fill: #183247" x="251.28" y="244.60625" transform="rotate(-0 251.28 244.60625)">Link?</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #ffffff" transform="translate(305.148594 57.781563)">Community</text>
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #ffffff" transform="translate(307.100938 67.964375)">knowledge</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #343a40" transform="translate(308.49 122.504688)">Collective</text>
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #343a40" transform="translate(310.988438 131.684375)">authority</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #075a60" transform="translate(308.768125 183.711719)">Restricted</text>
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #075a60" transform="translate(310.994687 193.894531)">metadata</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 10px; font-family: 'Times New Roman'; text-anchor: middle; fill: #183247" x="329.04" y="244.603125" transform="rotate(-0 329.04 244.603125)">Mandate?</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #ffffff" transform="translate(391.10625 58.791719)">Model /</text>
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #ffffff" transform="translate(386.528906 67.97375)">prediction</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #343a40" transform="translate(387.120313 121.501563)">Training /</text>
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #343a40" transform="translate(381.945312 132.694531)">derived uses</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #075a60" transform="translate(376.669531 182.701563)">Model lineage;</text>
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #075a60" transform="translate(383.891406 192.884375)">use register</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 10px; font-family: 'Times New Roman'; text-anchor: middle; fill: #183247" x="406.8" y="244.60625" transform="rotate(-0 406.8 244.60625)">Train?</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #ffffff" transform="translate(466.927969 58.784688)">Service /</text>
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #ffffff" transform="translate(469.29125 68.969844)">transfer</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #343a40" transform="translate(462.76 121.510938)">Recipient /</text>
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #343a40" transform="translate(456.0975 132.694531)">transfer duties</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #075a60" transform="translate(461.370156 182.701563)">Access log;</text>
+    <text style="font-size: 10px; font-family: 'Times New Roman'; fill: #075a60" transform="translate(463.592813 192.392969)">export test</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 10px; font-family: 'Times New Roman'; text-anchor: middle; fill: #183247" x="484.56" y="244.598438" transform="rotate(-0 484.56 244.598438)">Transfer?</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Times New Roman'; text-anchor: middle; fill: #183247" x="266.4" y="17.28" transform="rotate(-0 266.4 17.28)">Trace transformations and the authority for each use</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p515716bfb8">
+   <rect x="0" y="0" width="532.8" height="266.4"/>
+  </clipPath>
+ </defs>
+</svg>

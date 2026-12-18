@@ -1,0 +1,396 @@
+id	label	weight<Occurrences>
+1	internet of things	353
+2	artificial intelligence	271
+3	federated learning	248
+4	blockchain	196
+5	precision agriculture	164
+6	smart agriculture	151
+7	machine learning	147
+8	agriculture	140
+9	sustainability	128
+10	data sharing	123
+11	smart farming	106
+12	data privacy	105
+13	deep learning	99
+14	digital agriculture	89
+15	security	81
+16	privacy	80
+17	benefit sharing	75
+18	edge computing	68
+19	data governance	67
+20	big data	62
+21	sustainable agriculture	60
+22	smart contract	57
+23	precision farming	52
+24	food security	51
+25	data security	49
+26	climate change	48
+27	remote sensing	46
+28	traceability	44
+29	access and benefit sharing	38
+30	biodiversity	38
+31	nagoya protocol	35
+32	precision livestock farming	34
+33	genetic resources	33
+34	sustainable development	33
+35	blockchain technology	31
+36	cloud computing	30
+37	data sovereignty	30
+38	interoperability	30
+39	leaf diseases	30
+40	digital transformation	29
+41	plant genetic resources	29
+42	data management	28
+43	cybersecurity	27
+44	ai	26
+45	conservation	24
+46	disease	24
+47	traditional knowledge	23
+48	augmentation image	22
+49	convention on biological diversity	22
+50	crop yield prediction	21
+51	data ownership	21
+52	disease classification	21
+53	agriculture 4.0	20
+54	authentication	20
+55	digitalization	20
+56	one health	20
+57	data	19
+58	energy efficiency	19
+59	ethics	19
+60	agricultural data	18
+61	decision support systems	18
+62	genomics	18
+63	industry 4.0	18
+64	intellectual property rights	18
+65	smallholder farmers	18
+66	transparency	18
+67	access and benefit-sharing	17
+68	cnn	17
+69	intellectual property	17
+70	trust	17
+71	challenges	16
+72	sensors	16
+73	smart cities	16
+74	smart irrigation	16
+75	supply chain management	16
+76	cbd	15
+77	computer vision	15
+78	data analytics	15
+79	digital twin	15
+80	edge intelligence	15
+81	explainable ai	15
+82	farmers	15
+83	supply chain	15
+84	sustainable farming	15
+85	agribusiness	14
+86	automation	14
+87	convolutional neural networks (cnns)	14
+88	disease detection	14
+89	distributed learning	14
+90	food safety	14
+91	policy	14
+92	resource optimization	14
+93	robotics	14
+94	severity levels	14
+95	technology adoption	14
+96	wireless sensor networks	14
+97	africa	13
+98	aquaculture	13
+99	data protection	13
+100	differential privacy	13
+101	digital technology	13
+102	edge ai	13
+103	environmental monitoring	13
+104	environmental sustainability	13
+105	ethical ai	13
+106	farmers' rights	13
+107	governance	13
+108	machine learning (ml)	13
+109	redd+	13
+110	scalability	13
+111	agricultural products	12
+112	agrobiodiversity	12
+113	animal welfare	12
+114	climate-smart agriculture	12
+115	crop disease detection	12
+116	crop monitoring	12
+117	data analysis	12
+118	data integrity	12
+119	data spaces	12
+120	digital divide	12
+121	livelihoods	12
+122	metadata	12
+123	ontology	12
+124	wireless sensor network	12
+125	(cnn)-(fl)	11
+126	access	11
+127	adaptation	11
+128	adoption	11
+129	anomaly detection	11
+130	biotechnology	11
+131	china	11
+132	convolutional neural network (cnn)	11
+133	cryptography	11
+134	decentralization	11
+135	fair data	11
+136	gis	11
+137	healthcare	11
+138	iot security	11
+139	open data	11
+140	privacy preservation	11
+141	privacy-preserving ai	11
+142	technology	11
+143	uav	11
+144	unmanned aerial vehicles	11
+145	access and benefit sharing (abs)	10
+146	agricultural supply chain	10
+147	agroforestry	10
+148	big data analytics	10
+149	convolutional neural network	10
+150	data quality	10
+151	drone	10
+152	ethiopia	10
+153	fair principles	10
+154	genebanks	10
+155	hyperledger fabric	10
+156	livelihood	10
+157	livestock	10
+158	management	10
+159	predictive analytics	10
+160	privacy protection	10
+161	resource management	10
+162	sustainable development goals	10
+163	wsn	10
+164	(cnn)_(fl)	9
+165	access control	9
+166	agricultural robotics	9
+167	agricultural technology	9
+168	ai ethics	9
+169	applications	9
+170	data integration	9
+171	database	9
+172	digital twins	9
+173	drones	9
+174	fog computing	9
+175	generative ai	9
+176	india	9
+177	international treaty on plant genetic resources for food and agriculture	9
+178	livestock management	9
+179	plant variety protection	9
+180	quantum computing	9
+181	real-time monitoring	9
+182	reinforcement learning	9
+183	sensor networks	9
+184	surveillance	9
+185	sustainable development goals (sdgs)	9
+186	tinyml	9
+187	transfer learning	9
+188	unmanned aerial vehicles (uavs)	9
+189	water management	9
+190	agricultural	8
+191	agricultural research	8
+192	attacks	8
+193	biodiversity conservation	8
+194	circular economy	8
+195	climate resilience	8
+196	collaboration	8
+197	convolutional neural networks	8
+198	dairy farming	8
+199	data reuse	8
+200	data science	8
+201	developing countries	8
+202	efficiency	8
+203	ethereum	8
+204	farmers’ rights	8
+205	farming	8
+206	food supply chain	8
+207	food systems	8
+208	ghana	8
+209	homomorphic encryption	8
+210	irrigation	8
+211	itpgrfa	8
+212	lightweight cryptography	8
+213	monitoring	8
+214	non-iid data	8
+215	open access	8
+216	patents	8
+217	plant breeding	8
+218	resilience	8
+219	systematic literature review	8
+220	trips	8
+221	vietnam	8
+222	agri-food	7
+223	agricultural big data	7
+224	agricultural biodiversity	7
+225	agricultural innovation	7
+226	agricultural iot	7
+227	agricultural supply chains	7
+228	antimicrobial resistance	7
+229	bibliometric analysis	7
+230	block chain	7
+231	capacity building	7
+232	climate	7
+233	cyber-physical systems	7
+234	data storage	7
+235	decision support system	7
+236	digital innovation	7
+237	digital sequence information (dsi)	7
+238	digitalisation	7
+239	encryption	7
+240	equity	7
+241	ethnobotany	7
+242	food	7
+243	genetic diversity	7
+244	indigenous knowledge	7
+245	institutions	7
+246	internet of drones (iod)	7
+247	ipfs	7
+248	lstm	7
+249	neural network	7
+250	object detection	7
+251	open source	7
+252	pest detection	7
+253	plant disease detection	7
+254	productivity	7
+255	public health	7
+256	rural development	7
+257	severity analysis	7
+258	simulation	7
+259	smart city	7
+260	smart farm	7
+261	aes	6
+262	agricultural data sharing	6
+263	agricultural economics	6
+264	agriculture 5.0	6
+265	algorithmic bias	6
+266	animal health	6
+267	attribute-based encryption	6
+268	classification	6
+269	climate change mitigation	6
+270	collective action	6
+271	crop	6
+272	data encryption	6
+273	data infrastructure	6
+274	decision making	6
+275	decision support	6
+276	digital technologies	6
+277	disease management	6
+278	distributed ledger	6
+279	ecosystem services	6
+280	edge-ai	6
+281	epidemiology	6
+282	explainable ai (xai)	6
+283	fao	6
+284	food sovereignty	6
+285	food system	6
+286	gender	6
+287	genome editing	6
+288	genomic selection	6
+289	human-wildlife conflict	6
+290	iot in agriculture	6
+291	irrigation management	6
+292	land tenure	6
+293	large language models	6
+294	lorawan	6
+295	marine genetic resources	6
+296	multi-omics integration	6
+297	pesticides	6
+298	plant disease	6
+299	predictive modeling	6
+300	predictive models	6
+301	privacy-preserving machine learning	6
+302	protected areas	6
+303	resource-constrained devices	6
+304	responsible innovation	6
+305	rice	6
+306	sdgs	6
+307	sensor	6
+308	smart farms	6
+309	smart home	6
+310	technological innovation	6
+311	uavs	6
+312	utilization	6
+313	5g	5
+314	agricultural internet of things	5
+315	agricultural productivity	5
+316	agricultural sector	5
+317	agritech	5
+318	ai governance	5
+319	ai in agriculture	5
+320	autonomous systems	5
+321	benefits	5
+322	bioeconomy	5
+323	bioprospecting	5
+324	cameroon	5
+325	certification	5
+326	citizen science	5
+327	cloud security	5
+328	cocoa	5
+329	conflict	5
+330	convention on biological diversity (cbd)	5
+331	dairy	5
+332	dairy industry	5
+333	data economy	5
+334	data interoperability	5
+335	data privacy and security	5
+336	data space	5
+337	deep learning (dl)	5
+338	deep reinforcement learning	5
+339	development	5
+340	digital sequence information	5
+341	distributed machine learning	5
+342	distributive justice	5
+343	drought	5
+344	drug discovery	5
+345	energy consumption	5
+346	environment	5
+347	european union	5
+348	food traceability	5
+349	forests	5
+350	gdpr	5
+351	germplasm	5
+352	greenhouse	5
+353	health	5
+354	hyperspectral imaging	5
+355	inclusivity	5
+356	information	5
+357	innovation	5
+358	integration	5
+359	internet	5
+360	intrusion detection	5
+361	land use	5
+362	maize	5
+363	mobilenetv2	5
+364	model compression	5
+365	models	5
+366	multilateral system	5
+367	network security	5
+368	neural networks	5
+369	nutrition	5
+370	open science	5
+371	participation	5
+372	pest management	5
+373	power	5
+374	privacy-preserving	5
+375	random forest	5
+376	regenerative agriculture	5
+377	renewable energy	5
+378	research data	5
+379	review	5
+380	risk assessment	5
+381	safety	5
+382	secure communication	5
+383	security and privacy	5
+384	sensor fusion	5
+385	smartphone	5
+386	south africa	5
+387	stakeholders	5
+388	sub-saharan africa	5
+389	sustainable food systems	5
+390	synthetic biology	5
+391	systematic review	5
+392	unmanned aerial vehicle	5
+393	upov	5
+394	value chain	5
+395	weather forecasting	5

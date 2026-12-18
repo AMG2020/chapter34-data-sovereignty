@@ -1,0 +1,148 @@
+{
+  "nodes": 395,
+  "links": 5058,
+  "clusters": 12,
+  "labels": [
+    {
+      "label": "traditional knowledge",
+      "figure_position": [
+        0.1,
+        0.9
+      ]
+    },
+    {
+      "label": "access and benefit sharing",
+      "figure_position": [
+        0.1,
+        0.79
+      ]
+    },
+    {
+      "label": "data ownership",
+      "figure_position": [
+        0.30000000000000004,
+        0.9
+      ]
+    },
+    {
+      "label": "sustainability",
+      "figure_position": [
+        0.30000000000000004,
+        0.79
+      ]
+    },
+    {
+      "label": "data sharing",
+      "figure_position": [
+        0.5,
+        0.9
+      ]
+    },
+    {
+      "label": "digital agriculture",
+      "figure_position": [
+        0.5,
+        0.79
+      ]
+    },
+    {
+      "label": "precision livestock farming",
+      "figure_position": [
+        0.7000000000000001,
+        0.9
+      ]
+    },
+    {
+      "label": "precision agriculture",
+      "figure_position": [
+        0.7000000000000001,
+        0.79
+      ]
+    },
+    {
+      "label": "blockchain",
+      "figure_position": [
+        0.9,
+        0.9
+      ]
+    },
+    {
+      "label": "data security",
+      "figure_position": [
+        0.9,
+        0.79
+      ]
+    },
+    {
+      "label": "nagoya protocol",
+      "figure_position": [
+        0.1,
+        0.31
+      ]
+    },
+    {
+      "label": "benefit sharing",
+      "figure_position": [
+        0.1,
+        0.21
+      ]
+    },
+    {
+      "label": "agriculture",
+      "figure_position": [
+        0.30000000000000004,
+        0.31
+      ]
+    },
+    {
+      "label": "data governance",
+      "figure_position": [
+        0.30000000000000004,
+        0.21
+      ]
+    },
+    {
+      "label": "data sovereignty",
+      "figure_position": [
+        0.5,
+        0.31
+      ]
+    },
+    {
+      "label": "artificial intelligence",
+      "figure_position": [
+        0.5,
+        0.21
+      ]
+    },
+    {
+      "label": "machine learning",
+      "figure_position": [
+        0.7000000000000001,
+        0.31
+      ]
+    },
+    {
+      "label": "internet of things",
+      "figure_position": [
+        0.7000000000000001,
+        0.21
+      ]
+    },
+    {
+      "label": "federated learning",
+      "figure_position": [
+        0.9,
+        0.31
+      ]
+    }
+  ],
+  "native_coordinates_preserved": true,
+  "native_cluster_assignments_preserved": true,
+  "display_dimensions_inches": [
+    7.4,
+    5.4
+  ],
+  "label_font_pt": 9.5,
+  "minimum_label_font_at_5_5in_width": 7.0608108108108105
+}

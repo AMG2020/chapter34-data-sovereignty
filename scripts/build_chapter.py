@@ -19,7 +19,7 @@ def text(p,s):
  p.add_run(s[pos:])
 def main():
  d=Document();s=d.sections[0];s.page_width=Inches(8.27014);s.page_height=Inches(11.69028);s.left_margin=s.right_margin=Inches(.85);s.top_margin=s.bottom_margin=Inches(.78);s.header_distance=s.footer_distance=Inches(.32)
- for name in ['Normal','Title','Subtitle','Heading 1','Heading 2','Heading 3','Caption']:
+ for name in ['Normal','Title','Subtitle','Heading 1','Heading 2','Heading 3','Caption','List Bullet']:
   st=d.styles[name];st.font.name='Times New Roman';st.font.color.rgb=RGBColor.from_string('000000')
   fonts=st.element.get_or_add_rPr().rFonts
   if fonts is not None:
@@ -37,6 +37,20 @@ def main():
  while i<len(lines):
   line=lines[i].strip()
   if not line:i+=1;continue
+  if line.startswith(':::box '):
+   title=line[7:];t=d.add_table(rows=1,cols=1);t.alignment=WD_TABLE_ALIGNMENT.CENTER;c=t.cell(0,0);p=c.paragraphs[0];p.add_run(title).bold=True;p.paragraph_format.space_after=Pt(5);i+=1
+   while i<len(lines) and lines[i].strip()!=':::':
+    tx=lines[i].strip()
+    if tx:
+     p=c.add_paragraph(style='List Bullet' if tx.startswith('- ') else 'Normal');text(p,tx[2:] if tx.startswith('- ') else tx);p.paragraph_format.space_after=Pt(4)
+     for run in p.runs:run.font.name='Times New Roman';run.font.size=Pt(10.5)
+    i+=1
+   borders=OxmlElement('w:tblBorders')
+   for side in ['top','left','bottom','right']:
+    e=OxmlElement('w:'+side);e.set(qn('w:val'),'single');e.set(qn('w:sz'),'8');e.set(qn('w:color'),'183247');borders.append(e)
+   t._tbl.tblPr.append(borders);t.rows[0]._tr.get_or_add_trPr().append(OxmlElement('w:cantSplit'));i+=1;continue
+  if line.startswith('- '):
+   p=d.add_paragraph(style='List Bullet');text(p,line[2:]);i+=1;continue
   if line.startswith('# '):d.add_paragraph(line[2:],'Title');i+=1;continue
   if line.startswith('## '):
    title=line[3:];d.add_paragraph(title,'Heading 1');refs=title=='References';i+=1;continue
@@ -44,7 +58,7 @@ def main():
   image=re.fullmatch(r'!\[([^]]*)\]\(([^)]+)\)',line)
   if image:
    p=d.add_paragraph();p.alignment=WD_ALIGN_PARAGRAPH.CENTER;p.paragraph_format.keep_with_next=True
-   p.add_run().add_picture(str((ROOT/'manuscript'/image.group(2)).resolve()),width=Inches(6.57));i+=1;continue
+   p.add_run().add_picture(str((ROOT/'manuscript'/image.group(2)).resolve()),width=Inches(5.5 if any(x in image.group(2) for x in ['architecture','decision-flow']) else 6.57));i+=1;continue
   if line.startswith('Figure 34.'):
    p=d.add_paragraph(line,'Caption');p.paragraph_format.keep_with_next=False;i+=1;continue
   if line.startswith('|'):
@@ -69,7 +83,7 @@ def main():
      p=c.paragraphs[0];p.paragraph_format.space_after=Pt(4);p.paragraph_format.space_before=Pt(4);p.paragraph_format.line_spacing=1.0
      r=p.add_run(tx);r.font.name='Times New Roman';r.font.size=Pt(10.5);r.bold=ri==0
      if ri==0:
-      sh=OxmlElement('w:shd');sh.set(qn('w:fill'),'E7EDF3');c._tc.get_or_add_tcPr().append(sh)
+      sh=OxmlElement('w:shd');sh.set(qn('w:fill'),'183247');r.font.color.rgb=RGBColor(255,255,255);c._tc.get_or_add_tcPr().append(sh)
      tcpr=c._tc.get_or_add_tcPr();mar=OxmlElement('w:tcMar')
      for side in ['left','right']:
       el=OxmlElement('w:'+side);el.set(qn('w:w'),'80');el.set(qn('w:type'),'dxa');mar.append(el)
@@ -93,6 +107,6 @@ def main():
    p.paragraph_format.space_after=Pt(12)
    for r in p.runs:r.font.size=Pt(11)
   i+=1
- d.core_properties.title='From Data Ownership to Data Sovereignty in Digital Agriculture';d.core_properties.author='Attlee Gamundani; Nyarai Gamundani; Mercy Chitauro; Thinah Moyo; Fungai Bhunu Shava; Maria Kanyama';d.core_properties.subject='Structured critical review of agricultural data governance';d.core_properties.comments=''
+ d.core_properties.title='From Data Ownership to Data Sovereignty in Digital Agriculture and Agri-Omics: A Multilevel Governance Framework';d.core_properties.author='Attlee Gamundani; Nyarai Gamundani; Mercy Chitauro; Thinah Moyo; Fungai Bhunu Shava; Maria Kanyama';d.core_properties.subject='Structured critical review of agricultural data governance';d.core_properties.comments=''
  out=ROOT/'manuscript/chapter34.docx';d.save(out);print(out)
 if __name__=='__main__':main()

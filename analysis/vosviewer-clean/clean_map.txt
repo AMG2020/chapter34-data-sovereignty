@@ -1,0 +1,396 @@
+﻿id	label	x	y	cluster	weight<Links>	weight<Total link strength>	weight<Occurrences>
+1	internet of things	0.5661	0.1053	3	222	333	353
+2	artificial intelligence	-0.0232	-0.0309	6	204	259	271
+3	federated learning	1.2202	-0.1657	7	142	220	248
+4	blockchain	0.6359	0.2609	10	152	189	196
+5	precision agriculture	0.378	-0.1031	6	162	154	164
+6	smart agriculture	0.5213	0.0686	3	139	140	151
+7	machine learning	0.2211	-0.0136	12	149	143	147
+8	agriculture	-0.4013	0.0344	1	159	127	140
+9	sustainability	-0.342	-0.0122	4	152	113	128
+10	data sharing	-0.1736	0.0992	8	126	103	123
+11	smart farming	0.2856	0.0244	8	122	98	106
+12	data privacy	0.9942	-0.0258	7	115	101	105
+13	deep learning	0.6044	-0.1101	7	108	94	99
+14	digital agriculture	-0.1165	0.0356	8	110	85	89
+15	security	0.6733	0.1611	3	95	80	81
+16	privacy	0.4108	0.1763	3	96	74	80
+17	benefit sharing	-1.1164	-0.1059	2	65	59	75
+18	edge computing	0.8459	0.0417	3	78	61	68
+19	data governance	-0.1777	0.0844	9	84	60	67
+20	big data	0.0183	0.1274	9	87	55	62
+21	sustainable agriculture	0.0334	-0.052	4	99	55	60
+22	smart contract	0.5371	0.286	10	66	56	57
+23	precision farming	0.269	-0.0666	6	85	52	52
+24	food security	-0.5925	-0.1082	2	74	47	51
+25	data security	1.4208	0.0353	11	53	48	49
+26	climate change	-0.5968	-0.0891	4	73	40	48
+27	remote sensing	0.2267	-0.1758	4	71	38	46
+28	traceability	0.3604	0.3823	10	54	40	44
+29	access and benefit sharing	-1.1714	-0.0993	2	41	36	38
+30	biodiversity	-1.0395	-0.0786	2	67	34	38
+31	nagoya protocol	-1.3418	-0.0776	2	40	34	35
+32	precision livestock farming	0.01	0.0712	5	50	31	34
+33	genetic resources	-1.2597	-0.1078	2	36	32	33
+34	sustainable development	-0.2273	0.0266	1	61	30	33
+35	blockchain technology	0.4004	0.0248	10	49	31	31
+36	cloud computing	0.448	0.1945	3	51	28	30
+37	data sovereignty	-0.1668	0.0784	8	50	28	30
+38	interoperability	-0.0305	0.2197	8	61	30	30
+39	leaf diseases	3.1098	-0.2652	11	12	30	30
+40	digital transformation	-0.2666	0.0907	8	58	29	29
+41	plant genetic resources	-1.2049	-0.0812	2	39	28	29
+42	data management	0.0548	0.2616	5	44	21	28
+43	cybersecurity	0.2778	-0.0137	3	53	26	27
+44	ai	0.1135	-0.0671	1	54	24	26
+45	conservation	-1.0963	-0.0698	2	34	21	24
+46	disease	2.8148	-0.1926	11	16	24	24
+47	traditional knowledge	-1.4626	-0.0799	2	27	21	23
+48	augmentation image	2.9606	-0.2042	11	9	22	22
+49	convention on biological diversity	-1.2281	-0.0877	2	30	21	22
+50	crop yield prediction	0.9212	-0.2722	7	35	21	21
+51	data ownership	-0.4432	0.1066	9	41	18	21
+52	disease classification	3.2946	-0.4421	11	5	21	21
+53	agriculture 4.0	0.3585	-0.0711	6	37	20	20
+54	authentication	0.6834	0.1821	3	27	19	20
+55	digitalization	-0.2576	0.0689	8	48	19	20
+56	one health	-0.3417	0.1801	5	21	15	20
+57	data	-0.3618	0.1196	8	44	18	19
+58	energy efficiency	0.4672	0.0727	3	43	18	19
+59	ethics	-0.5306	-0.0535	4	46	19	19
+60	agricultural data	-0.2612	0.1297	9	20	15	18
+61	decision support systems	0.2596	-0.1258	5	42	17	18
+62	genomics	-0.845	0.0717	2	32	16	18
+63	industry 4.0	0.0853	0.1392	5	39	18	18
+64	intellectual property rights	-1.2459	-0.0615	2	24	18	18
+65	smallholder farmers	-0.4718	-0.1444	1	37	14	18
+66	transparency	-0.1562	0.0725	1	46	17	18
+67	access and benefit-sharing	-1.2982	-0.1207	2	21	16	17
+68	cnn	1.3804	-0.2698	7	20	15	17
+69	intellectual property	-1.2021	-0.1279	2	25	17	17
+70	trust	-0.1063	0.1687	8	31	17	17
+71	challenges	-0.2936	-0.0919	1	33	15	16
+72	sensors	0.0073	0.1186	4	44	16	16
+73	smart cities	0.2562	0.0557	12	40	16	16
+74	smart irrigation	0.3095	-0.1683	4	33	15	16
+75	supply chain management	0.3575	0.1985	10	35	15	16
+76	cbd	-1.3004	-0.0543	2	28	15	15
+77	computer vision	0.347	0.0232	5	25	15	15
+78	data analytics	0.0538	0.1102	9	34	14	15
+79	digital twin	0.4243	0.1262	5	34	15	15
+80	edge intelligence	1.0461	-0.1565	7	31	15	15
+81	explainable ai	0.54	-0.1491	6	34	15	15
+82	farmers	-0.4044	0.1391	1	33	13	15
+83	supply chain	0.5035	0.3053	10	37	14	15
+84	sustainable farming	0.6543	-0.2371	6	37	14	15
+85	agribusiness	-0.4514	-0.0534	1	37	13	14
+86	automation	0.2912	0.1884	5	39	14	14
+87	convolutional neural networks (cnns)	2.9396	-0.4437	11	12	14	14
+88	disease detection	1.3642	-0.1978	7	21	13	14
+89	distributed learning	1.4252	-0.2341	7	27	14	14
+90	food safety	-0.4295	-0.0089	1	24	12	14
+91	policy	-0.71	0.0202	2	26	12	14
+92	resource optimization	0.1863	-0.1103	6	43	14	14
+93	robotics	0.1734	0.0201	6	30	14	14
+94	severity levels	2.9421	-0.4324	11	6	14	14
+95	technology adoption	-0.1676	0.1312	4	26	14	14
+96	wireless sensor networks	0.3401	0.0986	4	29	12	14
+97	africa	-0.7184	-0.1326	1	24	11	13
+98	aquaculture	-0.3097	-0.1445	1	10	7	13
+99	data protection	-0.1947	-0.0467	9	22	11	13
+100	differential privacy	1.0685	-0.2365	7	22	13	13
+101	digital technology	-0.1032	0.2634	4	19	10	13
+102	edge ai	0.7917	-0.2054	6	24	11	13
+103	environmental monitoring	0.4644	0.1232	5	31	10	13
+104	environmental sustainability	-0.0305	-0.0604	12	38	12	13
+105	ethical ai	-0.3163	-0.0484	4	51	13	13
+106	farmers' rights	-1.3411	-0.0866	2	22	13	13
+107	governance	-0.5811	0.0382	8	30	13	13
+108	machine learning (ml)	0.804	-0.0181	3	28	13	13
+109	redd+	-0.9543	-0.1676	1	13	11	13
+110	scalability	0.1325	0.1891	8	38	13	13
+111	agricultural products	0.7767	0.43	10	12	12	12
+112	agrobiodiversity	-0.85	-0.0594	2	20	11	12
+113	animal welfare	-0.0415	0.1044	5	24	12	12
+114	climate-smart agriculture	-0.136	-0.1297	6	40	12	12
+115	crop disease detection	1.3221	-0.2088	7	26	12	12
+116	crop monitoring	0.2163	-0.1594	6	32	12	12
+117	data analysis	0.1277	-0.0791	5	25	10	12
+118	data integrity	0.5011	0.1546	3	28	12	12
+119	data spaces	-0.2504	0.2057	5	22	12	12
+120	digital divide	-0.343	-0.1832	1	38	11	12
+121	livelihoods	-0.7297	-0.1627	1	17	10	12
+122	metadata	-0.3609	0.1056	5	13	9	12
+123	ontology	-0.5313	0.1199	5	15	9	12
+124	wireless sensor network	0.908	0.2777	3	22	11	12
+125	(cnn)-(fl)	3.0838	-0.2113	11	5	11	11
+126	access	-1.1574	-0.0504	2	31	11	11
+127	adaptation	-1.3192	-0.1126	2	13	6	11
+128	adoption	-0.3368	-0.0605	4	22	11	11
+129	anomaly detection	0.7048	0.0779	3	34	10	11
+130	biotechnology	-0.9252	-0.0129	2	22	11	11
+131	china	-0.6837	-0.0426	1	11	6	11
+132	convolutional neural network (cnn)	3.4608	-0.4206	11	4	11	11
+133	cryptography	1.0958	0.3885	3	15	9	11
+134	decentralization	0.3509	0.3481	10	24	10	11
+135	fair data	-0.6236	0.1858	9	19	9	11
+136	gis	-0.0144	0.1337	5	13	6	11
+137	healthcare	0.4754	0.0373	3	25	11	11
+138	iot security	0.5722	0.1169	3	20	9	11
+139	open data	-0.1582	0.094	9	17	8	11
+140	privacy preservation	1.1156	-0.0641	7	20	9	11
+141	privacy-preserving ai	1.0531	-0.2982	7	18	10	11
+142	technology	-0.229	0.0664	1	38	11	11
+143	uav	0.8968	0.0266	3	23	9	11
+144	unmanned aerial vehicles	0.3522	0.209	3	22	11	11
+145	access and benefit sharing (abs)	-1.3343	-0.0798	2	14	9	10
+146	agricultural supply chain	0.7406	0.3058	10	20	9	10
+147	agroforestry	-0.9524	-0.1407	1	10	7	10
+148	big data analytics	-0.4122	-0.0582	1	25	9	10
+149	convolutional neural network	1.1158	-0.1017	7	10	9	10
+150	data quality	-0.3149	0.02	5	24	10	10
+151	drone	0.0614	0.1163	1	26	9	10
+152	ethiopia	-0.7337	-0.1121	1	6	4	10
+153	fair principles	-0.3351	0.2574	9	12	9	10
+154	genebanks	-1.4155	-0.0692	2	19	8	10
+155	hyperledger fabric	0.7045	0.4046	10	15	9	10
+156	livelihood	-0.8613	0.0041	1	12	8	10
+157	livestock	-0.0979	0.2678	5	29	9	10
+158	management	-0.4608	-0.0549	1	19	9	10
+159	predictive analytics	0.3899	-0.1831	7	27	10	10
+160	privacy protection	1.5107	0.3071	10	11	8	10
+161	resource management	0.3999	0.0411	6	24	10	10
+162	sustainable development goals	-0.1135	-0.0639	4	26	8	10
+163	wsn	1.1222	0.2638	3	21	8	10
+164	(cnn)_(fl)	2.8413	-0.2013	11	6	9	9
+165	access control	0.8343	0.2968	3	22	7	9
+166	agricultural robotics	0.0192	-0.1295	6	24	9	9
+167	agricultural technology	0.1858	-0.2768	7	19	8	9
+168	ai ethics	-0.2596	-0.0226	4	18	7	9
+169	applications	-0.0531	-0.0505	1	29	9	9
+170	data integration	0.1237	-0.2195	7	24	9	9
+171	database	-0.028	0.174	4	5	3	9
+172	digital twins	0.3611	-0.1434	6	25	9	9
+173	drones	0.1169	-0.1344	4	24	9	9
+174	fog computing	0.8173	0.0569	3	23	9	9
+175	generative ai	0.4425	-0.2428	6	17	8	9
+176	india	-0.7129	-0.0528	2	18	8	9
+177	international treaty on plant genetic resources for food and agriculture	-1.4036	-0.0863	2	14	9	9
+178	livestock management	0.2414	0.11	5	23	9	9
+179	plant variety protection	-1.4064	-0.0973	2	19	9	9
+180	quantum computing	0.6096	0.1447	3	27	9	9
+181	real-time monitoring	0.5887	-0.0172	6	31	9	9
+182	reinforcement learning	0.6071	0.2497	5	17	8	9
+183	sensor networks	0.0802	0.0107	3	21	8	9
+184	surveillance	-0.0699	0.2183	5	15	8	9
+185	sustainable development goals (sdgs)	-0.2879	-0.0452	4	19	7	9
+186	tinyml	1.083	0.1094	3	11	9	9
+187	transfer learning	1.4801	-0.1404	7	14	9	9
+188	unmanned aerial vehicles (uavs)	0.5182	0.1217	6	24	9	9
+189	water management	-0.284	-0.1299	4	17	8	9
+190	agricultural	0.5796	0.0473	3	10	7	8
+191	agricultural research	-0.4937	0.0776	1	13	8	8
+192	attacks	0.8863	0.2053	3	15	8	8
+193	biodiversity conservation	-0.7164	-0.142	1	17	7	8
+194	circular economy	-0.1955	0.1094	8	14	6	8
+195	climate resilience	0.0998	-0.1586	6	29	8	8
+196	collaboration	-0.3635	0.0981	1	9	4	8
+197	convolutional neural networks	1.5449	-0.2965	7	15	8	8
+198	dairy farming	0.1969	0.1322	8	23	8	8
+199	data reuse	-0.5178	0.2869	9	12	8	8
+200	data science	-0.4038	0.0465	5	22	8	8
+201	developing countries	-0.5684	-0.0175	2	18	7	8
+202	efficiency	-0.1024	-0.0435	8	21	6	8
+203	ethereum	0.672	0.3436	10	19	8	8
+204	farmers’ rights	-1.3748	-0.0942	2	17	8	8
+205	farming	-0.5912	0.1676	9	16	7	8
+206	food supply chain	-0.3368	0.1235	8	25	7	8
+207	food systems	-0.5521	0.095	9	25	8	8
+208	ghana	-0.6961	-0.2216	1	8	5	8
+209	homomorphic encryption	1.0117	0.04	7	22	8	8
+210	irrigation	0.1868	0.0849	5	10	5	8
+211	itpgrfa	-1.3773	-0.0783	2	17	7	8
+212	lightweight cryptography	1.0826	0.2833	3	10	7	8
+213	monitoring	-0.1087	0.1148	4	16	7	8
+214	non-iid data	1.2772	-0.2818	7	15	8	8
+215	open access	-0.6379	0.1628	9	24	8	8
+216	patents	-1.076	-0.0608	2	12	8	8
+217	plant breeding	-1.08	-0.1004	2	23	8	8
+218	resilience	-0.2638	0.157	5	20	7	8
+219	systematic literature review	-0.1445	0.1623	8	22	8	8
+220	trips	-1.4461	-0.1047	2	14	8	8
+221	vietnam	-0.4965	-0.1586	1	6	5	8
+222	agri-food	-0.1409	0.366	8	21	7	7
+223	agricultural big data	-0.0143	-0.0373	4	8	6	7
+224	agricultural biodiversity	-1.408	-0.1354	2	7	5	7
+225	agricultural innovation	-0.5816	-0.1632	4	17	7	7
+226	agricultural iot	0.7127	0.0244	3	22	7	7
+227	agricultural supply chains	0.8176	-0.3411	7	14	7	7
+228	antimicrobial resistance	-0.3751	0.2467	5	5	5	7
+229	bibliometric analysis	-0.0401	0.1483	4	18	6	7
+230	block chain	0.2274	0.3103	1	10	6	7
+231	capacity building	-0.7838	-0.1466	2	14	6	7
+232	climate	-0.5242	-0.014	1	20	6	7
+233	cyber-physical systems	0.4584	-0.0243	6	17	7	7
+234	data storage	0.002	0.2649	9	16	6	7
+235	decision support system	-0.0717	-0.0136	9	20	6	7
+236	digital innovation	-0.5054	-0.1063	2	20	5	7
+237	digital sequence information (dsi)	-1.3813	-0.0681	2	13	6	7
+238	digitalisation	-0.1828	0.2264	8	17	7	7
+239	encryption	-0.0589	-0.1473	1	12	6	7
+240	equity	-1.1118	-0.1641	1	15	7	7
+241	ethnobotany	-1.6568	-0.0985	2	6	5	7
+242	food	-0.4099	0.0827	1	15	7	7
+243	genetic diversity	-1.3268	-0.047	2	17	6	7
+244	indigenous knowledge	-0.9693	-0.1424	1	12	7	7
+245	institutions	-0.8996	-0.1405	1	5	5	7
+246	internet of drones (iod)	0.5281	0.1394	6	10	7	7
+247	ipfs	0.7069	0.3221	10	20	7	7
+248	lstm	0.83	-0.2685	7	22	7	7
+249	neural network	-0.4183	0.3727	9	11	6	7
+250	object detection	0.3388	-0.1055	6	14	7	7
+251	open source	-0.3689	0.1982	4	11	5	7
+252	pest detection	0.3178	-0.3263	7	15	7	7
+253	plant disease detection	1.4209	-0.2802	7	16	7	7
+254	productivity	-0.5346	-0.2117	1	17	5	7
+255	public health	-0.4377	0.1425	5	18	6	7
+256	rural development	-0.7323	-0.0232	1	18	5	7
+257	severity analysis	1.552	-0.2832	7	4	7	7
+258	simulation	-0.2296	-0.1783	1	19	7	7
+259	smart city	1.0075	0.4416	6	8	5	7
+260	smart farm	0.6059	0.3773	5	12	4	7
+261	aes	1.1863	0.2863	3	5	5	6
+262	agricultural data sharing	0.4281	0.3122	1	8	5	6
+263	agricultural economics	-0.3665	-0.1972	1	15	6	6
+264	agriculture 5.0	0.5019	-0.2064	6	12	6	6
+265	algorithmic bias	-0.3846	-0.0922	6	22	6	6
+266	animal health	0.2815	0.234	5	11	4	6
+267	attribute-based encryption	0.569	0.4816	5	8	5	6
+268	classification	0.3384	0.1165	5	8	5	6
+269	climate change mitigation	-0.5183	-0.119	1	18	5	6
+270	collective action	-1.3156	-0.0431	2	10	3	6
+271	crop	-0.4582	0.1262	2	19	4	6
+272	data encryption	0.9923	0.2822	3	10	5	6
+273	data infrastructure	-0.6835	0.058	9	10	6	6
+274	decision making	-0.1128	-0.2128	1	14	3	6
+275	decision support	-0.0158	-0.1173	4	11	6	6
+276	digital technologies	-0.3809	-0.2022	8	18	4	6
+277	disease management	-0.2884	0.0773	5	15	5	6
+278	distributed ledger	0.4326	0.404	5	13	6	6
+279	ecosystem services	-0.979	-0.1586	1	8	6	6
+280	edge-ai	0.7956	-0.0186	3	12	6	6
+281	epidemiology	-0.3793	0.1415	5	5	4	6
+282	explainable ai (xai)	1.006	-0.3275	7	17	6	6
+283	fao	-1.0302	0.0118	2	14	6	6
+284	food sovereignty	-0.7567	-0.1219	1	13	6	6
+285	food system	-0.3215	0.1377	5	14	6	6
+286	gender	-0.888	-0.1095	1	7	4	6
+287	genome editing	-0.7537	0.0821	2	8	6	6
+288	genomic selection	-0.6808	0.0628	2	11	6	6
+289	human-wildlife conflict	-0.9802	-0.1841	1	5	6	6
+290	iot in agriculture	0.3925	-0.3717	7	13	4	6
+291	irrigation management	-0.0723	-0.1442	4	13	6	6
+292	land tenure	-1.0538	-0.117	1	7	3	6
+293	large language models	0.3496	-0.2842	6	12	6	6
+294	lorawan	1.0054	0.1942	3	11	6	6
+295	marine genetic resources	-1.1677	-0.1108	2	12	6	6
+296	multi-omics integration	-0.58	-0.0288	2	13	6	6
+297	pesticides	-0.719	-0.052	1	5	3	6
+298	plant disease	1.2269	-0.3594	7	9	5	6
+299	predictive modeling	-0.5319	-0.0376	1	13	6	6
+300	predictive models	-0.0097	-0.0905	12	17	6	6
+301	privacy-preserving machine learning	1.6007	-0.298	7	13	6	6
+302	protected areas	-0.9638	-0.1815	1	5	5	6
+303	resource-constrained devices	1.0923	0.0783	3	17	4	6
+304	responsible innovation	-0.3711	0.0384	4	12	5	6
+305	rice	-0.9533	0.0848	2	9	4	6
+306	sdgs	-0.1177	-0.138	4	27	6	6
+307	sensor	-0.0364	0.2002	4	10	6	6
+308	smart farms	0.138	0.1196	4	13	5	6
+309	smart home	0.6881	0.4577	5	13	6	6
+310	technological innovation	-0.206	0.1506	8	9	3	6
+311	uavs	0.1584	-0.0767	6	12	6	6
+312	utilization	-1.5896	-0.1108	2	12	6	6
+313	5g	0.7678	-0.0966	3	18	5	5
+314	agricultural internet of things	1.6094	0.3039	10	8	3	5
+315	agricultural productivity	0.9869	-0.3267	7	11	4	5
+316	agricultural sector	-0.4002	0.0908	8	9	4	5
+317	agritech	-0.0134	-0.1266	4	12	5	5
+318	ai governance	-0.4052	-0.0496	4	5	4	5
+319	ai in agriculture	0.3149	0.0548	5	14	5	5
+320	autonomous systems	0.5286	-0.1869	6	11	4	5
+321	benefits	-0.8716	-0.1359	1	11	5	5
+322	bioeconomy	-0.5359	-0.1012	4	18	5	5
+323	bioprospecting	-1.3293	-0.064	2	14	5	5
+324	cameroon	-0.8835	-0.0648	1	5	3	5
+325	certification	-0.673	-0.1597	1	8	5	5
+326	citizen science	-0.3678	-0.0934	6	7	4	5
+327	cloud security	0.894	0.2847	3	11	4	5
+328	cocoa	-0.654	-0.2274	1	10	5	5
+329	conflict	-1.1758	-0.1813	1	1	1	5
+330	convention on biological diversity (cbd)	-1.4394	-0.0662	2	8	5	5
+331	dairy	-0.2172	0.179	4	13	4	5
+332	dairy industry	-0.1449	0.2044	1	15	5	5
+333	data economy	-0.2667	0.3212	8	14	5	5
+334	data interoperability	-0.368	0.1558	5	6	4	5
+335	data privacy and security	0.0368	-0.1024	4	20	5	5
+336	data space	-0.1904	0.3932	8	9	5	5
+337	deep learning (dl)	1.1287	0.0149	3	7	5	5
+338	deep reinforcement learning	0.8742	-0.0779	3	13	4	5
+339	development	-0.2488	-0.2027	1	14	5	5
+340	digital sequence information	-1.21	-0.0858	2	12	5	5
+341	distributed machine learning	0.7122	-0.0748	6	13	5	5
+342	distributive justice	-1.4504	-0.1614	2	7	5	5
+343	drought	-0.7479	0.1229	9	6	4	5
+344	drug discovery	-0.7338	-0.0613	2	14	4	5
+345	energy consumption	0.7646	0.2688	6	8	5	5
+346	environment	-0.4925	-0.1928	1	15	4	5
+347	european union	-0.4709	0.1083	8	5	3	5
+348	food traceability	0.6356	0.385	10	13	4	5
+349	forests	-0.8584	-0.1539	1	10	5	5
+350	gdpr	0.1052	-0.0552	4	13	5	5
+351	germplasm	-1.3261	-0.0747	2	16	5	5
+352	greenhouse	1.0443	0.3396	3	10	4	5
+353	health	-0.5787	-0.1422	4	13	5	5
+354	hyperspectral imaging	0.7182	-0.3842	6	8	5	5
+355	inclusivity	-0.3321	-0.1281	4	16	5	5
+356	information	-1.6372	-0.1054	2	4	3	5
+357	innovation	-0.5993	-0.1936	1	16	5	5
+358	integration	0.183	0.2257	5	17	5	5
+359	internet	-0.1459	0.171	4	16	4	5
+360	intrusion detection	0.9998	0.1071	3	10	5	5
+361	land use	-0.4279	-0.1931	4	6	5	5
+362	maize	-0.6271	-0.1536	1	7	3	5
+363	mobilenetv2	1.4444	-0.2755	7	12	5	5
+364	model compression	1.1998	0.0073	3	11	5	5
+365	models	-0.2117	-0.1808	4	4	3	5
+366	multilateral system	-1.4957	-0.0918	2	9	5	5
+367	network security	0.9478	0.2448	3	20	5	5
+368	neural networks	0.7551	0.1083	3	12	5	5
+369	nutrition	-0.5395	-0.18	4	7	4	5
+370	open science	-0.766	0.0957	9	13	5	5
+371	participation	-0.7065	-0.1857	1	7	3	5
+372	pest management	-0.7605	-0.1072	1	20	4	5
+373	power	-0.2769	0.1614	8	13	4	5
+374	privacy-preserving	0.6263	-0.3372	7	14	5	5
+375	random forest	0.9119	0.0638	3	19	5	5
+376	regenerative agriculture	-0.1572	-0.172	4	16	5	5
+377	renewable energy	-0.1535	-0.0837	12	16	5	5
+378	research data	-0.6754	0.2759	9	5	4	5
+379	review	-0.3096	-0.2517	1	9	5	5
+380	risk assessment	0.6442	0.0247	12	8	4	5
+381	safety	-0.0095	0.2203	1	8	4	5
+382	secure communication	0.7171	0.197	3	21	5	5
+383	security and privacy	0.9309	0.4397	6	8	5	5
+384	sensor fusion	0.5412	-0.142	6	15	5	5
+385	smartphone	-0.2524	0.218	4	14	5	5
+386	south africa	-0.9428	-0.1272	1	3	2	5
+387	stakeholders	0.0383	0.2113	8	12	3	5
+388	sub-saharan africa	-0.7054	0.2691	9	8	3	5
+389	sustainable food systems	-0.384	-0.0952	6	17	5	5
+390	synthetic biology	-0.8949	-0.029	2	14	5	5
+391	systematic review	-0.4995	-0.068	1	13	4	5
+392	unmanned aerial vehicle	0.6596	-0.0395	3	11	5	5
+393	upov	-1.4626	-0.1073	2	11	5	5
+394	value chain	-0.6006	0.0574	1	13	5	5
+395	weather forecasting	0.8301	-0.3785	7	9	4	5

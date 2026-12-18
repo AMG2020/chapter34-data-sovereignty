@@ -1,18 +1,29 @@
-# Chapter 34: From Data Ownership to Data Sovereignty in Digital Agriculture
+# Chapter 34 — From Data Ownership to Data Sovereignty in Digital Agriculture and Agri-Omics: A Multilevel Governance Framework
 
-Reproducibility materials for the completed structured critical-review manuscript. The title is unchanged. The final cited corpus comprises 28 sources: 19 academic reports, eight primary legal, policy or practice sources and one software manual. Every retained academic report received substantive AI-assisted reading; every primary source was checked at the units specified in the reading register. There was no independent second human appraisal.
+Completed structured critical-review manuscript and reproducibility materials, updated 18 December 2026. The author-approved expanded title is used throughout. The 70-source corpus contains 35 academic reports, 34 legal/policy/practice sources and one VOSviewer manual. Every retained source has a substantive reading unit, appraisal and traceable analytical role. Reading units distinguish complete substantive readings from specified technical or primary-source sections. No independent second human appraisal is claimed.
 
-## Read the chapter and evidence
+## Read the chapter
 
-- [Manuscript](manuscript/chapter34.md)
-- [Final bibliography](references/final-bibliography.csv), [RIS](references/final-bibliography.ris), [BibTeX](references/final-bibliography.bib)
-- [Source reading and appraisal](evidence/source-reading-register.csv)
-- [Claim-to-source register](evidence/claim-register.csv)
-- [Method](methods/critical-review-method.md) and [reproduction](methods/reproduction.md)
-- [Scope and evidence status](analysis/status.json)
+- [Word manuscript](manuscript/chapter34.docx) and [Markdown source](manuscript/chapter34.md)
+- [Whole-corpus evidence matrix](evidence/whole-corpus-evidence-matrix.csv), [readable matrix](evidence/whole-corpus-evidence-matrix.md)
+- [Reading register](evidence/source-reading-register.csv), [claim register](evidence/claim-register.csv), [recommendations R1–R7](evidence/recommendation-register.csv)
+- [Bibliography CSV](references/final-bibliography.csv), [RIS](references/final-bibliography.ris), [BibTeX](references/final-bibliography.bib)
+- [Method](methods/critical-review-method.md), [reproduction](methods/reproduction.md), [evidence status](analysis/status.json)
 
-This is a purposive critical review. It does not claim exhaustive search coverage, completed screening of the earlier 3,644-record Rayyan set, a completed systematic review or field-wide bibliometric findings. A separate bounded VOSviewer keyword analysis describes the unscreened Scopus search export; it is not the eligible-study corpus. Its governance framework and worked scenarios are normative synthesis. The [historical archive](archive/README.md) preserves earlier retrieval and incomplete screening without relabelling those records as eligible evidence.
+## Figures and the literature landscape
 
-Public metadata, source locators, reading units, appraisals, reasoning links and build code make the final analytical corpus inspectable. Publisher full texts, restricted database exports, reviewer notes and personal contact details are not redistributed. Follow the public source links for the documents; a Git repository of references does not make all source content freely redistributable.
+Publication artwork in [figures](figures) contains four editable SVGs and vector PDFs, with 400 dpi PNGs for Word: a cleaned VOSviewer landscape, transformation-chain swimlane, five-level architecture and decision flowchart. Navy, dark teal, burgundy and charcoal on white are supplemented with shapes and line styles. No yellow or pale diagram fills are used in the publication figures. Native VOSviewer screenshots are retained as unmodified software artifacts, separate from the publication rendering.
 
-Run `python scripts/audit_release.py` to validate retained-source closure, claim links, bibliography counts, title preservation and public-file checksums. See reproduction instructions to rebuild the Word chapter. This audit checks structural integrity, not the truth of a scholarly judgement or independent human approval.
+The [cleaned map](analysis/vosviewer-clean) is derived from a separate broad Scopus export of 3,454 input records, not 70 eligible studies. Eighteen documented thesaurus replacements precede fractional graph construction and native VOSviewer 1.6.20 layout/clustering. The saved network has 395 nodes, 5,058 links and 12 clusters. All are retained in the publication rendering, with selected labels outside the graph. Reopening saved native files preserves the recorded state; an identical fresh random optimization is not promised.
+
+The [selected-corpus coverage diagnostic](analysis/selected-corpus-density) matches 16 of 35 academic reports by exact DOI to that export, 15 with keywords. These produce 7 repeated nodes at minimum occurrence 2, not a complete map of all 35 academic reports. Missing records are not assigned invented author keywords. The chapter consequently uses the broad map for orientation and the full evidence matrix for synthesis. No institutional-silo or causal claim is inferred from visual separation.
+
+## Scope, rights and use
+
+This is a purposive critical review. It does not claim exhaustive screening of the earlier 3,644-record Rayyan archive, field-wide coverage, pooled intervention effectiveness or universal legal applicability. Earlier retrieval and incomplete screening remain in the labelled [historical archive](archive/README.md). The old uncleaned map is a prior artifact, not the current publication figure.
+
+The revision strengthens political economy, collective institutions, African agency, non-crop agri-omics, model sovereignty and practical accountability. The CBD COP17 update is sourced to the Secretariat’s 18 December 2026 implementation account, not an independently retrieved adopted Decision 17/14 text. The Namibian ABS analysis addresses the examined Act, not every regulation or notice. Official practice accounts are distinguished from independent outcome evaluations.
+
+Public references do not confer redistribution rights over publisher full texts, restricted Scopus exports or third-party content. Those files and private working material are excluded. See [RIGHTS.md](RIGHTS.md). The named human authors retain responsibility for the final chapter and submission; AI assistance is disclosed in the manuscript and reading register. Book-editor requirements for AI-assisted procedural artwork and final human author review must be applied before submission; this repository does not certify publisher acceptance.
+
+Run `python scripts/audit_release.py` for structural integrity, source coverage, graph consistency and checksums. This verifies files and relationships, not the truth of an interpretation or independent human approval.

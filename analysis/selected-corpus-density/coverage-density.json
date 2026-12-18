@@ -1,0 +1,176 @@
+{
+  "status": "coverage diagnostic for the completed 70-source corpus; metadata incomplete for a complete academic-subset map",
+  "academic_reports": 35,
+  "registered_sources": 70,
+  "matched_by_exact_doi_in_existing_scopus_export": 16,
+  "matched_with_author_keywords": 15,
+  "minimum_occurrences": 2,
+  "nodes": 7,
+  "edges": 9,
+  "component_sizes": [
+    6,
+    1
+  ],
+  "isolates": 1,
+  "density": 0.42857142857142855,
+  "not_a_final_subset_test": "Sources absent from the broad export require verified author-keyword metadata before final testing; absence is not zero keywords. No author-created keywords substituted.",
+  "figure_decision": "Use cleaned broad Scopus map for orientation and the whole-corpus matrix for synthesis; the available metadata do not support a complete selected-literature map. Node and cluster counts are descriptive diagnostics, not targets for tuning.",
+  "raw_scopus_sha256": "9522a9f06634b5dca9199a75e3b476567280e7611fea9613ec6660605a607cbc",
+  "keyword_counts": {
+    "agriculture": 3,
+    "data sovereignty": 3,
+    "digital agriculture": 3,
+    "big data": 3,
+    "trust": 3,
+    "data infrastructure": 2,
+    "ethics": 2,
+    "finest-grained filter service": 1,
+    "access control": 1,
+    "json filtering": 1,
+    "agricultural data spaces": 1,
+    "policy enforcement": 1,
+    "attribute-based access control": 1,
+    "urban agriculture": 1,
+    "data governance": 1,
+    "community gardens": 1,
+    "philadelphia": 1,
+    "land insecurity": 1,
+    "farm data": 1,
+    "data spaces": 1,
+    "value sensitive design": 1,
+    "privacy enhancing technologies": 1,
+    "secure collaborative research": 1,
+    "privacy preserving framework": 1,
+    "data ownership": 1,
+    "data sharing": 1,
+    "institutional memory": 1,
+    "open science": 1,
+    "research cultures": 1,
+    "data precarity": 1,
+    "fair": 1,
+    "genomics": 1,
+    "metadata": 1,
+    "transcriptomics": 1,
+    "data standards": 1,
+    "data reuse": 1,
+    "institutional analysis": 1,
+    "livestock system": 1,
+    "benin": 1,
+    "policy coherence": 1,
+    "digital innovation": 1,
+    "barriers": 1,
+    "smart farming": 1,
+    "agri-data sharing": 1,
+    "drivers": 1,
+    "systematic literature review": 1,
+    "data protection": 1,
+    "african law": 1,
+    "personal data": 1,
+    "agricultural data": 1,
+    "digital agricultural service": 1,
+    "informed consent": 1,
+    "gdpr": 1,
+    "eu code of conduct": 1,
+    "access and benefit sharing (abs)": 1,
+    "digital sequence information (dsi)": 1,
+    "ownership": 1,
+    "stewardship": 1,
+    "farmers\u2019 rights": 1,
+    "australia": 1,
+    "grains industry": 1,
+    "multi-level perspective": 1,
+    "social practice theory": 1,
+    "socio-technical transitions": 1,
+    "data": 1,
+    "transparency": 1,
+    "privacy": 1,
+    "governance": 1,
+    "law": 1,
+    "ireland": 1,
+    "precision agriculture": 1,
+    "food sovereignty": 1,
+    "land grab": 1
+  },
+  "matched_sources": [
+    {
+      "source_id": "CR12",
+      "doi": "10.15439/2026F1053",
+      "author_keywords_present": true
+    },
+    {
+      "source_id": "CR20",
+      "doi": "10.5304/jafscd.2026.154.017",
+      "author_keywords_present": true
+    },
+    {
+      "source_id": "CR10",
+      "doi": "10.1007/s10460-024-10674-0",
+      "author_keywords_present": true
+    },
+    {
+      "source_id": "CR21",
+      "doi": "10.15439/2026F1512",
+      "author_keywords_present": true
+    },
+    {
+      "source_id": "CR02",
+      "doi": "10.1017/dap.2025.10050",
+      "author_keywords_present": true
+    },
+    {
+      "source_id": "CR22",
+      "doi": "10.5334/dsj-2026-035",
+      "author_keywords_present": true
+    },
+    {
+      "source_id": "CR11",
+      "doi": "10.1093/gigascience/giae106",
+      "author_keywords_present": true
+    },
+    {
+      "source_id": "CR23",
+      "doi": "10.3389/past.2025.15108",
+      "author_keywords_present": true
+    },
+    {
+      "source_id": "CR26",
+      "doi": "10.1016/j.jrurstud.2024.103390",
+      "author_keywords_present": false
+    },
+    {
+      "source_id": "CR25",
+      "doi": "10.1016/j.atech.2024.100477",
+      "author_keywords_present": true
+    },
+    {
+      "source_id": "CR04",
+      "doi": "10.1080/17579961.2023.2245673",
+      "author_keywords_present": true
+    },
+    {
+      "source_id": "CR18",
+      "doi": "10.1007/s10676-020-09543-1",
+      "author_keywords_present": true
+    },
+    {
+      "source_id": "CR53",
+      "doi": "10.3389/fpls.2021.686728",
+      "author_keywords_present": true
+    },
+    {
+      "source_id": "CR24",
+      "doi": "10.1016/j.njas.2018.11.002",
+      "author_keywords_present": true
+    },
+    {
+      "source_id": "CR27",
+      "doi": "10.1016/j.njas.2019.04.007",
+      "author_keywords_present": true
+    },
+    {
+      "source_id": "CR45",
+      "doi": "10.1080/03066150.2017.1415887",
+      "author_keywords_present": true
+    }
+  ]
+}

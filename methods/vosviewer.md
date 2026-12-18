@@ -1,21 +1,9 @@
-# Bounded exploratory VOSviewer analysis
+# VOSviewer landscape and analytical bridge
 
-This is the saved historical VOSviewer 1.6.20 analysis of a broad, unscreened Scopus retrieval, not an eligibility-screened review corpus. It is separate from the 28-source critical review. See analysis/vosviewer/scopus_search_log.json for the exact query, retrieval date and database; pilot_settings.json records observed settings and limitations. The raw database export is not redistributed. Its SHA-256 is 9522a9f06634b5dca9199a75e3b476567280e7611fea9613ec6660605a607cbc. This limits independent reconstruction from raw records without lawful access; the saved map and figure remain independently inspectable.
+The current publication figure uses the cleaned 395-node, 5,058-link, 12-cluster network in `analysis/vosviewer-clean`. See its README and `methods/reproduction.md` for settings, thesaurus, file formats and rebuilding. The 3,454-record broad Scopus retrieval is separate from the 70-source critical-review corpus. Table 34.1 provides an interpretive bridge to the synthesis; the whole-corpus matrix links all 70 reviewed sources to chapter sections and recommendations.
 
-## Reopen in VOSviewer
+The selected-academic-source diagnostic matches only 16 of 35 reports to the historical export by exact DOI; 15 have keywords. Its seven repeated nodes do not represent a complete selected-corpus map. Missing keywords were not invented.
 
-1. Download pilot_author_keywords_map.txt and pilot_author_keywords_network.txt from analysis/vosviewer to the same local folder.
-2. Open VOSviewer, select Open, and supply the map file and network file in their corresponding fields. These are saved-map files, not Scopus CSV imports.
-3. Select Network Visualization. Occurrences is the size weight. Inspect all labels interactively or use the supplied figure.
+The earlier, uncleaned 402-node, 5,366-link, 11-cluster network in `analysis/vosviewer` and its associated old rendering are retained as historical artifacts. They are not the current chapter figure and their counts must not be substituted for the cleaned network. The old `render_vosviewer.py` script is likewise historical. Native screenshots retain the software's own display colours; publication artwork has a separate dark palette.
 
-The saved state has 402 nodes, 5,366 links, 11 clusters and one connected component. Author-keyword co-occurrence used fractional counting, minimum five occurrences, all qualifying keywords selected, no thesaurus. Coordinates and cluster IDs are original exports. Colour palettes and visible labels may differ across interfaces without changing the graph. The printed figure uses a documented display palette keyed to these original cluster IDs.
-
-The source has 3,454 records, 2,814 with author keywords. Native import may deduplicate; an exact native retained-document count was not captured. VOSviewer reported 8,328 keyword labels; an independent casefolded parser found 8,323. The difference is unresolved. The latter parser yields 5,368 links and is not substituted for the native 5,366-link graph. Advanced layout/clustering settings and random seeds were not fully preserved. Reopening the saved coordinates reproduces the saved state; identical fresh optimisation cannot be claimed.
-
-## Re-render and audit
-
-Install requirements.txt, then run `python scripts/render_vosviewer.py` and `python scripts/audit_release.py`. The renderer uses native coordinates and all native nodes and links, scales node area by occurrence weight, and places selected labels without changing node positions. It writes the PNG for the chapter. Label placement and colours are display choices. Cluster assignments have not been substantively validated; co-occurrence cannot establish eligibility, intervention effectiveness or exhaustive field coverage.
-
-## Bridge to the critical review
-
-Table 34.8 provides an interpretive crosswalk from saved keyword vocabularies to the chapter's appraised sources and evidence boundaries. It is not a record-to-cluster join, a statement that every cited document is in the Scopus export, or a sequential eligibility funnel. No successive narrowed-map series was performed. Primary instruments and guidance may lack author keywords and are not made into artificial keyword nodes.
+Raw Scopus records are excluded from redistribution. Reopening the saved clean map and network reproduces the supplied coordinates and assignments. A fresh randomized optimization need not produce identical coordinates or clusters. Visual separation does not establish institutional isolation or causal effects.

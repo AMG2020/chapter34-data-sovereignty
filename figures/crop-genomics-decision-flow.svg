@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="396pt" height="435.6pt" viewBox="0 0 396 435.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-18T22:39:17.533326</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 435.6 
+L 396 435.6 
+L 396 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 36.72 46.44 
+L 200.88 46.44 
+Q 204.12 46.44 204.12 43.2 
+L 204.12 16.56 
+Q 204.12 13.32 200.88 13.32 
+L 36.72 13.32 
+Q 33.48 13.32 33.48 16.56 
+L 33.48 43.2 
+Q 33.48 46.44 36.72 46.44 
+z
+" clip-path="url(#p5fbadf30a0)" style="fill: #183247; stroke: #183247; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 25.2 100.08 
+L 118.8 66.96 
+L 212.4 100.08 
+L 118.8 133.2 
+z
+" clip-path="url(#p5fbadf30a0)" style="fill: #ffffff; stroke: #183247; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 25.2 189.36 
+L 118.8 156.24 
+L 212.4 189.36 
+L 118.8 222.48 
+z
+" clip-path="url(#p5fbadf30a0)" style="fill: #ffffff; stroke: #183247; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 25.2 278.64 
+L 118.8 245.52 
+L 212.4 278.64 
+L 118.8 311.76 
+z
+" clip-path="url(#p5fbadf30a0)" style="fill: #ffffff; stroke: #183247; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 25.2 357.84 
+L 118.8 324.72 
+L 212.4 357.84 
+L 118.8 390.96 
+z
+" clip-path="url(#p5fbadf30a0)" style="fill: #ffffff; stroke: #183247; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 118.8 47.36127 
+Q 118.8 56.162994 118.8 63.790783 
+" clip-path="url(#p5fbadf30a0)" style="fill: none; stroke: #183247; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 120.4 60.590783 
+L 118.8 63.790783 
+L 117.2 60.590783 
+z
+" clip-path="url(#p5fbadf30a0)" style="fill: #183247; stroke: #183247; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 118.8 135.199687 
+Q 118.8 144.719453 118.8 153.065283 
+" clip-path="url(#p5fbadf30a0)" style="fill: none; stroke: #183247; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 120.4 149.865283 
+L 118.8 153.065283 
+L 117.2 149.865283 
+z
+" clip-path="url(#p5fbadf30a0)" style="fill: #183247; stroke: #183247; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 118.8 224.479687 
+Q 118.8 233.999453 118.8 242.345283 
+" clip-path="url(#p5fbadf30a0)" style="fill: none; stroke: #183247; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 120.4 239.145283 
+L 118.8 242.345283 
+L 117.2 239.145283 
+z
+" clip-path="url(#p5fbadf30a0)" style="fill: #183247; stroke: #183247; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 118.8 313.762852 
+Q 118.8 318.242282 118.8 321.547776 
+" clip-path="url(#p5fbadf30a0)" style="fill: none; stroke: #183247; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 120.4 318.347776 
+L 118.8 321.547776 
+L 117.2 318.347776 
+z
+" clip-path="url(#p5fbadf30a0)" style="fill: #183247; stroke: #183247; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 276.12 122.76 
+L 379.08 122.76 
+L 379.08 77.4 
+L 276.12 77.4 
+z
+" clip-path="url(#p5fbadf30a0)" style="fill: #ffffff; stroke: #76243c; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 214.397314 100.08 
+Q 244.800116 100.08 274.028982 100.08 
+" clip-path="url(#p5fbadf30a0)" style="fill: none; stroke-dasharray: 3.885,1.68; stroke-dashoffset: 0; stroke: #76243c; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 270.828982 98.48 
+L 274.028982 100.08 
+L 270.828982 101.68 
+z
+" clip-path="url(#p5fbadf30a0)" style="fill: #76243c; stroke-dasharray: 3.885,1.68; stroke-dashoffset: 0; stroke: #76243c; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 279.36 212.04 
+L 375.84 212.04 
+Q 379.08 212.04 379.08 208.8 
+L 379.08 169.92 
+Q 379.08 166.68 375.84 166.68 
+L 279.36 166.68 
+Q 276.12 166.68 276.12 169.92 
+L 276.12 208.8 
+Q 276.12 212.04 279.36 212.04 
+z
+" clip-path="url(#p5fbadf30a0)" style="fill: #ffffff; stroke: #075a60; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 214.397314 189.36 
+Q 244.800116 189.36 274.028982 189.36 
+" clip-path="url(#p5fbadf30a0)" style="fill: none; stroke: #075a60; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 270.828982 187.76 
+L 274.028982 189.36 
+L 270.828982 190.96 
+z
+" clip-path="url(#p5fbadf30a0)" style="fill: #075a60; stroke: #075a60; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 276.12 301.32 
+L 379.08 301.32 
+L 379.08 255.96 
+L 276.12 255.96 
+z
+" clip-path="url(#p5fbadf30a0)" style="fill: #ffffff; stroke: #76243c; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 214.397314 278.64 
+Q 244.800116 278.64 274.028982 278.64 
+" clip-path="url(#p5fbadf30a0)" style="fill: none; stroke-dasharray: 3.885,1.68; stroke-dashoffset: 0; stroke: #76243c; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 270.828982 277.04 
+L 274.028982 278.64 
+L 270.828982 280.24 
+z
+" clip-path="url(#p5fbadf30a0)" style="fill: #76243c; stroke-dasharray: 3.885,1.68; stroke-dashoffset: 0; stroke: #76243c; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 276.12 380.52 
+L 379.08 380.52 
+L 379.08 335.16 
+L 276.12 335.16 
+z
+" clip-path="url(#p5fbadf30a0)" style="fill: #ffffff; stroke: #76243c; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 214.397314 357.84 
+Q 244.800116 357.84 274.028982 357.84 
+" clip-path="url(#p5fbadf30a0)" style="fill: none; stroke-dasharray: 3.885,1.68; stroke-dashoffset: 0; stroke: #76243c; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 270.828982 356.24 
+L 274.028982 357.84 
+L 270.828982 359.44 
+z
+" clip-path="url(#p5fbadf30a0)" style="fill: #76243c; stroke-dasharray: 3.885,1.68; stroke-dashoffset: 0; stroke: #76243c; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 36.72 432.36 
+L 200.88 432.36 
+Q 204.12 432.36 204.12 429.12 
+L 204.12 404.64 
+Q 204.12 401.4 200.88 401.4 
+L 36.72 401.4 
+Q 33.48 401.4 33.48 404.64 
+L 33.48 429.12 
+Q 33.48 432.36 36.72 432.36 
+z
+" clip-path="url(#p5fbadf30a0)" style="fill: #ffffff; stroke: #075a60; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 118.8 392.959687 
+Q 118.8 396.718073 118.8 399.302522 
+" clip-path="url(#p5fbadf30a0)" style="fill: none; stroke: #075a60; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 120.4 396.102522 
+L 118.8 399.302522 
+L 117.2 396.102522 
+z
+" clip-path="url(#p5fbadf30a0)" style="fill: #075a60; stroke: #075a60; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 8.4px; font-family: 'Times New Roman'; text-anchor: middle; fill: #ffffff" x="118.8" y="31.890094" transform="rotate(-0 118.8 31.890094)">Crop collection → genomic records</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.4px; font-family: 'Times New Roman'; fill: #183247" transform="translate(88.627594 94.071129)">Authority, permit,</text>
+    <text style="font-size: 8.4px; font-family: 'Times New Roman'; fill: #183247" transform="translate(83.578406 102.938625)">consent and mandate</text>
+    <text style="font-size: 8.4px; font-family: 'Times New Roman'; fill: #183247" transform="translate(96.40875 110.95759)">documented?</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.4px; font-family: 'Times New Roman'; fill: #183247" transform="translate(83.921625 183.351129)">Sensitive knowledge</text>
+    <text style="font-size: 8.4px; font-family: 'Times New Roman'; fill: #183247" transform="translate(86.144344 191.377969)">or precise locations</text>
+    <text style="font-size: 8.4px; font-family: 'Times New Roman'; fill: #183247" transform="translate(84.513562 199.396934)">in proposed release?</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.4px; font-family: 'Times New Roman'; fill: #183247" transform="translate(91.390406 273.473754)">Commercial use</text>
+    <text style="font-size: 8.4px; font-family: 'Times New Roman'; fill: #183247" transform="translate(91.389094 280.657969)">within approved</text>
+    <text style="font-size: 8.4px; font-family: 'Times New Roman'; fill: #183247" transform="translate(86.142375 288.676934)">purpose and terms?</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.4px; font-family: 'Times New Roman'; fill: #183247" transform="translate(90.458531 352.037848)">Access, benefits,</text>
+    <text style="font-size: 8.4px; font-family: 'Times New Roman'; fill: #183247" transform="translate(95.123156 359.850094)">remedy duties</text>
+    <text style="font-size: 8.4px; font-family: 'Times New Roman'; fill: #183247" transform="translate(92.213344 367.869059)">ready to verify?</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: start; fill: #075a60" x="125.28" y="146.630156" transform="rotate(-0 125.28 146.630156)">Yes</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: start; fill: #075a60" x="125.28" y="235.914219" transform="rotate(-0 125.28 235.914219)">No sensitive detail</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: start; fill: #075a60" x="125.28" y="320.150156" transform="rotate(-0 125.28 320.150156)">Yes</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.2px; font-family: 'Times New Roman'; fill: #76243c" transform="translate(316.212891 94.444422)">HOLD</text>
+    <text style="font-size: 8.2px; font-family: 'Times New Roman'; fill: #76243c" transform="translate(302.657266 102.042234)">Obtain missing</text>
+    <text style="font-size: 8.2px; font-family: 'Times New Roman'; fill: #76243c" transform="translate(312.125703 111.220469)">clearance</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #76243c" x="244.8" y="92.88" transform="rotate(-0 244.8 92.88)">No / unclear</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.2px; font-family: 'Times New Roman'; fill: #075a60" transform="translate(288.723031 183.794891)">REDACT / RESTRICT</text>
+    <text style="font-size: 8.2px; font-family: 'Times New Roman'; fill: #075a60" transform="translate(293.093375 191.524031)">Minimise disclosure;</text>
+    <text style="font-size: 8.2px; font-family: 'Times New Roman'; fill: #075a60" transform="translate(295.050484 200.500469)">re-check the release</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #075a60" x="244.8" y="182.16" transform="rotate(-0 244.8 182.16)">Yes</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.2px; font-family: 'Times New Roman'; fill: #76243c" transform="translate(307.100641 273.004422)">ESCALATE</text>
+    <text style="font-size: 8.2px; font-family: 'Times New Roman'; fill: #76243c" transform="translate(302.169109 281.424797)">ABS office and</text>
+    <text style="font-size: 8.2px; font-family: 'Times New Roman'; fill: #76243c" transform="translate(305.165953 288.952141)">rights holders</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #76243c" x="244.8" y="271.44" transform="rotate(-0 244.8 271.44)">No / unclear</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.2px; font-family: 'Times New Roman'; fill: #76243c" transform="translate(316.212891 352.204422)">HOLD</text>
+    <text style="font-size: 8.2px; font-family: 'Times New Roman'; fill: #76243c" transform="translate(297.309328 359.802234)">Assign parties and</text>
+    <text style="font-size: 8.2px; font-family: 'Times New Roman'; fill: #76243c" transform="translate(292.760891 368.152141)">resolve delivery gaps</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: middle; fill: #76243c" x="244.8" y="350.64" transform="rotate(-0 244.8 350.64)">No</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.4px; font-family: 'Times New Roman'; text-anchor: middle; fill: #075a60" x="118.8" y="418.897969" transform="rotate(-0 118.8 418.897969)">GO: release / transfer as approved</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; text-anchor: start; fill: #075a60" x="125.28" y="398.630156" transform="rotate(-0 125.28 398.630156)">Yes</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8.2px; font-family: 'Times New Roman'; text-anchor: middle; fill: #343a40" x="198" y="10.013875" transform="rotate(-0 198 10.013875)">A changed purpose requires a new decision.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p5fbadf30a0">
+   <rect x="0" y="0" width="396" height="435.6"/>
+  </clipPath>
+ </defs>
+</svg>

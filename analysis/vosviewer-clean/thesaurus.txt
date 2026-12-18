@@ -1,0 +1,19 @@
+label	replace by
+artificial intelligence (ai)	artificial intelligence
+artificial intelligence(ai)	artificial intelligence
+benefit-sharing	benefit sharing
+big-data	big data
+data-governance	data governance
+data-ownership	data ownership
+data-sharing	data sharing
+data-sovereignty	data sovereignty
+deep-learning	deep learning
+digital farming	digital agriculture
+federated learning (fl)	federated learning
+federated-learning	federated learning
+internet of things (iot)	internet of things
+internet of things(iot)	internet of things
+internet-of-things	internet of things
+iot	internet of things
+machine-learning	machine learning
+smart contracts	smart contract

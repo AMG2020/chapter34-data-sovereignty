@@ -278,5 +278,425 @@
     "public_full_text_or_instrument": "https://annals-csis.org/Volume_47/drp/1512.html",
     "review_unit": "Complete substantive report, sections I–VIII and table/figure captions",
     "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "birhane": {
+    "source_id": "CR29",
+    "citation_key": "birhane",
+    "bibliographic_entry": "Birhane, A. (2020). Algorithmic Colonization of Africa. SCRIPTed, 17(2), 389–409. https://doi.org/10.2966/scrip.170220.389",
+    "doi": "10.2966/scrip.170220.389",
+    "public_locator": "https://doi.org/10.2966/scrip.170220.389",
+    "public_full_text_or_instrument": "https://ericbrasil.com.br/ferramentas_digitais_UNILAB/textos/Birhane.pdf",
+    "review_unit": "Complete substantive text, pp389–409, sections1–6",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "couldry": {
+    "source_id": "CR30",
+    "citation_key": "couldry",
+    "bibliographic_entry": "Couldry, N.; Mejias, U. A. (2019). Making data colonialism liveable: how might data’s social order be regulated?. Internet Policy Review, 8(2), 1–16. https://doi.org/10.14763/2019.2.1411",
+    "doi": "10.14763/2019.2.1411",
+    "public_locator": "https://doi.org/10.14763/2019.2.1411",
+    "public_full_text_or_instrument": "https://www.econstor.eu/bitstream/10419/214078/1/IntPolRev-2019-2-1411.pdf",
+    "review_unit": "Complete substantive text, printed pp1–12 (PDF2–13), including conclusion and postscript",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "delacroix": {
+    "source_id": "CR31",
+    "citation_key": "delacroix",
+    "bibliographic_entry": "Delacroix, S.; Lawrence, N. D. (2019). Bottom-up data Trusts: disturbing the ‘one size fits all’ approach to data governance. International Data Privacy Law, 9(4), 236–252. https://doi.org/10.1093/idpl/ipz014",
+    "doi": "10.1093/idpl/ipz014",
+    "public_locator": "https://doi.org/10.1093/idpl/ipz014",
+    "public_full_text_or_instrument": "https://pure-oai.bham.ac.uk/ws/files/91488711/ipz014.pdf",
+    "review_unit": "Complete substantive author-deposited publisher text, pp1–17 (PDF2–18), including implementation challenges and conclusion",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "giagnocavo": {
+    "source_id": "CR32",
+    "citation_key": "giagnocavo",
+    "bibliographic_entry": "Giagnocavo, C.; Hernández Cáceres, D. (2019). Creación de un nuevo bien común para las cooperativas agrícolas: Big data, TIC e intercambio de datos [Creating a new commons for agricultural cooperatives: Big data, ICT and data sharing]. CIRIEC Working Paper, 2019/20. https://doi.org/10.25518/CIRIEC.WP201920",
+    "doi": "10.25518/CIRIEC.WP201920",
+    "public_locator": "https://doi.org/10.25518/CIRIEC.WP201920",
+    "public_full_text_or_instrument": "https://www.ciriec.uliege.be/wp-content/uploads/2019/11/WP2019-20.pdf",
+    "review_unit": "English and Spanish abstracts; complete Spanish substantive text, pp6–20, including Table1, organisational examples and Almería case",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "agrigaia": {
+    "source_id": "CR33",
+    "citation_key": "agrigaia",
+    "bibliographic_entry": "Wamhof, T.; Bernardi, A.; Martini, D.; Leinberger, M.; Sinha, A.; Tapken, H.; Schliebitz, A.; Graf, H. (2023). Metadata Management and Asset Exchange in the Agricultural Data Ecosystem of the Project Agri-Gaia. Datenbank-Spektrum, 23, 107–115. https://doi.org/10.1007/s13222-023-00444-3",
+    "doi": "10.1007/s13222-023-00444-3",
+    "public_locator": "https://doi.org/10.1007/s13222-023-00444-3",
+    "public_full_text_or_instrument": "https://link.springer.com/content/pdf/10.1007/s13222-023-00444-3.pdf",
+    "review_unit": "Complete substantive text, pp107–114 (PDF1–8), sections1–8 and disclosures",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "unlearning": {
+    "source_id": "CR34",
+    "citation_key": "unlearning",
+    "bibliographic_entry": "Liu, S.; Yao, Y.; Jia, J.; Casper, S.; Baracaldo, N.; Hase, P.; Yao, Y.; Liu, C. Y.; Xu, X.; Li, H.; Varshney, K. R.; Bansal, M.; Koyejo, S.; Liu, Y. (2024). Rethinking Machine Unlearning for Large Language Models. https://doi.org/10.48550/arXiv.2402.08787 arXiv preprint, version6, 6 December 2024.",
+    "doi": "10.48550/arXiv.2402.08787",
+    "public_locator": "https://doi.org/10.48550/arXiv.2402.08787",
+    "public_full_text_or_instrument": "https://arxiv.org/abs/2402.08787v6",
+    "review_unit": "Complete substantive preprint v6, 6December2024, PDFpp1–13, sections1–7 and Tables1–3; bibliography not independently re-reviewed",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "afcfta": {
+    "source_id": "CR35",
+    "citation_key": "afcfta",
+    "bibliographic_entry": "African Union (2024b). Protocol to the Agreement Establishing the African Continental Free Trade Area on Digital Trade. https://au.int/sites/default/files/treaties/45079-treaty-EN_AfCFTA_Protocol_on_Digital_Trade.pdf",
+    "doi": "",
+    "public_locator": "https://au.int/sites/default/files/treaties/45079-treaty-EN_AfCFTA_Protocol_on_Digital_Trade.pdf",
+    "public_full_text_or_instrument": "https://au.int/sites/default/files/treaties/45079-treaty-EN_AfCFTA_Protocol_on_Digital_Trade.pdf",
+    "review_unit": "Articles19–25,47(2),48–50; adoption statement",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "auai": {
+    "source_id": "CR36",
+    "citation_key": "auai",
+    "bibliographic_entry": "African Union (2024a). Continental Artificial Intelligence Strategy: Harnessing AI for Africa’s Development and Prosperity. https://au.int/sites/default/files/documents/44004-doc-EN-_Continental_AI_Strategy_July_2024.pdf",
+    "doi": "",
+    "public_locator": "https://au.int/sites/default/files/documents/44004-doc-EN-_Continental_AI_Strategy_July_2024.pdf",
+    "public_full_text_or_instrument": "https://au.int/sites/default/files/documents/44004-doc-EN-_Continental_AI_Strategy_July_2024.pdf",
+    "review_unit": "Section2.2 guiding principles, section2.3 objectives, and section2.4.2.2(i) agriculture (printed pp28–29,37–38)",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "ftc": {
+    "source_id": "CR37",
+    "citation_key": "ftc",
+    "bibliographic_entry": "Federal Trade Commission (2026). Statement of Chairman Andrew N. Ferguson, joined by Commissioner Mark R. Meador, in the Matter of Deere & Company. https://www.ftc.gov/system/files/ftc_gov/pdf/deere-chairman-ferguson-statement.pdf",
+    "doi": "",
+    "public_locator": "https://www.ftc.gov/system/files/ftc_gov/pdf/deere-chairman-ferguson-statement.pdf",
+    "public_full_text_or_instrument": "https://www.ftc.gov/system/files/ftc_gov/pdf/deere-chairman-ferguson-statement.pdf",
+    "review_unit": "Complete four-page statement dated8July2026, including cited settlement terms and footnotes",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "kaop": {
+    "source_id": "CR38",
+    "citation_key": "kaop",
+    "bibliographic_entry": "Onyango, P. O.; Makhoka, S. (2026). Foundation for transforming Kenya’s agriculture: KAOP-AgData Hub. https://www.cgiar.org/news-events/news/foundation-transforming-kenyas-agriculture-kaop-agdata-hub",
+    "doi": "",
+    "public_locator": "https://www.cgiar.org/news-events/news/foundation-transforming-kenyas-agriculture-kaop-agdata-hub",
+    "public_full_text_or_instrument": "https://www.cgiar.org/news-events/news/foundation-transforming-kenyas-agriculture-kaop-agdata-hub",
+    "review_unit": "Complete substantive institutional article, title through farmer-observer account and concluding discussion,27January2026",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "woah": {
+    "source_id": "CR39",
+    "citation_key": "woah",
+    "bibliographic_entry": "World Organisation for Animal Health (n.d.). Disease Data Collection. https://www.woah.org/en/what-we-do/animal-health-and-welfare/disease-data-collection/",
+    "doi": "",
+    "public_locator": "https://www.woah.org/en/what-we-do/animal-health-and-welfare/disease-data-collection/",
+    "public_full_text_or_instrument": "https://www.woah.org/en/what-we-do/animal-health-and-welfare/disease-data-collection/",
+    "review_unit": "WAHIS overview, animal-disease events module, alert procedure, monitoring system and WildEpi comparison; accessed18December2026",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "soil": {
+    "source_id": "CR40",
+    "citation_key": "soil",
+    "bibliographic_entry": "FAO; ITPS; GSBI; SCBD; EC (2020). State of knowledge of soil biodiversity: Status, challenges and potentialities. Summary for policy makers. https://doi.org/10.4060/cb1929en",
+    "doi": "10.4060/cb1929en",
+    "public_locator": "https://doi.org/10.4060/cb1929en",
+    "public_full_text_or_instrument": "https://www.fao.org/4/cb1929en/cb1929en.pdf",
+    "review_unit": "Definition of soil biodiversity (printedp2); section3 introduction and Agricultural industry (printedp14)",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "evo2": {
+    "source_id": "CR41",
+    "citation_key": "evo2",
+    "bibliographic_entry": "Arc Institute (2026). Evo2: Genome modeling and design across all domains of life. Repository documentation. https://github.com/ArcInstitute/evo2/blob/53f195997257c56c00e5ef8d33a54f5baad143a6/README.md",
+    "doi": "",
+    "public_locator": "https://github.com/ArcInstitute/evo2/blob/53f195997257c56c00e5ef8d33a54f5baad143a6/README.md",
+    "public_full_text_or_instrument": "https://github.com/ArcInstitute/evo2/blob/53f195997257c56c00e5ef8d33a54f5baad143a6/README.md",
+    "review_unit": "Pinned README introduction, requirements, checkpoints, scoring/embeddings/generation, Dataset and Training/Finetuning sections; commit53f195997257c56c00e5ef8d33a54f5baad143a6",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "cop17": {
+    "source_id": "CR42",
+    "citation_key": "cop17",
+    "bibliographic_entry": "Secretariat of the Convention on Biological Diversity (2026). Digital sequence information on genetic resources: COP17 implementation update. https://www.cbd.int/dsi-gr",
+    "doi": "",
+    "public_locator": "https://www.cbd.int/dsi-gr",
+    "public_full_text_or_instrument": "https://www.cbd.int/dsi-gr",
+    "review_unit": "Official page dated18December2026: COP17 Decision17/14 statement and complete2027–2028 implementation-task table",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "namibia": {
+    "source_id": "CR43",
+    "citation_key": "namibia",
+    "bibliographic_entry": "Republic of Namibia (2017). Access to Biological and Genetic Resources and Associated Traditional Knowledge Act 2 of 2017. https://www.meft.gov.na/files/downloads/ABS_ACT_No_.2_%202017.pdf",
+    "doi": "",
+    "public_locator": "https://www.meft.gov.na/files/downloads/ABS_ACT_No_.2_%202017.pdf",
+    "public_full_text_or_instrument": "https://www.meft.gov.na/files/downloads/ABS_ACT_No_.2_%202017.pdf",
+    "review_unit": "Sections1–5,8–13,17–19; official Gazette6343,27June2017",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "sykuta": {
+    "source_id": "CR44",
+    "citation_key": "sykuta",
+    "bibliographic_entry": "Sykuta, M. E. (2016). Big Data in Agriculture: Property Rights, Privacy and Competition in Ag Data Services. International Food and Agribusiness Management Review, 19(A), 57–74. https://ageconsearch.umn.edu/record/240696/files/320150137.pdf",
+    "doi": "",
+    "public_locator": "https://ageconsearch.umn.edu/record/240696/files/320150137.pdf",
+    "public_full_text_or_instrument": "https://ageconsearch.umn.edu/record/240696/files/320150137.pdf",
+    "review_unit": "Complete substantive body, printed pp. 57–71, and acknowledgements",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "fraser": {
+    "source_id": "CR45",
+    "citation_key": "fraser",
+    "bibliographic_entry": "Fraser, A. (2019). Land grab/data grab: precision agriculture and its new horizons. The Journal of Peasant Studies, 46(5), 893–912. https://doi.org/10.1080/03066150.2017.1415887",
+    "doi": "10.1080/03066150.2017.1415887",
+    "public_locator": "https://doi.org/10.1080/03066150.2017.1415887",
+    "public_full_text_or_instrument": "https://mural.maynoothuniversity.ie/id/eprint/12154/1/Fraser_Lamd_2018.pdf",
+    "review_unit": "Complete substantive body, pp. 893–908, sections 1–5 and disclosures",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "klerkxrose": {
+    "source_id": "CR46",
+    "citation_key": "klerkxrose",
+    "bibliographic_entry": "Klerkx, L.; Rose, D. (2020). Dealing with the game-changing technologies of Agriculture 4.0: How do we manage diversity and responsibility in food system transition pathways? Global Food Security, 24, 100347. https://doi.org/10.1016/j.gfs.2019.100347",
+    "doi": "10.1016/j.gfs.2019.100347",
+    "public_locator": "https://doi.org/10.1016/j.gfs.2019.100347",
+    "public_full_text_or_instrument": "https://centaur.reading.ac.uk/87901/9/1-s2.0-S2211912419301804-main.pdf",
+    "review_unit": "Complete substantive body, publisher pp. 1–5 (PDF pp. 3–7), sections 1–3 and disclosure",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "datasheets": {
+    "source_id": "CR47",
+    "citation_key": "datasheets",
+    "bibliographic_entry": "Gebru, T.; Morgenstern, J.; Vecchione, B.; Vaughan, J. W.; Wallach, H.; Daumé III, H.; Crawford, K. (2021). Datasheets for Datasets. arXiv:1803.09010v8, 1 December 2021. https://doi.org/10.48550/arXiv.1803.09010",
+    "doi": "10.48550/arXiv.1803.09010",
+    "public_locator": "https://doi.org/10.48550/arXiv.1803.09010",
+    "public_full_text_or_instrument": "https://arxiv.org/pdf/1803.09010",
+    "review_unit": "Complete main substantive text, sections 1–4, PDF pp. 1–11; questionnaire in section 3",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "modelcards": {
+    "source_id": "CR48",
+    "citation_key": "modelcards",
+    "bibliographic_entry": "Mitchell, M.; Wu, S.; Zaldivar, A.; Barnes, P.; Vasserman, L.; Hutchinson, B.; Spitzer, E.; Raji, I. D.; Gebru, T. (2019). Model Cards for Model Reporting. Proceedings of FAT* 2019, 220–229. https://doi.org/10.1145/3287560.3287596",
+    "doi": "10.1145/3287560.3287596",
+    "public_locator": "https://doi.org/10.1145/3287560.3287596",
+    "public_full_text_or_instrument": "https://arxiv.org/pdf/1810.03993",
+    "review_unit": "Complete substantive author-deposited conference text, PDF pp. 1–9, including both worked cards and discussion",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "bourtoule": {
+    "source_id": "CR49",
+    "citation_key": "bourtoule",
+    "bibliographic_entry": "Bourtoule, L.; Chandrasekaran, V.; Choquette-Choo, C. A.; Jia, H.; Travers, A.; Zhang, B.; Lie, D.; Papernot, N. (2020). Machine Unlearning. arXiv:1912.03817v3, 15 December 2020. https://doi.org/10.48550/arXiv.1912.03817",
+    "doi": "10.48550/arXiv.1912.03817",
+    "public_locator": "https://doi.org/10.48550/arXiv.1912.03817",
+    "public_full_text_or_instrument": "https://arxiv.org/pdf/1912.03817",
+    "review_unit": "Sections I–III and IV.A–B, PDF pp. 1–7: definition, assumptions and SISA construction",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "aubry": {
+    "source_id": "CR50",
+    "citation_key": "aubry",
+    "bibliographic_entry": "Aubry, S. (2019). The Future of Digital Sequence Information for Plant Genetic Resources for Food and Agriculture. Frontiers in Plant Science, 10, 1046. https://doi.org/10.3389/fpls.2019.01046",
+    "doi": "10.3389/fpls.2019.01046",
+    "public_locator": "https://doi.org/10.3389/fpls.2019.01046",
+    "public_full_text_or_instrument": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2019.01046/full",
+    "review_unit": "Complete substantive body: introduction through actionable recommendations, including policy-options table and disclosures",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "scholz22": {
+    "source_id": "CR51",
+    "citation_key": "scholz22",
+    "bibliographic_entry": "Scholz, A. H.; Freitag, J.; Lyal, C. H. C.; et al. (2022). Multilateral benefit-sharing from digital sequence information will support both science and biodiversity conservation. Nature Communications, 13, 1086. https://doi.org/10.1038/s41467-022-28594-0",
+    "doi": "10.1038/s41467-022-28594-0",
+    "public_locator": "https://doi.org/10.1038/s41467-022-28594-0",
+    "public_full_text_or_instrument": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8866420/",
+    "review_unit": "Complete substantive commentary, policy model, limitations and disclosures",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "sett24": {
+    "source_id": "CR52",
+    "citation_key": "sett24",
+    "bibliographic_entry": "Sett, S.; Kress, W. J.; Halewood, M.; et al. (2024). Harmonize rules for digital sequence information benefit-sharing across UN frameworks. Nature Communications, 15, 8745. https://doi.org/10.1038/s41467-024-52994-z",
+    "doi": "10.1038/s41467-024-52994-z",
+    "public_locator": "https://doi.org/10.1038/s41467-024-52994-z",
+    "public_full_text_or_instrument": "https://www.nature.com/articles/s41467-024-52994-z",
+    "review_unit": "Substantive commentary: interoperability argument, three lessons, two harmonisation options, Summary and Box 2; illustrative cases read",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "farmersrights": {
+    "source_id": "CR53",
+    "citation_key": "farmersrights",
+    "bibliographic_entry": "Wynberg, R.; Andersen, R.; Laird, S.; Kusena, K.; Prip, C.; Westengen, O. T. (2021). Farmers’ Rights and Digital Sequence Information: Crisis or Opportunity to Reclaim Stewardship Over Agrobiodiversity? Frontiers in Plant Science, 12, 686728. https://doi.org/10.3389/fpls.2021.686728",
+    "doi": "10.3389/fpls.2021.686728",
+    "public_locator": "https://doi.org/10.3389/fpls.2021.686728",
+    "public_full_text_or_instrument": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2021.686728/full",
+    "review_unit": "Ownership/stewardship argument, Tables 1–2, Farmers’ Rights discussion, both proposed pathways and conclusion; historical background inspected",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "prov": {
+    "source_id": "CR54",
+    "citation_key": "prov",
+    "bibliographic_entry": "W3C (2013). PROV-O: The PROV Ontology. W3C Recommendation, 30 April 2013. https://www.w3.org/TR/2013/REC-prov-o-20130430/",
+    "doi": "",
+    "public_locator": "https://www.w3.org/TR/2013/REC-prov-o-20130430/",
+    "public_full_text_or_instrument": "https://www.w3.org/TR/2013/REC-prov-o-20130430/",
+    "review_unit": "Section 3.1, Starting Point Terms, including derivation, attribution, delegation and worked example",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "odrl": {
+    "source_id": "CR55",
+    "citation_key": "odrl",
+    "bibliographic_entry": "W3C (2018). ODRL Information Model 2.2. W3C Recommendation, 15 February 2018. https://www.w3.org/TR/2018/REC-odrl-model-20180215/",
+    "doi": "",
+    "public_locator": "https://www.w3.org/TR/2018/REC-odrl-model-20180215/",
+    "public_full_text_or_instrument": "https://www.w3.org/TR/2018/REC-odrl-model-20180215/",
+    "review_unit": "Section 2 overview; section 2.1 Policy Class; normative Permission, Prohibition and Duty definitions in sections 2.6.1–2.6.3",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "dcat": {
+    "source_id": "CR56",
+    "citation_key": "dcat",
+    "bibliographic_entry": "W3C (2024). Data Catalog Vocabulary (DCAT) – Version 3. W3C Recommendation, 22 August 2024. https://www.w3.org/TR/2024/REC-vocab-dcat-3-20240822/",
+    "doi": "",
+    "public_locator": "https://www.w3.org/TR/2024/REC-vocab-dcat-3-20240822/",
+    "public_full_text_or_instrument": "https://www.w3.org/TR/2024/REC-vocab-dcat-3-20240822/",
+    "review_unit": "Conformance overview and section 5.1 DCAT scope: Dataset, Distribution, DataService and catalog relationships",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "gaiax": {
+    "source_id": "CR57",
+    "citation_key": "gaiax",
+    "bibliographic_entry": "Gaia-X European Association for Data and Cloud AISBL (2022). Gaia-X Trust Framework, 22.10 release, sections 2.1–2.3. https://docs.gaia-x.eu/policy-rules-committee/trust-framework/22.10/",
+    "doi": "",
+    "public_locator": "https://docs.gaia-x.eu/policy-rules-committee/trust-framework/22.10/",
+    "public_full_text_or_instrument": "https://docs.gaia-x.eu/policy-rules-committee/trust-framework/22.10/",
+    "review_unit": "Complete framework overview, sections 2.1–2.3",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "ids": {
+    "source_id": "CR58",
+    "citation_key": "ids",
+    "bibliographic_entry": "International Data Spaces Association (2022). IDS Reference Architecture Model 4: Data Usage Control, section 4.1.6. Repository snapshot 72ca805e0a0d542c939d0992dec16c4e804740f0. https://github.com/International-Data-Spaces-Association/IDS-RAM_4_0/blob/72ca805e0a0d542c939d0992dec16c4e804740f0/documentation/4_Perspectives_of_the_Reference_Architecture_Model/4_1_Security_Perspective/4_1_6_Usage_Control.md",
+    "doi": "",
+    "public_locator": "https://github.com/International-Data-Spaces-Association/IDS-RAM_4_0/blob/72ca805e0a0d542c939d0992dec16c4e804740f0/documentation/4_Perspectives_of_the_Reference_Architecture_Model/4_1_Security_Perspective/4_1_6_Usage_Control.md",
+    "public_full_text_or_instrument": "https://github.com/International-Data-Spaces-Association/IDS-RAM_4_0/blob/72ca805e0a0d542c939d0992dec16c4e804740f0/documentation/4_Perspectives_of_the_Reference_Architecture_Model/4_1_Security_Perspective/4_1_6_Usage_Control.md",
+    "review_unit": "Introduction, organizational/legal rules, involved roles, usage language and Connector trust boundary in section 4.1.6",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "ecgpai": {
+    "source_id": "CR59",
+    "citation_key": "ecgpai",
+    "bibliographic_entry": "European Commission (2025). General-purpose AI obligations under the AI Act. Fact page, updated 1 August 2025. https://digital-strategy.ec.europa.eu/en/factpages/general-purpose-ai-obligations-under-ai-act",
+    "doi": "",
+    "public_locator": "https://digital-strategy.ec.europa.eu/en/factpages/general-purpose-ai-obligations-under-ai-act",
+    "public_full_text_or_instrument": "https://digital-strategy.ec.europa.eu/en/factpages/general-purpose-ai-obligations-under-ai-act",
+    "review_unit": "Complete substantive fact page, including scope notes and supporting-document distinctions",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "ecdga": {
+    "source_id": "CR60",
+    "citation_key": "ecdga",
+    "bibliographic_entry": "European Commission (2026). Data Governance Act explained. Sections on public-sector protected-data reuse and data intermediation services. Accessed 18 December 2026. https://digital-strategy.ec.europa.eu/en/policies/data-governance-act-explained",
+    "doi": "",
+    "public_locator": "https://digital-strategy.ec.europa.eu/en/policies/data-governance-act-explained",
+    "public_full_text_or_instrument": "https://digital-strategy.ec.europa.eu/en/policies/data-governance-act-explained",
+    "review_unit": "Public-sector reuse and data intermediation services sections, including structural separation and supervision",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "unesco": {
+    "source_id": "CR61",
+    "citation_key": "unesco",
+    "bibliographic_entry": "UNESCO (2021). Recommendation on the Ethics of Artificial Intelligence. Adopted 23 November 2021. https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence",
+    "doi": "",
+    "public_locator": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence",
+    "public_full_text_or_instrument": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence",
+    "review_unit": "Paragraphs 32–45 and 70–77: privacy, oversight, transparency, accountability, literacy and data policy",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "undrip": {
+    "source_id": "CR62",
+    "citation_key": "undrip",
+    "bibliographic_entry": "United Nations (2007). United Nations Declaration on the Rights of Indigenous Peoples. Articles 18–19 and 31–32. https://www.jus.uio.no/english/services/library/treaties/02/2-06/indigenous-peoples-rights-decl.html",
+    "doi": "",
+    "public_locator": "https://www.jus.uio.no/english/services/library/treaties/02/2-06/indigenous-peoples-rights-decl.html",
+    "public_full_text_or_instrument": "https://www.jus.uio.no/english/services/library/treaties/02/2-06/indigenous-peoples-rights-decl.html",
+    "review_unit": "Articles 18–19 and 31–32, complete text reproduced by University of Oslo treaty library",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "ungp": {
+    "source_id": "CR63",
+    "citation_key": "ungp",
+    "bibliographic_entry": "United Nations Human Rights Council (2011). Guiding Principles on Business and Human Rights: Implementing the United Nations “Protect, Respect and Remedy” Framework. A/HRC/17/31, annex. https://documents.un.org/doc/undoc/gen/g11/121/90/pdf/g1112190.pdf",
+    "doi": "",
+    "public_locator": "https://documents.un.org/doc/undoc/gen/g11/121/90/pdf/g1112190.pdf",
+    "public_full_text_or_instrument": "https://documents.un.org/doc/undoc/gen/g11/121/90/pdf/g1112190.pdf",
+    "review_unit": "Annex, Principles 29 and 31 with complete commentaries, printed pp. 24–27",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "faoabs": {
+    "source_id": "CR64",
+    "citation_key": "faoabs",
+    "bibliographic_entry": "FAO (2019). ABS Elements: Elements to Facilitate Domestic Implementation of Access and Benefit-Sharing for Different Subsectors of Genetic Resources for Food and Agriculture – with Explanatory Notes. Rome. https://www.fao.org/4/ca5088en/ca5088en.pdf",
+    "doi": "",
+    "public_locator": "https://www.fao.org/4/ca5088en/ca5088en.pdf",
+    "public_full_text_or_instrument": "https://www.fao.org/4/ca5088en/ca5088en.pdf",
+    "review_unit": "Animal resources background pp. 6–7; microorganism resources pp. 14–16; objective para. 14 and considerations para. 15(a)–(c)",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "faoanimal": {
+    "source_id": "CR65",
+    "citation_key": "faoanimal",
+    "bibliographic_entry": "FAO (2007). Global Plan of Action for Animal Genetic Resources and the Interlaken Declaration. Rome. https://catalog.ipbes.net/system/assessment/86/references/files/221/original/FAO_GPoA_for_Animal_Genetic_Resources.pdf",
+    "doi": "",
+    "public_locator": "https://catalog.ipbes.net/system/assessment/86/references/files/221/original/FAO_GPoA_for_Animal_Genetic_Resources.pdf",
+    "public_full_text_or_instrument": "https://catalog.ipbes.net/system/assessment/86/references/files/221/original/FAO_GPoA_for_Animal_Genetic_Resources.pdf",
+    "review_unit": "Background on pastoral mobility and ecosystems; Strategic Priority 1, rationale and all seven actions",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "malabo": {
+    "source_id": "CR66",
+    "citation_key": "malabo",
+    "bibliographic_entry": "African Union (2014). African Union Convention on Cyber Security and Personal Data Protection. Adopted at Malabo, 27 June 2014. https://dataprotection.org.gh/wp-content/uploads/2025/05/Malabo-Convention.pdf",
+    "doi": "",
+    "public_locator": "https://dataprotection.org.gh/wp-content/uploads/2025/05/Malabo-Convention.pdf",
+    "public_full_text_or_instrument": "https://dataprotection.org.gh/wp-content/uploads/2025/05/Malabo-Convention.pdf",
+    "review_unit": "Articles 13 and 16–19, complete principles and rights",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "oecdagri": {
+    "source_id": "CR67",
+    "citation_key": "oecdagri",
+    "bibliographic_entry": "Jouanjean, M.-A.; Casalini, F.; Wiseman, L.; Gray, E. (2020). Issues around data governance in the digital transformation of agriculture: The farmers’ perspective. OECD Food, Agriculture and Fisheries Papers, 146. https://doi.org/10.1787/53ecf2ab-en",
+    "doi": "10.1787/53ecf2ab-en",
+    "public_locator": "https://doi.org/10.1787/53ecf2ab-en",
+    "public_full_text_or_instrument": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2020/10/issues-around-data-governance-in-the-digital-transformation-of-agriculture_22817936/53ecf2ab-en.pdf",
+    "review_unit": "Executive summary; Box 5; complete section 4.1 on portability and repair",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "oecddata": {
+    "source_id": "CR68",
+    "citation_key": "oecddata",
+    "bibliographic_entry": "OECD (2025). OECD – Recommendation on Enhancing Access to and Sharing of Data (2021). Access to Public Research Data Toolkit, explanatory entry. https://www.oecd.org/en/publications/access-to-public-research-data-toolkit_a12e8998-en/oecd-recommendation-on-enhancing-access-to-and-sharing-of-data-2021_cd69b13a-en.html",
+    "doi": "",
+    "public_locator": "https://www.oecd.org/en/publications/access-to-public-research-data-toolkit_a12e8998-en/oecd-recommendation-on-enhancing-access-to-and-sharing-of-data-2021_cd69b13a-en.html",
+    "public_full_text_or_instrument": "https://www.oecd.org/en/publications/access-to-public-research-data-toolkit_a12e8998-en/oecd-recommendation-on-enhancing-access-to-and-sharing-of-data-2021_cd69b13a-en.html",
+    "review_unit": "Complete entry: Abstract, Overview, Background and Objectives",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "insdc": {
+    "source_id": "CR69",
+    "citation_key": "insdc",
+    "bibliographic_entry": "International Nucleotide Sequence Database Collaboration (2021). Spatio-temporal annotation policy, 18 November 2021. https://www.insdc.org/news/spatio-temporal-annotation-policy-18-11-2021/",
+    "doi": "",
+    "public_locator": "https://www.insdc.org/news/spatio-temporal-annotation-policy-18-11-2021/",
+    "public_full_text_or_instrument": "https://www.insdc.org/news/spatio-temporal-annotation-policy-18-11-2021/",
+    "review_unit": "Complete announcement: proposed country/region and collection-year fields, exceptions and staged implementation",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
+  },
+  "wipo": {
+    "source_id": "CR70",
+    "citation_key": "wipo",
+    "bibliographic_entry": "WIPO (2024). WIPO Treaty on Intellectual Property, Genetic Resources and Associated Traditional Knowledge. Adopted 24 May 2024, GRATK/DC/7. https://www.wipo.int/edocs/mdocs/tk/en/gratk_dc/gratk_dc_7.pdf",
+    "doi": "",
+    "public_locator": "https://www.wipo.int/edocs/mdocs/tk/en/gratk_dc/gratk_dc_7.pdf",
+    "public_full_text_or_instrument": "https://www.wipo.int/edocs/mdocs/tk/en/gratk_dc/gratk_dc_7.pdf",
+    "review_unit": "Articles 2–6 and 8: defined trigger, disclosure, non-retroactivity, remedies, systems and review",
+    "verification_state": "substantive cited unit read and appraised; AI-assisted"
   }
 }

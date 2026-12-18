@@ -1,62 +1,132 @@
 TY  - RPRT
-ID  - CR01
-TI  - AU Data Policy Framework
+ID  - malabo
 AU  - African Union
+TI  - African Union Convention on Cyber Security and Personal Data Protection
+PY  - 2014
+UR  - https://dataprotection.org.gh/wp-content/uploads/2025/05/Malabo-Convention.pdf
+N1  - Full reference: African Union (2014). African Union Convention on Cyber Security and Personal Data Protection. Adopted at Malabo, 27 June 2014. https://dataprotection.org.gh/wp-content/uploads/2025/05/Malabo-Convention.pdf
+N1  - Reading unit: Articles 13 and 16–19, complete principles and rights
+ER  -
+
+TY  - RPRT
+ID  - au
+AU  - African Union
+TI  - AU Data Policy Framework
 PY  - 2022
-UR  - https://au.int/sites/default/files/documents/42078-doc-DATA-POLICY-FRAMEWORKS-2024-ENG-V2.pdf
-N1  - African Union (2022). AU Data Policy Framework. https://www.au.int/en/documents/20220728/au-data-policy-framework
-ER  - 
+UR  - https://www.au.int/en/documents/20220728/au-data-policy-framework
+N1  - Full reference: African Union (2022). AU Data Policy Framework. https://www.au.int/en/documents/20220728/au-data-policy-framework
+N1  - Reading unit: Executive summary; section 5.1; section 5.6.1
+ER  -
+
+TY  - RPRT
+ID  - auai
+AU  - African Union
+TI  - Continental Artificial Intelligence Strategy: Harnessing AI for Africa’s Development and Prosperity
+PY  - 2024
+UR  - https://au.int/sites/default/files/documents/44004-doc-EN-_Continental_AI_Strategy_July_2024.pdf
+N1  - Full reference: African Union (2024a). Continental Artificial Intelligence Strategy: Harnessing AI for Africa’s Development and Prosperity. https://au.int/sites/default/files/documents/44004-doc-EN-_Continental_AI_Strategy_July_2024.pdf
+N1  - Reading unit: Section2.2 guiding principles, section2.3 objectives, and section2.4.2.2(i) agriculture (printed pp28–29,37–38)
+ER  -
+
+TY  - RPRT
+ID  - afcfta
+AU  - African Union
+TI  - Protocol to the Agreement Establishing the African Continental Free Trade Area on Digital Trade
+PY  - 2024
+UR  - https://au.int/sites/default/files/treaties/45079-treaty-EN_AfCFTA_Protocol_on_Digital_Trade.pdf
+N1  - Full reference: African Union (2024b). Protocol to the Agreement Establishing the African Continental Free Trade Area on Digital Trade. https://au.int/sites/default/files/treaties/45079-treaty-EN_AfCFTA_Protocol_on_Digital_Trade.pdf
+N1  - Reading unit: Articles19–25,47(2),48–50; adoption statement
+ER  -
+
+TY  - RPRT
+ID  - evo2
+AU  - Arc Institute
+TI  - Evo2: Genome modeling and design across all domains of life
+PY  - 2026
+UR  - https://github.com/ArcInstitute/evo2/blob/53f195997257c56c00e5ef8d33a54f5baad143a6/README.md
+N1  - Full reference: Arc Institute (2026). Evo2: Genome modeling and design across all domains of life. Repository documentation. https://github.com/ArcInstitute/evo2/blob/53f195997257c56c00e5ef8d33a54f5baad143a6/README.md
+N1  - Reading unit: Pinned README introduction, requirements, checkpoints, scoring/embeddings/generation, Dataset and Training/Finetuning sections; commit53f195997257c56c00e5ef8d33a54f5baad143a6
+ER  -
 
 TY  - JOUR
-ID  - CR02
-TI  - Shared Yet Owned: The Dual Path of Data Ownership in Agriculture: A Systematic Review
+ID  - aubry
+AU  - Aubry, S.
+TI  - The Future of Digital Sequence Information for Plant Genetic Resources for Food and Agriculture
+PY  - 2019
+UR  - https://doi.org/10.3389/fpls.2019.01046
+DO  - 10.3389/fpls.2019.01046
+N1  - Full reference: Aubry, S. (2019). The Future of Digital Sequence Information for Plant Genetic Resources for Food and Agriculture. Frontiers in Plant Science, 10, 1046. https://doi.org/10.3389/fpls.2019.01046
+N1  - Reading unit: Complete substantive body: introduction through actionable recommendations, including policy-options table and disclosures
+ER  -
+
+TY  - JOUR
+ID  - berisha
 AU  - Berisha, F.
 AU  - Mooney, P.
 AU  - Pourzolfaghar, Z.
 AU  - Helfert, M.
+TI  - Shared Yet Owned: The Dual Path of Data Ownership in Agriculture: A Systematic Review
 PY  - 2026
+UR  - https://doi.org/10.1017/dap.2025.10050
 DO  - 10.1017/dap.2025.10050
-UR  - https://www.cambridge.org/core/journals/data-and-policy/article/shared-yet-owned-the-dual-path-of-data-ownership-in-agriculture-a-systematic-review/F70D1CCA14E0A31B74B4CD0EF5CF74AA
-N1  - Berisha, F.; Mooney, P.; Pourzolfaghar, Z.; Helfert, M. (2026). Shared Yet Owned: The Dual Path of Data Ownership in Agriculture: A Systematic Review. Data & Policy, 8, e3. https://doi.org/10.1017/dap.2025.10050 First published online 29 December 2025.
-T2  - Data & Policy
-VL  - 8
-SP  - e3
-ER  - 
+N1  - Full reference: Berisha, F.; Mooney, P.; Pourzolfaghar, Z.; Helfert, M. (2026). Shared Yet Owned: The Dual Path of Data Ownership in Agriculture: A Systematic Review. Data & Policy, 8, e3. https://doi.org/10.1017/dap.2025.10050 First published online 29 December 2025.
+N1  - Reading unit: Complete substantive publisher HTML: introduction, methods, findings, discussion, limitations, conclusion and disclosures
+ER  -
 
 TY  - JOUR
-ID  - CR19
-TI  - Big Data in food and agriculture
+ID  - birhane
+AU  - Birhane, A.
+TI  - Algorithmic Colonization of Africa
+PY  - 2020
+UR  - https://doi.org/10.2966/scrip.170220.389
+DO  - 10.2966/scrip.170220.389
+N1  - Full reference: Birhane, A. (2020). Algorithmic Colonization of Africa. SCRIPTed, 17(2), 389–409. https://doi.org/10.2966/scrip.170220.389
+N1  - Reading unit: Complete substantive text, pp389–409, sections1–6
+ER  -
+
+TY  - RPRT
+ID  - bourtoule
+AU  - Bourtoule, L.
+AU  - Chandrasekaran, V.
+AU  - Choquette-Choo, C. A.
+AU  - Jia, H.
+AU  - Travers, A.
+AU  - Zhang, B.
+AU  - Lie, D.
+AU  - Papernot, N.
+TI  - Machine Unlearning. arXiv:1912.03817v3, 15 December 2020
+PY  - 2020
+UR  - https://doi.org/10.48550/arXiv.1912.03817
+DO  - 10.48550/arXiv.1912.03817
+N1  - Full reference: Bourtoule, L.; Chandrasekaran, V.; Choquette-Choo, C. A.; Jia, H.; Travers, A.; Zhang, B.; Lie, D.; Papernot, N. (2020). Machine Unlearning. arXiv:1912.03817v3, 15 December 2020. https://doi.org/10.48550/arXiv.1912.03817
+N1  - Reading unit: Sections I–III and IV.A–B, PDF pp. 1–7: definition, assumptions and SISA construction
+ER  -
+
+TY  - JOUR
+ID  - bronson
 AU  - Bronson, K.
 AU  - Knezevic, I.
+TI  - Big Data in food and agriculture
 PY  - 2016
+UR  - https://doi.org/10.1177/2053951716648174
 DO  - 10.1177/2053951716648174
-UR  - https://journals.sagepub.com/doi/full/10.1177/2053951716648174
-N1  - Bronson, K.; Knezevic, I. (2016). Big Data in food and agriculture. Big Data & Society, 3(1), 1–5. https://doi.org/10.1177/2053951716648174
-T2  - Big Data & Society
-VL  - 3
-IS  - 1
-SP  - 1
-EP  - 5
-ER  - 
+N1  - Full reference: Bronson, K.; Knezevic, I. (2016). Big Data in food and agriculture. Big Data & Society, 3(1), 1–5. https://doi.org/10.1177/2053951716648174
+N1  - Reading unit: Complete substantive publisher HTML, abstract through conclusion and disclosures
+ER  -
 
 TY  - JOUR
-ID  - CR17
-TI  - The ethics of big data in big agriculture
+ID  - carbonell
 AU  - Carbonell, I. M.
+TI  - The ethics of big data in big agriculture
 PY  - 2016
+UR  - https://doi.org/10.14763/2016.1.405
 DO  - 10.14763/2016.1.405
-UR  - https://www.econstor.eu/bitstream/10419/214010/1/IntPolRev-2016-1-405.pdf
-N1  - Carbonell, I. M. (2016). The ethics of big data in big agriculture. Internet Policy Review, 5(1), 1–13. https://doi.org/10.14763/2016.1.405
-T2  - Internet Policy Review
-VL  - 5
-IS  - 1
-SP  - 1
-EP  - 13
-ER  - 
+N1  - Full reference: Carbonell, I. M. (2016). The ethics of big data in big agriculture. Internet Policy Review, 5(1), 1–13. https://doi.org/10.14763/2016.1.405
+N1  - Reading unit: Complete substantive body, printed pp. 1–9 (PDF pp. 2–10)
+ER  -
 
 TY  - JOUR
-ID  - CR03
-TI  - The CARE Principles for Indigenous Data Governance
+ID  - care
 AU  - Carroll, S. R.
 AU  - Garba, I.
 AU  - Figueroa-Rodríguez, O. L.
@@ -71,114 +141,246 @@ AU  - Sara, R.
 AU  - Walker, J. D.
 AU  - Anderson, J.
 AU  - Hudson, M.
+TI  - The CARE Principles for Indigenous Data Governance
 PY  - 2020
+UR  - https://doi.org/10.5334/dsj-2020-043
 DO  - 10.5334/dsj-2020-043
-UR  - https://onlineacademiccommunity.uvic.ca/bcneihr/wp-content/uploads/sites/4766/2020/11/Care-principles-for-indigenous-data-.pdf
-N1  - Carroll, S. R.; Garba, I.; Figueroa-Rodríguez, O. L.; Holbrook, J.; Lovett, R.; Materechera, S.; Parsons, M.; Raseroka, K.; Rodriguez-Lonebear, D.; Rowe, R.; Sara, R.; Walker, J. D.; Anderson, J.; Hudson, M. (2020). The CARE Principles for Indigenous Data Governance. Data Science Journal, 19, 43. https://doi.org/10.5334/dsj-2020-043
-T2  - Data Science Journal
-VL  - 19
-SP  - 43
-ER  - 
+N1  - Full reference: Carroll, S. R.; Garba, I.; Figueroa-Rodríguez, O. L.; Holbrook, J.; Lovett, R.; Materechera, S.; Parsons, M.; Raseroka, K.; Rodriguez-Lonebear, D.; Rowe, R.; Sara, R.; Walker, J. D.; Anderson, J.; Hudson, M. (2020). The CARE Principles for Indigenous Data Governance. Data Science Journal, 19, 43. https://doi.org/10.5334/dsj-2020-043
+N1  - Reading unit: Academic practice-paper body, principle development and application examples, conclusion and disclosures
+ER  -
 
 TY  - JOUR
-ID  - CR16
-TI  - Operationalizing the CARE and FAIR Principles for Indigenous data futures
+ID  - careoper
 AU  - Carroll, S. R.
 AU  - Herczog, E.
 AU  - Hudson, M.
 AU  - Russell, K.
 AU  - Stall, S.
+TI  - Operationalizing the CARE and FAIR Principles for Indigenous data futures
 PY  - 2021
+UR  - https://doi.org/10.1038/s41597-021-00892-0
 DO  - 10.1038/s41597-021-00892-0
-UR  - https://www.nature.com/articles/s41597-021-00892-0.pdf
-N1  - Carroll, S. R.; Herczog, E.; Hudson, M.; Russell, K.; Stall, S. (2021). Operationalizing the CARE and FAIR Principles for Indigenous data futures. Scientific Data, 8, 108. https://doi.org/10.1038/s41597-021-00892-0
-T2  - Scientific Data
-VL  - 8
-SP  - 108
-ER  - 
+N1  - Full reference: Carroll, S. R.; Herczog, E.; Hudson, M.; Russell, K.; Stall, S. (2021). Operationalizing the CARE and FAIR Principles for Indigenous data futures. Scientific Data, 8, 108. https://doi.org/10.1038/s41597-021-00892-0
+N1  - Reading unit: Complete substantive Comment, pp. 1–5; figure captions; disclosures
+ER  -
 
 TY  - JOUR
-ID  - CR04
-TI  - Protecting the data of African agricultural producers: a review of national laws, compliance and perceptions
+ID  - chichaibelu
 AU  - Chichaibelu, B. B.
 AU  - Baumüller, H.
 AU  - Matschuck, M. A.
+TI  - Protecting the data of African agricultural producers: a review of national laws, compliance and perceptions
 PY  - 2023
+UR  - https://doi.org/10.1080/17579961.2023.2245673
 DO  - 10.1080/17579961.2023.2245673
-UR  - https://d-nb.info/1358800006/34
-N1  - Chichaibelu, B. B.; Baumüller, H.; Matschuck, M. A. (2023). Protecting the data of African agricultural producers: a review of national laws, compliance and perceptions. Law, Innovation and Technology, 15(2), 617-661. https://doi.org/10.1080/17579961.2023.2245673
-T2  - Law, Innovation and Technology
-VL  - 15
-IS  - 2
-SP  - 617
-EP  - 661
-ER  - 
+N1  - Full reference: Chichaibelu, B. B.; Baumüller, H.; Matschuck, M. A. (2023). Protecting the data of African agricultural producers: a review of national laws, compliance and perceptions. Law, Innovation and Technology, 15(2), 617-661. https://doi.org/10.1080/17579961.2023.2245673
+N1  - Reading unit: Complete substantive report, footnoted discussion and appendices; sample table visually checked
+ER  -
 
 TY  - RPRT
-ID  - CR05
-TI  - Nagoya Protocol on Access to Genetic Resources and the Fair and Equitable Sharing of Benefits Arising from their Utilization
+ID  - nagoya
 AU  - Convention on Biological Diversity
+TI  - Nagoya Protocol on Access to Genetic Resources and the Fair and Equitable Sharing of Benefits Arising from their Utilization
 PY  - 2010
 UR  - https://www.cbd.int/abs/doc/protocol/nagoya-protocol-en.pdf
-N1  - Convention on Biological Diversity (2010). Nagoya Protocol on Access to Genetic Resources and the Fair and Equitable Sharing of Benefits Arising from their Utilization. https://www.cbd.int/abs/doc/protocol/nagoya-protocol-en.pdf
-ER  - 
+N1  - Full reference: Convention on Biological Diversity (2010). Nagoya Protocol on Access to Genetic Resources and the Fair and Equitable Sharing of Benefits Arising from their Utilization. https://www.cbd.int/abs/doc/protocol/nagoya-protocol-en.pdf
+N1  - Reading unit: Articles 3–7 and 12(1–3)
+ER  -
 
 TY  - RPRT
-ID  - CR06
-TI  - Decision 16/2: Digital sequence information on genetic resources
+ID  - cbd162
 AU  - Convention on Biological Diversity
+TI  - Decision 16/2: Digital sequence information on genetic resources
 PY  - 2024
 UR  - https://www.cbd.int/doc/decisions/cop-16/cop-16-dec-02-en.pdf
-N1  - Convention on Biological Diversity (2024). Decision 16/2: Digital sequence information on genetic resources. CBD/COP/DEC/16/2, 1 November 2024; reissued 5 February 2025. https://www.cbd.int/doc/decisions/cop-16/cop-16-dec-02-en.pdf
-ER  - 
-
-TY  - RPRT
-ID  - CR07
-TI  - Regulation (EU) 2016/679 (General Data Protection Regulation)
-AU  - European Union
-PY  - 2016
-UR  - https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/pdf
-N1  - European Union (2016). Regulation (EU) 2016/679 (General Data Protection Regulation). https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng
-ER  - 
-
-TY  - RPRT
-ID  - CR08
-TI  - Regulation (EU) 2023/2854 (Data Act)
-AU  - European Union
-PY  - 2023
-UR  - https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32023R2854
-N1  - European Union (2023). Regulation (EU) 2023/2854 on harmonised rules on fair access to and use of data (Data Act). https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng
-ER  - 
-
-TY  - RPRT
-ID  - CR09
-TI  - International Treaty on Plant Genetic Resources for Food and Agriculture
-AU  - Food and Agriculture Organization of the United Nations
-PY  - 2001
-UR  - https://www.fao.org/4/i0510e/i0510e.pdf
-N1  - Food and Agriculture Organization of the United Nations (2001). International Treaty on Plant Genetic Resources for Food and Agriculture. https://www.fao.org/4/i0510e/i0510e.pdf
-ER  - 
+N1  - Full reference: Convention on Biological Diversity (2024). Decision 16/2: Digital sequence information on genetic resources. CBD/COP/DEC/16/2, 1 November 2024; reissued 5 February 2025. https://www.cbd.int/doc/decisions/cop-16/cop-16-dec-02-en.pdf
+N1  - Reading unit: Decision paragraphs 1–2; annex paragraphs 1–2 and 6–9
+ER  -
 
 TY  - JOUR
-ID  - CR10
-TI  - Sovereignty by design and human values in agriculture data spaces
+ID  - couldry
+AU  - Couldry, N.
+AU  - Mejias, U. A.
+TI  - Making data colonialism liveable: how might data’s social order be regulated?
+PY  - 2019
+UR  - https://doi.org/10.14763/2019.2.1411
+DO  - 10.14763/2019.2.1411
+N1  - Full reference: Couldry, N.; Mejias, U. A. (2019). Making data colonialism liveable: how might data’s social order be regulated?. Internet Policy Review, 8(2), 1–16. https://doi.org/10.14763/2019.2.1411
+N1  - Reading unit: Complete substantive text, printed pp1–12 (PDF2–13), including conclusion and postscript
+ER  -
+
+TY  - JOUR
+ID  - delacroix
+AU  - Delacroix, S.
+AU  - Lawrence, N. D.
+TI  - Bottom-up data Trusts: disturbing the ‘one size fits all’ approach to data governance
+PY  - 2019
+UR  - https://doi.org/10.1093/idpl/ipz014
+DO  - 10.1093/idpl/ipz014
+N1  - Full reference: Delacroix, S.; Lawrence, N. D. (2019). Bottom-up data Trusts: disturbing the ‘one size fits all’ approach to data governance. International Data Privacy Law, 9(4), 236–252. https://doi.org/10.1093/idpl/ipz014
+N1  - Reading unit: Complete substantive author-deposited publisher text, pp1–17 (PDF2–18), including implementation challenges and conclusion
+ER  -
+
+TY  - RPRT
+ID  - ecgpai
+AU  - European Commission
+TI  - General-purpose AI obligations under the AI Act
+PY  - 2025
+UR  - https://digital-strategy.ec.europa.eu/en/factpages/general-purpose-ai-obligations-under-ai-act
+N1  - Full reference: European Commission (2025). General-purpose AI obligations under the AI Act. Fact page, updated 1 August 2025. https://digital-strategy.ec.europa.eu/en/factpages/general-purpose-ai-obligations-under-ai-act
+N1  - Reading unit: Complete substantive fact page, including scope notes and supporting-document distinctions
+ER  -
+
+TY  - RPRT
+ID  - ecdga
+AU  - European Commission
+TI  - Data Governance Act explained
+PY  - 2026
+UR  - https://digital-strategy.ec.europa.eu/en/policies/data-governance-act-explained
+N1  - Full reference: European Commission (2026). Data Governance Act explained. Sections on public-sector protected-data reuse and data intermediation services. Accessed 18 December 2026. https://digital-strategy.ec.europa.eu/en/policies/data-governance-act-explained
+N1  - Reading unit: Public-sector reuse and data intermediation services sections, including structural separation and supervision
+ER  -
+
+TY  - RPRT
+ID  - gdpr
+AU  - European Union
+TI  - Regulation (EU) 2016/679 (General Data Protection Regulation)
+PY  - 2016
+UR  - https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng
+N1  - Full reference: European Union (2016). Regulation (EU) 2016/679 (General Data Protection Regulation). https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng
+N1  - Reading unit: Articles 1–3 (scope), 4(1), 4(13), 5–6, 15(1–3) and 20
+ER  -
+
+TY  - RPRT
+ID  - dataact
+AU  - European Union
+TI  - Regulation (EU) 2023/2854 on harmonised rules on fair access to and use of data (Data Act)
+PY  - 2023
+UR  - https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng
+N1  - Full reference: European Union (2023). Regulation (EU) 2023/2854 on harmonised rules on fair access to and use of data (Data Act). https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng
+N1  - Reading unit: Articles 3–5, 7 and 50
+ER  -
+
+TY  - RPRT
+ID  - faoanimal
+AU  - FAO
+TI  - Global Plan of Action for Animal Genetic Resources and the Interlaken Declaration
+PY  - 2007
+UR  - https://catalog.ipbes.net/system/assessment/86/references/files/221/original/FAO_GPoA_for_Animal_Genetic_Resources.pdf
+N1  - Full reference: FAO (2007). Global Plan of Action for Animal Genetic Resources and the Interlaken Declaration. Rome. https://catalog.ipbes.net/system/assessment/86/references/files/221/original/FAO_GPoA_for_Animal_Genetic_Resources.pdf
+N1  - Reading unit: Background on pastoral mobility and ecosystems; Strategic Priority 1, rationale and all seven actions
+ER  -
+
+TY  - RPRT
+ID  - faoabs
+AU  - FAO
+TI  - ABS Elements: Elements to Facilitate Domestic Implementation of Access and Benefit-Sharing for Different Subsectors of Genetic Resources for Food and Agriculture – with Explanatory Notes
+PY  - 2019
+UR  - https://www.fao.org/4/ca5088en/ca5088en.pdf
+N1  - Full reference: FAO (2019). ABS Elements: Elements to Facilitate Domestic Implementation of Access and Benefit-Sharing for Different Subsectors of Genetic Resources for Food and Agriculture – with Explanatory Notes. Rome. https://www.fao.org/4/ca5088en/ca5088en.pdf
+N1  - Reading unit: Animal resources background pp. 6–7; microorganism resources pp. 14–16; objective para. 14 and considerations para. 15(a)–(c)
+ER  -
+
+TY  - RPRT
+ID  - soil
+AU  - FAO
+AU  - ITPS
+AU  - GSBI
+AU  - SCBD
+AU  - EC
+TI  - State of knowledge of soil biodiversity: Status, challenges and potentialities
+PY  - 2020
+UR  - https://doi.org/10.4060/cb1929en
+DO  - 10.4060/cb1929en
+N1  - Full reference: FAO; ITPS; GSBI; SCBD; EC (2020). State of knowledge of soil biodiversity: Status, challenges and potentialities. Summary for policy makers. https://doi.org/10.4060/cb1929en
+N1  - Reading unit: Definition of soil biodiversity (printedp2); section3 introduction and Agricultural industry (printedp14)
+ER  -
+
+TY  - RPRT
+ID  - ftc
+AU  - Federal Trade Commission
+TI  - Statement of Chairman Andrew N
+PY  - 2026
+UR  - https://www.ftc.gov/system/files/ftc_gov/pdf/deere-chairman-ferguson-statement.pdf
+N1  - Full reference: Federal Trade Commission (2026). Statement of Chairman Andrew N. Ferguson, joined by Commissioner Mark R. Meador, in the Matter of Deere & Company. https://www.ftc.gov/system/files/ftc_gov/pdf/deere-chairman-ferguson-statement.pdf
+N1  - Reading unit: Complete four-page statement dated8July2026, including cited settlement terms and footnotes
+ER  -
+
+TY  - RPRT
+ID  - treaty
+AU  - Food and Agriculture Organization of the United Nations
+TI  - International Treaty on Plant Genetic Resources for Food and Agriculture
+PY  - 2001
+UR  - https://www.fao.org/4/i0510e/i0510e.pdf
+N1  - Full reference: Food and Agriculture Organization of the United Nations (2001). International Treaty on Plant Genetic Resources for Food and Agriculture. https://www.fao.org/4/i0510e/i0510e.pdf
+N1  - Reading unit: Articles 9, 12 and 13
+ER  -
+
+TY  - JOUR
+ID  - fraser
+AU  - Fraser, A.
+TI  - Land grab/data grab: precision agriculture and its new horizons
+PY  - 2019
+UR  - https://doi.org/10.1080/03066150.2017.1415887
+DO  - 10.1080/03066150.2017.1415887
+N1  - Full reference: Fraser, A. (2019). Land grab/data grab: precision agriculture and its new horizons. The Journal of Peasant Studies, 46(5), 893–912. https://doi.org/10.1080/03066150.2017.1415887
+N1  - Reading unit: Complete substantive body, pp. 893–908, sections 1–5 and disclosures
+ER  -
+
+TY  - RPRT
+ID  - gaiax
+AU  - Gaia-X European Association for Data and Cloud AISBL
+TI  - Gaia-X Trust Framework, 22.10 release, sections 2.1–2.3
+PY  - 2022
+UR  - https://docs.gaia-x.eu/policy-rules-committee/trust-framework/22.10/
+N1  - Full reference: Gaia-X European Association for Data and Cloud AISBL (2022). Gaia-X Trust Framework, 22.10 release, sections 2.1–2.3. https://docs.gaia-x.eu/policy-rules-committee/trust-framework/22.10/
+N1  - Reading unit: Complete framework overview, sections 2.1–2.3
+ER  -
+
+TY  - RPRT
+ID  - datasheets
+AU  - Gebru, T.
+AU  - Morgenstern, J.
+AU  - Vecchione, B.
+AU  - Vaughan, J. W.
+AU  - Wallach, H.
+AU  - Daumé III, H.
+AU  - Crawford, K.
+TI  - Datasheets for Datasets. arXiv:1803.09010v8, 1 December 2021
+PY  - 2021
+UR  - https://doi.org/10.48550/arXiv.1803.09010
+DO  - 10.48550/arXiv.1803.09010
+N1  - Full reference: Gebru, T.; Morgenstern, J.; Vecchione, B.; Vaughan, J. W.; Wallach, H.; Daumé III, H.; Crawford, K. (2021). Datasheets for Datasets. arXiv:1803.09010v8, 1 December 2021. https://doi.org/10.48550/arXiv.1803.09010
+N1  - Reading unit: Complete main substantive text, sections 1–4, PDF pp. 1–11; questionnaire in section 3
+ER  -
+
+TY  - JOUR
+ID  - giagnocavo
+AU  - Giagnocavo, C.
+AU  - Hernández Cáceres, D.
+TI  - Creación de un nuevo bien común para las cooperativas agrícolas: Big data, TIC e intercambio de datos [Creating a new commons for agricultural cooperatives: Big data, ICT and data sharing]
+PY  - 2019
+UR  - https://doi.org/10.25518/CIRIEC.WP201920
+DO  - 10.25518/CIRIEC.WP201920
+N1  - Full reference: Giagnocavo, C.; Hernández Cáceres, D. (2019). Creación de un nuevo bien común para las cooperativas agrícolas: Big data, TIC e intercambio de datos [Creating a new commons for agricultural cooperatives: Big data, ICT and data sharing]. CIRIEC Working Paper, 2019/20. https://doi.org/10.25518/CIRIEC.WP201920
+N1  - Reading unit: English and Spanish abstracts; complete Spanish substantive text, pp6–20, including Table1, organisational examples and Almería case
+ER  -
+
+TY  - JOUR
+ID  - gil
 AU  - Gil, R. M.
 AU  - Ryan, M.
 AU  - García, R.
+TI  - Sovereignty by design and human values in agriculture data spaces
 PY  - 2025
-DO  - 10.1007/s10460-024-10674-0
 UR  - https://doi.org/10.1007/s10460-024-10674-0
-N1  - Gil, R. M.; Ryan, M.; García, R. (2025). Sovereignty by design and human values in agriculture data spaces. Agriculture and Human Values, 42(3), 1413-1438. https://doi.org/10.1007/s10460-024-10674-0
-T2  - Agriculture and Human Values
-VL  - 42
-IS  - 3
-SP  - 1413
-EP  - 1438
-ER  - 
+DO  - 10.1007/s10460-024-10674-0
+N1  - Full reference: Gil, R. M.; Ryan, M.; García, R. (2025). Sovereignty by design and human values in agriculture data spaces. Agriculture and Human Values, 42(3), 1413-1438. https://doi.org/10.1007/s10460-024-10674-0
+N1  - Reading unit: Academic body, methods, results, discussion and appendices A/B; Tables 2/3 visually checked
+ER  -
 
 TY  - JOUR
-ID  - CR11
-TI  - Data reuse in agricultural genomics research: challenges and recommendations
+ID  - hafner
 AU  - Hafner, A.
 AU  - DeLeo, V.
 AU  - Deng, C. H.
@@ -191,18 +393,36 @@ AU  - Pucker, B.
 AU  - Quezada-Rodríguez, E. H.
 AU  - Tuggle, C. K.
 AU  - Koltes, J. E.
+TI  - Data reuse in agricultural genomics research: challenges and recommendations
 PY  - 2025
+UR  - https://doi.org/10.1093/gigascience/giae106
 DO  - 10.1093/gigascience/giae106
-UR  - https://pmc.ncbi.nlm.nih.gov/articles/PMC11727710/
-N1  - Hafner, A.; DeLeo, V.; Deng, C. H.; Elsik, C. G.; Fleming, D. S.; Harrison, P. W.; Kalbfleisch, T. S.; Petry, B.; Pucker, B.; Quezada-Rodríguez, E. H.; Tuggle, C. K.; Koltes, J. E. (2025). Data reuse in agricultural genomics research: challenges and recommendations. GigaScience, 14, giae106. https://doi.org/10.1093/gigascience/giae106
-T2  - GigaScience
-VL  - 14
-SP  - giae106
-ER  - 
+N1  - Full reference: Hafner, A.; DeLeo, V.; Deng, C. H.; Elsik, C. G.; Fleming, D. S.; Harrison, P. W.; Kalbfleisch, T. S.; Petry, B.; Pucker, B.; Quezada-Rodríguez, E. H.; Tuggle, C. K.; Koltes, J. E. (2025). Data reuse in agricultural genomics research: challenges and recommendations. GigaScience, 14, giae106. https://doi.org/10.1093/gigascience/giae106
+N1  - Reading unit: Complete substantive article and figure captions; authorship, funding and data-availability disclosures
+ER  -
+
+TY  - RPRT
+ID  - ids
+AU  - International Data Spaces Association
+TI  - IDS Reference Architecture Model 4: Data Usage Control, section 4.1.6
+PY  - 2022
+UR  - https://github.com/International-Data-Spaces-Association/IDS-RAM_4_0/blob/72ca805e0a0d542c939d0992dec16c4e804740f0/documentation/4_Perspectives_of_the_Reference_Architecture_Model/4_1_Security_Perspective/4_1_6_Usage_Control.md
+N1  - Full reference: International Data Spaces Association (2022). IDS Reference Architecture Model 4: Data Usage Control, section 4.1.6. Repository snapshot 72ca805e0a0d542c939d0992dec16c4e804740f0. https://github.com/International-Data-Spaces-Association/IDS-RAM_4_0/blob/72ca805e0a0d542c939d0992dec16c4e804740f0/documentation/4_Perspectives_of_the_Reference_Architecture_Model/4_1_Security_Perspective/4_1_6_Usage_Control.md
+N1  - Reading unit: Introduction, organizational/legal rules, involved roles, usage language and Connector trust boundary in section 4.1.6
+ER  -
+
+TY  - RPRT
+ID  - insdc
+AU  - International Nucleotide Sequence Database Collaboration
+TI  - Spatio-temporal annotation policy, 18 November 2021
+PY  - 2021
+UR  - https://www.insdc.org/news/spatio-temporal-annotation-policy-18-11-2021/
+N1  - Full reference: International Nucleotide Sequence Database Collaboration (2021). Spatio-temporal annotation policy, 18 November 2021. https://www.insdc.org/news/spatio-temporal-annotation-policy-18-11-2021/
+N1  - Reading unit: Complete announcement: proposed country/region and collection-year fields, exceptions and staged implementation
+ER  -
 
 TY  - JOUR
-ID  - CR24
-TI  - “If they don’t tell us what they do with it, why would we trust them?” Trust, transparency and benefit-sharing in Smart Farming
+ID  - jakku
 AU  - Jakku, E.
 AU  - Taylor, B.
 AU  - Fleming, A.
@@ -210,73 +430,143 @@ AU  - Mason, C.
 AU  - Fielke, S.
 AU  - Sounness, C.
 AU  - Thorburn, P.
+TI  - “If they don’t tell us what they do with it, why would we trust them?” Trust, transparency and benefit-sharing in Smart Farming
 PY  - 2019
+UR  - https://doi.org/10.1016/j.njas.2018.11.002
 DO  - 10.1016/j.njas.2018.11.002
-UR  - https://www.tandfonline.com/doi/pdf/10.1016/j.njas.2018.11.002
-N1  - Jakku, E.; Taylor, B.; Fleming, A.; Mason, C.; Fielke, S.; Sounness, C.; Thorburn, P. (2019). “If they don’t tell us what they do with it, why would we trust them?” Trust, transparency and benefit-sharing in Smart Farming. NJAS – Wageningen Journal of Life Sciences, 90–91, 100285. https://doi.org/10.1016/j.njas.2018.11.002
-T2  - NJAS – Wageningen Journal of Life Sciences
-VL  - 90–91
-SP  - 100285
-ER  - 
+N1  - Full reference: Jakku, E.; Taylor, B.; Fleming, A.; Mason, C.; Fielke, S.; Sounness, C.; Thorburn, P. (2019). “If they don’t tell us what they do with it, why would we trust them?” Trust, transparency and benefit-sharing in Smart Farming. NJAS – Wageningen Journal of Life Sciences, 90–91, 100285. https://doi.org/10.1016/j.njas.2018.11.002
+N1  - Reading unit: Complete substantive report and Appendix A coding structure via publisher PDF text
+ER  -
 
-TY  - CONF
-ID  - CR12
-TI  - FarmTrustee: A Finest-Grained Filter Service for Agriculture Data Spaces
+TY  - RPRT
+ID  - oecdagri
+AU  - Jouanjean, M.-A.
+AU  - Casalini, F.
+AU  - Wiseman, L.
+AU  - Gray, E.
+TI  - Issues around data governance in the digital transformation of agriculture: The farmers’ perspective
+PY  - 2020
+UR  - https://doi.org/10.1787/53ecf2ab-en
+DO  - 10.1787/53ecf2ab-en
+N1  - Full reference: Jouanjean, M.-A.; Casalini, F.; Wiseman, L.; Gray, E. (2020). Issues around data governance in the digital transformation of agriculture: The farmers’ perspective. OECD Food, Agriculture and Fisheries Papers, 146. https://doi.org/10.1787/53ecf2ab-en
+N1  - Reading unit: Executive summary; Box 5; complete section 4.1 on portability and repair
+ER  -
+
+TY  - JOUR
+ID  - klerkxrose
+AU  - Klerkx, L.
+AU  - Rose, D.
+TI  - Dealing with the game-changing technologies of Agriculture 4.0: How do we manage diversity and responsibility in food system transition pathways? Global Food Security, 24, 100347
+PY  - 2020
+UR  - https://doi.org/10.1016/j.gfs.2019.100347
+DO  - 10.1016/j.gfs.2019.100347
+N1  - Full reference: Klerkx, L.; Rose, D. (2020). Dealing with the game-changing technologies of Agriculture 4.0: How do we manage diversity and responsibility in food system transition pathways? Global Food Security, 24, 100347. https://doi.org/10.1016/j.gfs.2019.100347
+N1  - Reading unit: Complete substantive body, publisher pp. 1–5 (PDF pp. 3–7), sections 1–3 and disclosure
+ER  -
+
+TY  - JOUR
+ID  - farmtrustee
 AU  - Kober, S.
 AU  - Ludwig, A.
 AU  - Franczyk, B.
+TI  - FarmTrustee: A Finest-Grained Filter Service for Agriculture Data Spaces
 PY  - 2026
+UR  - https://doi.org/10.15439/2026F1053
 DO  - 10.15439/2026F1053
-UR  - https://annals-csis.org/Volume_47/drp/1053.html
-N1  - Kober, S.; Ludwig, A.; Franczyk, B. (2026). FarmTrustee: A Finest-Grained Filter Service for Agriculture Data Spaces. Proceedings of the 21st Conference on Computer Science and Intelligence Systems, ACSIS 47, 335–343. https://doi.org/10.15439/2026F1053
-T2  - Proceedings of the 21st Conference on Computer Science and Intelligence Systems
-VL  - 47
-SP  - 335
-EP  - 343
-ER  - 
+N1  - Full reference: Kober, S.; Ludwig, A.; Franczyk, B. (2026). FarmTrustee: A Finest-Grained Filter Service for Agriculture Data Spaces. Proceedings of the 21st Conference on Computer Science and Intelligence Systems, ACSIS 47, 335–343. https://doi.org/10.15439/2026F1053
+N1  - Reading unit: Full academic report, sections I–VIII and reference list; performance figure visually checked
+ER  -
 
 TY  - JOUR
-ID  - CR22
-TI  - Data Management Challenges for Translational Agricultural Research in West Africa: The Case of the Crops Research Institute, Ghana
+ID  - ghana
 AU  - Koranteng-Acquah, J.
 AU  - Leonelli, S.
+TI  - Data Management Challenges for Translational Agricultural Research in West Africa: The Case of the Crops Research Institute, Ghana
 PY  - 2026
-DO  - 10.5334/dsj-2026-035
 UR  - https://doi.org/10.5334/dsj-2026-035
-N1  - Koranteng-Acquah, J.; Leonelli, S. (2026). Data Management Challenges for Translational Agricultural Research in West Africa: The Case of the Crops Research Institute, Ghana. Data Science Journal, 25, 35. https://doi.org/10.5334/dsj-2026-035
-T2  - Data Science Journal
-VL  - 25
-SP  - 35
-ER  - 
+DO  - 10.5334/dsj-2026-035
+N1  - Full reference: Koranteng-Acquah, J.; Leonelli, S. (2026). Data Management Challenges for Translational Agricultural Research in West Africa: The Case of the Crops Research Institute, Ghana. Data Science Journal, 25, 35. https://doi.org/10.5334/dsj-2026-035
+N1  - Reading unit: Complete substantive report pp. 1–25 including methods, findings, discussion, limitations and disclosures
+ER  -
 
 TY  - JOUR
-ID  - CR20
-TI  - Building protective data infrastructure for urban community gardens: Lessons from the Philadelphia Garden Data Collaborative
+ID  - urban
 AU  - Kremer, P.
 AU  - Borowiak, C.
 AU  - Scolio, M.
+TI  - Building protective data infrastructure for urban community gardens: Lessons from the Philadelphia Garden Data Collaborative
 PY  - 2026
-DO  - 10.5304/jafscd.2026.154.017
 UR  - https://doi.org/10.5304/jafscd.2026.154.017
-N1  - Kremer, P.; Borowiak, C.; Scolio, M. (2026). Building protective data infrastructure for urban community gardens: Lessons from the Philadelphia Garden Data Collaborative. Journal of Agriculture, Food Systems, and Community Development, 15(4), 301–314. https://doi.org/10.5304/jafscd.2026.154.017
-T2  - Journal of Agriculture, Food Systems, and Community Development
-VL  - 15
-IS  - 4
-SP  - 301
-EP  - 314
-ER  - 
-
-TY  - RPRT
-ID  - CR13
-TI  - Labels
-AU  - Local Contexts
-UR  - https://localcontexts.org/labels/about-the-labels/
-N1  - Local Contexts (n.d.). Labels. Accessed 17 December 2026. https://localcontexts.org/labels/about-the-labels/
-ER  - 
+DO  - 10.5304/jafscd.2026.154.017
+N1  - Full reference: Kremer, P.; Borowiak, C.; Scolio, M. (2026). Building protective data infrastructure for urban community gardens: Lessons from the Philadelphia Garden Data Collaborative. Journal of Agriculture, Food Systems, and Community Development, 15(4), 301–314. https://doi.org/10.5304/jafscd.2026.154.017
+N1  - Reading unit: Complete substantive essay, PDF pp. 1–11, positionality and disclosures
+ER  -
 
 TY  - JOUR
-ID  - CR23
-TI  - Governing digital innovation in livestock systems: institutional gaps and coordination challenges in Benin
+ID  - unlearning
+AU  - Liu, S.
+AU  - Yao, Y.
+AU  - Jia, J.
+AU  - Casper, S.
+AU  - Baracaldo, N.
+AU  - Hase, P.
+AU  - Yao, Y.
+AU  - Liu, C. Y.
+AU  - Xu, X.
+AU  - Li, H.
+AU  - Varshney, K. R.
+AU  - Bansal, M.
+AU  - Koyejo, S.
+AU  - Liu, Y.
+TI  - Rethinking Machine Unlearning for Large Language Models
+PY  - 2024
+UR  - https://doi.org/10.48550/arXiv.2402.08787
+DO  - 10.48550/arXiv.2402.08787
+N1  - Full reference: Liu, S.; Yao, Y.; Jia, J.; Casper, S.; Baracaldo, N.; Hase, P.; Yao, Y.; Liu, C. Y.; Xu, X.; Li, H.; Varshney, K. R.; Bansal, M.; Koyejo, S.; Liu, Y. (2024). Rethinking Machine Unlearning for Large Language Models. https://doi.org/10.48550/arXiv.2402.08787 arXiv preprint, version6, 6 December 2024.
+N1  - Reading unit: Complete substantive preprint v6, 6December2024, PDFpp1–13, sections1–7 and Tables1–3; bibliography not independently re-reviewed
+ER  -
+
+TY  - RPRT
+ID  - labels
+AU  - Local Contexts
+TI  - Labels
+PY  - 
+UR  - https://localcontexts.org/labels/about-the-labels/
+N1  - Full reference: Local Contexts (n.d.). Labels. Accessed 17 December 2026. https://localcontexts.org/labels/about-the-labels/
+N1  - Reading unit: Labels page: purpose, customisation and community decision-making
+ER  -
+
+TY  - JOUR
+ID  - modelcards
+AU  - Mitchell, M.
+AU  - Wu, S.
+AU  - Zaldivar, A.
+AU  - Barnes, P.
+AU  - Vasserman, L.
+AU  - Hutchinson, B.
+AU  - Spitzer, E.
+AU  - Raji, I. D.
+AU  - Gebru, T.
+TI  - Model Cards for Model Reporting
+PY  - 2019
+UR  - https://doi.org/10.1145/3287560.3287596
+DO  - 10.1145/3287560.3287596
+N1  - Full reference: Mitchell, M.; Wu, S.; Zaldivar, A.; Barnes, P.; Vasserman, L.; Hutchinson, B.; Spitzer, E.; Raji, I. D.; Gebru, T. (2019). Model Cards for Model Reporting. Proceedings of FAT* 2019, 220–229. https://doi.org/10.1145/3287560.3287596
+N1  - Reading unit: Complete substantive author-deposited conference text, PDF pp. 1–9, including both worked cards and discussion
+ER  -
+
+TY  - RPRT
+ID  - oecddata
+AU  - OECD
+TI  - OECD – Recommendation on Enhancing Access to and Sharing of Data (2021)
+PY  - 2025
+UR  - https://www.oecd.org/en/publications/access-to-public-research-data-toolkit_a12e8998-en/oecd-recommendation-on-enhancing-access-to-and-sharing-of-data-2021_cd69b13a-en.html
+N1  - Full reference: OECD (2025). OECD – Recommendation on Enhancing Access to and Sharing of Data (2021). Access to Public Research Data Toolkit, explanatory entry. https://www.oecd.org/en/publications/access-to-public-research-data-toolkit_a12e8998-en/oecd-recommendation-on-enhancing-access-to-and-sharing-of-data-2021_cd69b13a-en.html
+N1  - Reading unit: Complete entry: Abstract, Overview, Background and Objectives
+ER  -
+
+TY  - JOUR
+ID  - benin
 AU  - Ogoudou, C.
 AU  - Adéchian, S. A.
 AU  - Egah, J.
@@ -284,84 +574,224 @@ AU  - Baco, M. N.
 AU  - Assani Seidou, A.
 AU  - Worogo, H. S. S.
 AU  - Alkoiret, I. T.
+TI  - Governing digital innovation in livestock systems: institutional gaps and coordination challenges in Benin
 PY  - 2025
-DO  - 10.3389/past.2025.15108
 UR  - https://doi.org/10.3389/past.2025.15108
-N1  - Ogoudou, C.; Adéchian, S. A.; Egah, J.; Baco, M. N.; Assani Seidou, A.; Worogo, H. S. S.; Alkoiret, I. T. (2025). Governing digital innovation in livestock systems: institutional gaps and coordination challenges in Benin. Pastoralism, 15, 15108. https://doi.org/10.3389/past.2025.15108
-T2  - Pastoralism
-VL  - 15
-SP  - 15108
-ER  - 
+DO  - 10.3389/past.2025.15108
+N1  - Full reference: Ogoudou, C.; Adéchian, S. A.; Egah, J.; Baco, M. N.; Assani Seidou, A.; Worogo, H. S. S.; Alkoiret, I. T. (2025). Governing digital innovation in livestock systems: institutional gaps and coordination challenges in Benin. Pastoralism, 15, 15108. https://doi.org/10.3389/past.2025.15108
+N1  - Reading unit: Complete substantive report pp. 1–14, tables, limitations and disclosures
+ER  -
+
+TY  - RPRT
+ID  - kaop
+AU  - Onyango, P. O.
+AU  - Makhoka, S.
+TI  - Foundation for transforming Kenya’s agriculture: KAOP-AgData Hub
+PY  - 2026
+UR  - https://www.cgiar.org/news-events/news/foundation-transforming-kenyas-agriculture-kaop-agdata-hub
+N1  - Full reference: Onyango, P. O.; Makhoka, S. (2026). Foundation for transforming Kenya’s agriculture: KAOP-AgData Hub. https://www.cgiar.org/news-events/news/foundation-transforming-kenyas-agriculture-kaop-agdata-hub
+N1  - Reading unit: Complete substantive institutional article, title through farmer-observer account and concluding discussion,27January2026
+ER  -
 
 TY  - JOUR
-ID  - CR26
-TI  - Farmers and their data: Evaluating the swiss conception of data sharing through the lens of digital farming
+ID  - swiss
 AU  - Reissig, L.
 AU  - Wiseman, L.
 AU  - Cockburn, M.
+TI  - Farmers and their data: Evaluating the swiss conception of data sharing through the lens of digital farming
 PY  - 2024
-DO  - 10.1016/j.jrurstud.2024.103390
 UR  - https://doi.org/10.1016/j.jrurstud.2024.103390
-N1  - Reissig, L.; Wiseman, L.; Cockburn, M. (2024). Farmers and their data: Evaluating the swiss conception of data sharing through the lens of digital farming. Journal of Rural Studies, 111, 103390. https://doi.org/10.1016/j.jrurstud.2024.103390
-T2  - Journal of Rural Studies
-VL  - 111
-SP  - 103390
-ER  - 
+DO  - 10.1016/j.jrurstud.2024.103390
+N1  - Full reference: Reissig, L.; Wiseman, L.; Cockburn, M. (2024). Farmers and their data: Evaluating the swiss conception of data sharing through the lens of digital farming. Journal of Rural Studies, 111, 103390. https://doi.org/10.1016/j.jrurstud.2024.103390
+N1  - Reading unit: Complete substantive publisher PDF body and main tables through conclusion/disclosures; external supplementary dataset not reviewed
+ER  -
 
 TY  - RPRT
-ID  - CR14
-TI  - Protection of Personal Information Act 4 of 2013
+ID  - namibia
+AU  - Republic of Namibia
+TI  - Access to Biological and Genetic Resources and Associated Traditional Knowledge Act 2 of 2017
+PY  - 2017
+UR  - https://www.meft.gov.na/files/downloads/ABS_ACT_No_.2_%202017.pdf
+N1  - Full reference: Republic of Namibia (2017). Access to Biological and Genetic Resources and Associated Traditional Knowledge Act 2 of 2017. https://www.meft.gov.na/files/downloads/ABS_ACT_No_.2_%202017.pdf
+N1  - Reading unit: Sections1–5,8–13,17–19; official Gazette6343,27June2017
+ER  -
+
+TY  - RPRT
+ID  - popia
 AU  - Republic of South Africa
+TI  - Protection of Personal Information Act 4 of 2013
 PY  - 2013
 UR  - https://www.justice.gov.za/legislation/acts/2013-004.pdf
-N1  - Republic of South Africa (2013). Protection of Personal Information Act 4 of 2013. https://www.justice.gov.za/legislation/acts/2013-004.pdf
-ER  - 
+N1  - Full reference: Republic of South Africa (2013). Protection of Personal Information Act 4 of 2013. https://www.justice.gov.za/legislation/acts/2013-004.pdf
+N1  - Reading unit: Section 1 personal-information definition; sections 8–11, 19, 23–24 and 72
+ER  -
 
 TY  - JOUR
-ID  - CR25
-TI  - Building trust: A systematic review of the drivers and barriers of agricultural data sharing
+ID  - scholz22
+AU  - Scholz, A. H.
+AU  - Freitag, J.
+AU  - Lyal, C. H. C.
+AU  - et al.
+TI  - Multilateral benefit-sharing from digital sequence information will support both science and biodiversity conservation
+PY  - 2022
+UR  - https://doi.org/10.1038/s41467-022-28594-0
+DO  - 10.1038/s41467-022-28594-0
+N1  - Full reference: Scholz, A. H.; Freitag, J.; Lyal, C. H. C.; et al. (2022). Multilateral benefit-sharing from digital sequence information will support both science and biodiversity conservation. Nature Communications, 13, 1086. https://doi.org/10.1038/s41467-022-28594-0
+N1  - Reading unit: Complete substantive commentary, policy model, limitations and disclosures
+ER  -
+
+TY  - RPRT
+ID  - cop17
+AU  - Secretariat of the Convention on Biological Diversity
+TI  - Digital sequence information on genetic resources: COP17 implementation update
+PY  - 2026
+UR  - https://www.cbd.int/dsi-gr
+N1  - Full reference: Secretariat of the Convention on Biological Diversity (2026). Digital sequence information on genetic resources: COP17 implementation update. https://www.cbd.int/dsi-gr
+N1  - Reading unit: Official page dated18December2026: COP17 Decision17/14 statement and complete2027–2028 implementation-task table
+ER  -
+
+TY  - JOUR
+ID  - sett24
+AU  - Sett, S.
+AU  - Kress, W. J.
+AU  - Halewood, M.
+AU  - et al.
+TI  - Harmonize rules for digital sequence information benefit-sharing across UN frameworks
+PY  - 2024
+UR  - https://doi.org/10.1038/s41467-024-52994-z
+DO  - 10.1038/s41467-024-52994-z
+N1  - Full reference: Sett, S.; Kress, W. J.; Halewood, M.; et al. (2024). Harmonize rules for digital sequence information benefit-sharing across UN frameworks. Nature Communications, 15, 8745. https://doi.org/10.1038/s41467-024-52994-z
+N1  - Reading unit: Substantive commentary: interoperability argument, three lessons, two harmonisation options, Summary and Box 2; illustrative cases read
+ER  -
+
+TY  - JOUR
+ID  - sullivan
 AU  - Sullivan, C. S.
 AU  - Gemtou, M.
 AU  - Anastasiou, E.
 AU  - Fountas, S.
+TI  - Building trust: A systematic review of the drivers and barriers of agricultural data sharing
 PY  - 2024
+UR  - https://doi.org/10.1016/j.atech.2024.100477
 DO  - 10.1016/j.atech.2024.100477
-UR  - https://entrustdn.eu/wp-content/uploads/2024/11/Building-Trust-A-Systematic-Review-of-the-Drivers-and-Barriers-of-Agricultural-Data-Sharing.pdf
-N1  - Sullivan, C. S.; Gemtou, M.; Anastasiou, E.; Fountas, S. (2024). Building trust: A systematic review of the drivers and barriers of agricultural data sharing. Smart Agricultural Technology, 8, 100477. https://doi.org/10.1016/j.atech.2024.100477
-T2  - Smart Agricultural Technology
-VL  - 8
-SP  - 100477
-ER  - 
+N1  - Full reference: Sullivan, C. S.; Gemtou, M.; Anastasiou, E.; Fountas, S. (2024). Building trust: A systematic review of the drivers and barriers of agricultural data sharing. Smart Agricultural Technology, 8, 100477. https://doi.org/10.1016/j.atech.2024.100477
+N1  - Reading unit: Complete substantive report pp. 1–10, tables and disclosures
+ER  -
 
 TY  - JOUR
-ID  - CR18
-TI  - Trust in farm data sharing: reflections on the EU code of conduct for agricultural data sharing
+ID  - sykuta
+AU  - Sykuta, M. E.
+TI  - Big Data in Agriculture: Property Rights, Privacy and Competition in Ag Data Services
+PY  - 2016
+UR  - https://ageconsearch.umn.edu/record/240696/files/320150137.pdf
+N1  - Full reference: Sykuta, M. E. (2016). Big Data in Agriculture: Property Rights, Privacy and Competition in Ag Data Services. International Food and Agribusiness Management Review, 19(A), 57–74. https://ageconsearch.umn.edu/record/240696/files/320150137.pdf
+N1  - Reading unit: Complete substantive body, printed pp. 57–71, and acknowledgements
+ER  -
+
+TY  - RPRT
+ID  - unesco
+AU  - UNESCO
+TI  - Recommendation on the Ethics of Artificial Intelligence
+PY  - 2021
+UR  - https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence
+N1  - Full reference: UNESCO (2021). Recommendation on the Ethics of Artificial Intelligence. Adopted 23 November 2021. https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence
+N1  - Reading unit: Paragraphs 32–45 and 70–77: privacy, oversight, transparency, accountability, literacy and data policy
+ER  -
+
+TY  - RPRT
+ID  - undrip
+AU  - United Nations
+TI  - United Nations Declaration on the Rights of Indigenous Peoples
+PY  - 2007
+UR  - https://www.jus.uio.no/english/services/library/treaties/02/2-06/indigenous-peoples-rights-decl.html
+N1  - Full reference: United Nations (2007). United Nations Declaration on the Rights of Indigenous Peoples. Articles 18–19 and 31–32. https://www.jus.uio.no/english/services/library/treaties/02/2-06/indigenous-peoples-rights-decl.html
+N1  - Reading unit: Articles 18–19 and 31–32, complete text reproduced by University of Oslo treaty library
+ER  -
+
+TY  - RPRT
+ID  - ungp
+AU  - United Nations Human Rights Council
+TI  - Guiding Principles on Business and Human Rights: Implementing the United Nations “Protect, Respect and Remedy” Framework
+PY  - 2011
+UR  - https://documents.un.org/doc/undoc/gen/g11/121/90/pdf/g1112190.pdf
+N1  - Full reference: United Nations Human Rights Council (2011). Guiding Principles on Business and Human Rights: Implementing the United Nations “Protect, Respect and Remedy” Framework. A/HRC/17/31, annex. https://documents.un.org/doc/undoc/gen/g11/121/90/pdf/g1112190.pdf
+N1  - Reading unit: Annex, Principles 29 and 31 with complete commentaries, printed pp. 24–27
+ER  -
+
+TY  - JOUR
+ID  - vanderburg
 AU  - van der Burg, S.
 AU  - Wiseman, L.
 AU  - Krkeljas, J.
+TI  - Trust in farm data sharing: reflections on the EU code of conduct for agricultural data sharing
 PY  - 2021
+UR  - https://doi.org/10.1007/s10676-020-09543-1
 DO  - 10.1007/s10676-020-09543-1
-UR  - https://edepot.wur.nl/528728
-N1  - van der Burg, S.; Wiseman, L.; Krkeljas, J. (2021). Trust in farm data sharing: reflections on the EU code of conduct for agricultural data sharing. Ethics and Information Technology, 23, 185–198. https://doi.org/10.1007/s10676-020-09543-1 First published online 10 July 2020.
-T2  - Ethics and Information Technology
-VL  - 23
-SP  - 185
-EP  - 198
-ER  - 
+N1  - Full reference: van der Burg, S.; Wiseman, L.; Krkeljas, J. (2021). Trust in farm data sharing: reflections on the EU code of conduct for agricultural data sharing. Ethics and Information Technology, 23, 185–198. https://doi.org/10.1007/s10676-020-09543-1 First published online 10 July 2020.
+N1  - Reading unit: Complete substantive body, PDF pp. 1–12, Table 1 and conclusion
+ER  -
 
 TY  - RPRT
-ID  - CR28
-TI  - VOSviewer Manual: version 1.6.20
+ID  - vosviewer
 AU  - van Eck, N. J.
 AU  - Waltman, L.
+TI  - VOSviewer Manual: version 1.6.20
 PY  - 2023
 UR  - https://www.vosviewer.com/documentation/Manual_VOSviewer_1.6.20.pdf
-N1  - van Eck, N. J.; Waltman, L. (2023). VOSviewer Manual: version 1.6.20. Manual, 31 October 2023. https://www.vosviewer.com/documentation/Manual_VOSviewer_1.6.20.pdf
-ER  - 
+N1  - Full reference: van Eck, N. J.; Waltman, L. (2023). VOSviewer Manual: version 1.6.20. Manual, 31 October 2023. https://www.vosviewer.com/documentation/Manual_VOSviewer_1.6.20.pdf
+N1  - Reading unit: Selected software documentation: terminology pp. 5–6; normalisation p. 22 and random/layout/clustering settings pp. 23–24; import deduplication and thesaurus pp. 31–32; counting pp. 34–35; map/network files pp. 40–42
+ER  -
+
+TY  - RPRT
+ID  - prov
+AU  - W3C
+TI  - PROV-O: The PROV Ontology
+PY  - 2013
+UR  - https://www.w3.org/TR/2013/REC-prov-o-20130430/
+N1  - Full reference: W3C (2013). PROV-O: The PROV Ontology. W3C Recommendation, 30 April 2013. https://www.w3.org/TR/2013/REC-prov-o-20130430/
+N1  - Reading unit: Section 3.1, Starting Point Terms, including derivation, attribution, delegation and worked example
+ER  -
+
+TY  - RPRT
+ID  - odrl
+AU  - W3C
+TI  - ODRL Information Model 2.2
+PY  - 2018
+UR  - https://www.w3.org/TR/2018/REC-odrl-model-20180215/
+N1  - Full reference: W3C (2018). ODRL Information Model 2.2. W3C Recommendation, 15 February 2018. https://www.w3.org/TR/2018/REC-odrl-model-20180215/
+N1  - Reading unit: Section 2 overview; section 2.1 Policy Class; normative Permission, Prohibition and Duty definitions in sections 2.6.1–2.6.3
+ER  -
+
+TY  - RPRT
+ID  - dcat
+AU  - W3C
+TI  - Data Catalog Vocabulary (DCAT) – Version 3
+PY  - 2024
+UR  - https://www.w3.org/TR/2024/REC-vocab-dcat-3-20240822/
+N1  - Full reference: W3C (2024). Data Catalog Vocabulary (DCAT) – Version 3. W3C Recommendation, 22 August 2024. https://www.w3.org/TR/2024/REC-vocab-dcat-3-20240822/
+N1  - Reading unit: Conformance overview and section 5.1 DCAT scope: Dataset, Distribution, DataService and catalog relationships
+ER  -
 
 TY  - JOUR
-ID  - CR15
-TI  - The FAIR Guiding Principles for scientific data management and stewardship
+ID  - agrigaia
+AU  - Wamhof, T.
+AU  - Bernardi, A.
+AU  - Martini, D.
+AU  - Leinberger, M.
+AU  - Sinha, A.
+AU  - Tapken, H.
+AU  - Schliebitz, A.
+AU  - Graf, H.
+TI  - Metadata Management and Asset Exchange in the Agricultural Data Ecosystem of the Project Agri-Gaia
+PY  - 2023
+UR  - https://doi.org/10.1007/s13222-023-00444-3
+DO  - 10.1007/s13222-023-00444-3
+N1  - Full reference: Wamhof, T.; Bernardi, A.; Martini, D.; Leinberger, M.; Sinha, A.; Tapken, H.; Schliebitz, A.; Graf, H. (2023). Metadata Management and Asset Exchange in the Agricultural Data Ecosystem of the Project Agri-Gaia. Datenbank-Spektrum, 23, 107–115. https://doi.org/10.1007/s13222-023-00444-3
+N1  - Reading unit: Complete substantive text, pp107–114 (PDF1–8), sections1–8 and disclosures
+ER  -
+
+TY  - JOUR
+ID  - fair
 AU  - Wilkinson, M. D.
 AU  - Dumontier, M.
 AU  - Aalbersberg, I. J.
@@ -415,45 +845,75 @@ AU  - Wittenburg, P.
 AU  - Wolstencroft, K.
 AU  - Zhao, J.
 AU  - Mons, B.
+TI  - The FAIR Guiding Principles for scientific data management and stewardship
 PY  - 2016
+UR  - https://doi.org/10.1038/sdata.2016.18
 DO  - 10.1038/sdata.2016.18
-UR  - https://pmc.ncbi.nlm.nih.gov/articles/PMC4792175/
-N1  - Wilkinson, M. D.; Dumontier, M.; Aalbersberg, I. J.; Appleton, G.; Axton, M.; Baak, A.; Blomberg, N.; Boiten, J. W.; da Silva Santos, L. B.; Bourne, P. E.; Bouwman, J.; Brookes, A. J.; Clark, T.; Crosas, M.; Dillo, I.; Dumon, O.; Edmunds, S.; Evelo, C. T.; Finkers, R.; Gonzalez-Beltran, A.; Gray, A. J. G.; Groth, P.; Goble, C.; Grethe, J. S.; Heringa, J.; ’t Hoen, P. A. C.; Hooft, R.; Kuhn, T.; Kok, R.; Kok, J.; Lusher, S. J.; Martone, M. E.; Mons, A.; Packer, A. L.; Persson, B.; Rocca-Serra, P.; Roos, M.; van Schaik, R.; Sansone, S. A.; Schultes, E.; Sengstag, T.; Slater, T.; Strawn, G.; Swertz, M. A.; Thompson, M.; van der Lei, J.; van Mulligen, E.; Velterop, J.; Waagmeester, A.; Wittenburg, P.; Wolstencroft, K.; Zhao, J.; Mons, B. (2016). The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data, 3, 160018. https://doi.org/10.1038/sdata.2016.18
-T2  - Scientific Data
-VL  - 3
-SP  - 160018
-ER  - 
+N1  - Full reference: Wilkinson, M. D.; Dumontier, M.; Aalbersberg, I. J.; Appleton, G.; Axton, M.; Baak, A.; Blomberg, N.; Boiten, J. W.; da Silva Santos, L. B.; Bourne, P. E.; Bouwman, J.; Brookes, A. J.; Clark, T.; Crosas, M.; Dillo, I.; Dumon, O.; Edmunds, S.; Evelo, C. T.; Finkers, R.; Gonzalez-Beltran, A.; Gray, A. J. G.; Groth, P.; Goble, C.; Grethe, J. S.; Heringa, J.; ’t Hoen, P. A. C.; Hooft, R.; Kuhn, T.; Kok, R.; Kok, J.; Lusher, S. J.; Martone, M. E.; Mons, A.; Packer, A. L.; Persson, B.; Rocca-Serra, P.; Roos, M.; van Schaik, R.; Sansone, S. A.; Schultes, E.; Sengstag, T.; Slater, T.; Strawn, G.; Swertz, M. A.; Thompson, M.; van der Lei, J.; van Mulligen, E.; Velterop, J.; Waagmeester, A.; Wittenburg, P.; Wolstencroft, K.; Zhao, J.; Mons, B. (2016). The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data, 3, 160018. https://doi.org/10.1038/sdata.2016.18
+N1  - Reading unit: Complete substantive Comment, principles Box 2 and implementation examples; authorship and disclosures
+ER  -
+
+TY  - RPRT
+ID  - wipo
+AU  - WIPO
+TI  - WIPO Treaty on Intellectual Property, Genetic Resources and Associated Traditional Knowledge
+PY  - 2024
+UR  - https://www.wipo.int/edocs/mdocs/tk/en/gratk_dc/gratk_dc_7.pdf
+N1  - Full reference: WIPO (2024). WIPO Treaty on Intellectual Property, Genetic Resources and Associated Traditional Knowledge. Adopted 24 May 2024, GRATK/DC/7. https://www.wipo.int/edocs/mdocs/tk/en/gratk_dc/gratk_dc_7.pdf
+N1  - Reading unit: Articles 2–6 and 8: defined trigger, disclosure, non-retroactivity, remedies, systems and review
+ER  -
 
 TY  - JOUR
-ID  - CR27
-TI  - Farmers and their data: An examination of farmers’ reluctance to share their data through the lens of the laws impacting smart farming
+ID  - wiseman
 AU  - Wiseman, L.
 AU  - Sanderson, J.
 AU  - Zhang, A.
 AU  - Jakku, E.
+TI  - Farmers and their data: An examination of farmers’ reluctance to share their data through the lens of the laws impacting smart farming
 PY  - 2019
+UR  - https://doi.org/10.1016/j.njas.2019.04.007
 DO  - 10.1016/j.njas.2019.04.007
-UR  - https://www.tandfonline.com/doi/pdf/10.1016/j.njas.2019.04.007
-N1  - Wiseman, L.; Sanderson, J.; Zhang, A.; Jakku, E. (2019). Farmers and their data: An examination of farmers’ reluctance to share their data through the lens of the laws impacting smart farming. NJAS – Wageningen Journal of Life Sciences, 90–91, 100301. https://doi.org/10.1016/j.njas.2019.04.007
-T2  - NJAS – Wageningen Journal of Life Sciences
-VL  - 90–91
-SP  - 100301
-ER  - 
+N1  - Full reference: Wiseman, L.; Sanderson, J.; Zhang, A.; Jakku, E. (2019). Farmers and their data: An examination of farmers’ reluctance to share their data through the lens of the laws impacting smart farming. NJAS – Wageningen Journal of Life Sciences, 90–91, 100301. https://doi.org/10.1016/j.njas.2019.04.007
+N1  - Reading unit: Complete substantive publisher PDF body, methods, tables, discussion, conclusion and disclosures
+ER  -
 
-TY  - CONF
-ID  - CR21
-TI  - Empowering Digital Agriculture: A Privacy-Preserving Framework for Data Sharing and Collaborative Research
+TY  - RPRT
+ID  - woah
+AU  - World Organisation for Animal Health
+TI  - Disease Data Collection
+PY  - 
+UR  - https://www.woah.org/en/what-we-do/animal-health-and-welfare/disease-data-collection/
+N1  - Full reference: World Organisation for Animal Health (n.d.). Disease Data Collection. https://www.woah.org/en/what-we-do/animal-health-and-welfare/disease-data-collection/
+N1  - Reading unit: WAHIS overview, animal-disease events module, alert procedure, monitoring system and WildEpi comparison; accessed18December2026
+ER  -
+
+TY  - JOUR
+ID  - farmersrights
+AU  - Wynberg, R.
+AU  - Andersen, R.
+AU  - Laird, S.
+AU  - Kusena, K.
+AU  - Prip, C.
+AU  - Westengen, O. T.
+TI  - Farmers’ Rights and Digital Sequence Information: Crisis or Opportunity to Reclaim Stewardship Over Agrobiodiversity? Frontiers in Plant Science, 12, 686728
+PY  - 2021
+UR  - https://doi.org/10.3389/fpls.2021.686728
+DO  - 10.3389/fpls.2021.686728
+N1  - Full reference: Wynberg, R.; Andersen, R.; Laird, S.; Kusena, K.; Prip, C.; Westengen, O. T. (2021). Farmers’ Rights and Digital Sequence Information: Crisis or Opportunity to Reclaim Stewardship Over Agrobiodiversity? Frontiers in Plant Science, 12, 686728. https://doi.org/10.3389/fpls.2021.686728
+N1  - Reading unit: Ownership/stewardship argument, Tables 1–2, Farmers’ Rights discussion, both proposed pathways and conclusion; historical background inspected
+ER  -
+
+TY  - JOUR
+ID  - zafar
 AU  - Zafar, O.
 AU  - Santa González, R.
 AU  - Namazi, M.
 AU  - Morales, A.
 AU  - Ayday, E.
+TI  - Empowering Digital Agriculture: A Privacy-Preserving Framework for Data Sharing and Collaborative Research
 PY  - 2026
+UR  - https://doi.org/10.15439/2026F1512
 DO  - 10.15439/2026F1512
-UR  - https://annals-csis.org/Volume_47/drp/1512.html
-N1  - Zafar, O.; Santa González, R.; Namazi, M.; Morales, A.; Ayday, E. (2026). Empowering Digital Agriculture: A Privacy-Preserving Framework for Data Sharing and Collaborative Research. Proceedings of the 21st Conference on Computer Science and Intelligence Systems, ACSIS 47, 443–454. https://doi.org/10.15439/2026F1512
-T2  - Proceedings of the 21st Conference on Computer Science and Intelligence Systems
-VL  - 47
-SP  - 443
-EP  - 454
+N1  - Full reference: Zafar, O.; Santa González, R.; Namazi, M.; Morales, A.; Ayday, E. (2026). Empowering Digital Agriculture: A Privacy-Preserving Framework for Data Sharing and Collaborative Research. Proceedings of the 21st Conference on Computer Science and Intelligence Systems, ACSIS 47, 443–454. https://doi.org/10.15439/2026F1512
+N1  - Reading unit: Complete substantive report, sections I–VIII and table/figure captions
 ER  -

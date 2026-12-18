@@ -1,0 +1,1 @@
+Historical candidate dispositions from the earlier critical-review stage. The current retained corpus and all 70 appraisals are in evidence/source-reading-register.csv and the whole-corpus evidence matrix. This log is not a completed eligibility screen of the exploratory database archive.

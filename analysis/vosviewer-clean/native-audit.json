@@ -1,0 +1,32 @@
+{
+  "nodes": 395,
+  "links": 5058,
+  "clusters": 12,
+  "cluster_sizes": {
+    "3": 45,
+    "6": 34,
+    "7": 33,
+    "10": 15,
+    "12": 6,
+    "1": 68,
+    "4": 43,
+    "8": 26,
+    "2": 57,
+    "9": 21,
+    "11": 10,
+    "5": 37
+  },
+  "software": "VOSviewer1.6.20",
+  "counting": "fractional",
+  "thesaurus_entries": 18,
+  "min_keyword_occurrences": 5,
+  "attraction": 2,
+  "repulsion": 1,
+  "resolution": 1,
+  "min_cluster_size": 5,
+  "merge_small_clusters": true,
+  "fresh_optimization_random_seed_recorded": false,
+  "source_input_records": 3454,
+  "keyword_bearing_records": 2814,
+  "source_is_screened_corpus": false
+}

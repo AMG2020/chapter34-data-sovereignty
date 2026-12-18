@@ -1,0 +1,33 @@
+{
+  "source_records": 3454,
+  "source_sha256": "9522a9f06634b5dca9199a75e3b476567280e7611fea9613ec6660605a607cbc",
+  "with_keywords": 2814,
+  "without_keywords": 640,
+  "unique_clean_labels": 8313,
+  "minimum_occurrences": 5,
+  "nodes": 395,
+  "edges": 5058,
+  "counting": "For each record with m selected unique canonical keywords, assign 1/(m-1) to every unordered pair; occurrence weights are document counts. Three unchanged native pair weights independently reproduce this formula.",
+  "thesaurus_stage": "Explicit Python preprocessing before native VOSviewer graph import; not a claim of a new native bibliographic CSV import.",
+  "no_semantic_merging": "Broad labels such as smart farming and precision agriculture remain separate. Bare ai and fl are retained because they can be ambiguous.",
+  "changed_document_counts": {
+    "artificial intelligence (ai)": 37,
+    "iot": 123,
+    "internet of things (iot)": 81,
+    "federated learning (fl)": 23,
+    "digital farming": 7,
+    "smart contracts": 26,
+    "benefit-sharing": 25,
+    "internet-of-things": 4,
+    "big-data": 1,
+    "data-sharing": 1
+  },
+  "native_layout_requested": {
+    "attraction": 2,
+    "repulsion": 1,
+    "resolution": 1,
+    "min_cluster_size": 5,
+    "merge_small_clusters": true
+  },
+  "source_is_eligible_corpus": false
+}
